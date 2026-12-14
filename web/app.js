@@ -304,7 +304,7 @@ function sourceTile(source, label) {
     ${external(source.url, source.citation)}<p>${text(source.reading)}</p></div>`;
 }
 
-const hoaCase = (finding) => finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign'].includes(finding.id);
+const hoaCase = (finding) => finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign','adu-woodmoor'].includes(finding.id);
 function groupOf(finding) {
   if (finding.id.startsWith('collections-') && finding.finding === 'direct') return 'collection';
   if (finding.id.startsWith('gvr-old-')) return 'earlier';
@@ -313,6 +313,34 @@ function groupOf(finding) {
 }
 const statusLabels = {collection: 'Conditional HOA conflict', direct: 'Conditional text conflict', earlier: 'Earlier wording', historical: 'Historical holding',
   gap: 'Local rule below state floor', compatible: 'Compatible in scenario'};
+function openQuestions(finding) {
+  if (!finding.openFacts?.length) return '';
+  return `<div class="model-questions" data-scenario="${text(finding.id)}">
+    <h3>Test the missing facts</h3>
+    <p>The source comparison stays open. Select hypothetical answers to inspect Lean’s result with those additional assumptions.</p>
+    ${finding.openFacts.map(f => `<label><span>${text(f)}</span><select>
+      <option value="">Unknown</option><option value="1">Yes</option><option value="0">No</option>
+    </select></label>`).join('')}
+    <output aria-live="polite">Choose an answer for each fact.</output>
+  </div>`;
+}
+
+document.addEventListener('change', event => {
+  const panel = event.target.closest('[data-scenario]');
+  if (!panel) return;
+  const item = state.findings.find(f => f.id === panel.dataset.scenario);
+  const facts = [...panel.querySelectorAll('select')].map(s => s.value);
+  const out = panel.querySelector('output');
+  if (facts.includes('')) {
+    out.textContent = 'Choose an answer for each fact.';
+    return;
+  }
+  const index = facts.reduce((n,v) => n*2+Number(v),0);
+  const status = item.resolutions[index];
+  out.textContent = 'Hypothetical result · '+(status === 'direct' ? 'The two modeled rules conflict under these assumptions.' :
+      status === 'disjoint' ? 'At least one modeled rule is outside this scenario.' : labels[status]);
+});
+
 function findingsHtml(findings, openId = '', idPrefix = 'finding') {
   if (!findings.length) return '<p class="soft-note">No comparisons match this filter.</p>';
   return `<div class="finding-list">${findings.map((finding) => `
@@ -327,6 +355,7 @@ function findingsHtml(findings, openId = '', idPrefix = 'finding') {
         <h3 class="detail-heading">Scenario facts</h3>
         <ul>${finding.present.map((fact) => `<li>${text(fact)}</li>`).join('')}
           ${finding.absent.map((fact) => `<li>Excluded: ${text(fact)}</li>`).join('')}</ul>
+        ${openQuestions(finding)}
       </div>
     </details>`).join('')}</div>`;
 }
@@ -355,9 +384,9 @@ function reviewSummary(report) {
 
 function renderFindings(openId) {
   const filters = [['all', 'All'], ['direct', 'Municipal conflicts'], ['collection', 'HOA conflicts'], ['gap', 'State floor gaps'],
-    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts']];
+    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts'], ['adu','Accessory units']];
   const matches = (filter) => state.findings.filter((f) => filter === 'all' ||
-    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')));
+    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')) || (filter === 'adu' && f.id.startsWith('adu-')));
   el('#finding-filters').innerHTML = filters.map(([id, label]) =>
     `<button type="button" data-finding-filter="${id}" aria-pressed="${state.findingFilter === id}">${label} · ${matches(id).length}</button>`).join('');
   const shown = matches(state.findingFilter).sort((a,b) => {
@@ -379,7 +408,7 @@ function setupHOA(checks) {
   const topicGroups = new Map();
   checks.forEach((check, index) => {
     const section = check.citation.split('38-33.3-')[1]?.split('(')[0];
-    const label = section?.startsWith('106') ? 'Home, yard and parking' :
+    const label = /^38-33.3-106.5\([456]\)/.test(check.citation) ? 'Housing and development' : section?.startsWith('106') ? 'Home, yard and parking' :
       /[Ff]oreclos|[Pp]lan|[Pp]ayoff|installments/.test(check.title) ? 'Payment plans and foreclosure' : 'Fines, fees and collection';
     if (!topicGroups.has(label)) {
       const group = document.createElement('optgroup');
@@ -408,6 +437,7 @@ function setupHOA(checks) {
         `<label><input type="radio" name="q${i}" value="${1-j}"><span>${value}</span></label>`).join('')}</div></fieldset>`).join('');
     el('#hoa-source').innerHTML = external('https://olls.info/crs/crs2026-title-38.pdf','C.R.S. § '+check.citation.split(' and ')[0]) +
       (check.citation.includes('37-96.5') ? external('https://olls.info/crs/crs2026-title-37.pdf','C.R.S. § 37-96.5-103') : '') +
+      (check.citation.includes('29-35') ? external('https://olls.info/crs/crs2026-title-29.pdf','C.R.S. § '+check.citation.split(' and ')[1]) : '') +
       '<button class="quiet-button" type="button" id="reset-hoa">Reset answers</button>';
     el('#reset-hoa').onclick = () => { form.reset(); update(); };
     update();

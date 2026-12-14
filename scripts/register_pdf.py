@@ -76,7 +76,7 @@ def title(value):
 header()
 title('Colorado conflict register')
 y=para(672,'Which local rules differ from state law?',18,ink,'AtlasSansBold')
-y=para(y-8,'Three occupancy limits, Vail’s bag fee split and five HOA scenarios conflict if the cited terms apply and state law governs. Each finding links to the published language.',11,gray)
+y=para(y-8,'Three occupancy limits, two accessory dwelling rules, Vail’s bag fee split and five HOA scenarios conflict if the cited terms apply and state law governs.',11,gray)
 y-=20
 for key,label,_ in cats:
     count=sum(group(r)==key for r in findings)

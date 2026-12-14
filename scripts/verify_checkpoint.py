@@ -13,6 +13,7 @@ def run(*args):
 
 def check():
     subprocess.run(['lake','build'],cwd=ROOT,check=True)
+    subprocess.run(['lake','env','lean','formal/Audit.lean'],cwd=ROOT,check=True)
     html=(ROOT/'Review.html').read_text()
     bundles=dict(re.findall(r'<script id="bundle-([^"]+)" type="application/octet-stream">([^<]+)</script>',html))
     def decoded(key):
@@ -27,6 +28,11 @@ def check():
     topics=read('hoa-checks')
     assert len(findings)==len(set(case['id'] for case in findings))
     assert all(len(p['answers'])==2**len(p['questions']) and sum(p['answers'])==1 for p in topics)
+    for case in findings:
+        if case['finding']=='review':
+            assert case['openFacts'] and len(case['resolutions']) == 2**len(case['openFacts'])
+            assert not (set(case['openFacts']) & set(case['present']+case['absent']))
+        else:assert not case['openFacts'] and not case['resolutions']
     places={'08'}
     for layer in read('map/index')['layers']:
         rows=read('map/'+layer['id'])

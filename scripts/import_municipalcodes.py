@@ -3,6 +3,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -70,14 +71,86 @@ def fetch(url, root, work, cached_only):
         return [], set(), {"url": url, "issue": type(error).__name__}
 
 
+def resume_collection(info, saved, work):
+    """Merge only newly cached pages. The prior snapshot supplies the frontier."""
+    root = info["url"]
+    rows = {row["id"]:row for row in saved["records"]}
+    if len(rows) != info["records"] or len(saved["pending"]) != info["pending"]:
+        raise ValueError(f"Inconsistent snapshot for {root}")
+    visited = set(saved.get("visited", [root]))
+    visited.update(urldefrag(r["url"])[0] for r in saved["records"])
+    missing = {r["url"]:r for r in saved["pending"]}
+    frontier = list(missing)
+    if len(missing) != len(frontier) or any(not url.startswith(root) for url in frontier):
+        raise ValueError(f"Unexpected URL for {root}")
+    visited.difference_update(missing)
+    known = visited | set(frontier)
+    for url in frontier:
+        cache = work / (hashlib.sha256(url.encode()).hexdigest()[:20] + ".html")
+        if not cache.exists():
+            continue
+        fresh, children, issue = fetch(url, root, work, True)
+        if issue:
+            missing[url] = issue
+            continue
+        # Do not silently replace older texts when two pages use the same
+        # identifier. Keep the unresolved link and the prior transcription.
+        if any(r["id"] in rows and (rows[r["id"]]["text"], rows[r["id"]]["citation"]) !=
+               (r["text"], r["citation"]) for r in fresh):
+            missing[url] = {"url":url, "issue":"Different text for an existing identifier"}
+            continue
+        if not fresh and not children:
+            missing[url] = {"url":url, "issue":"No extractable provision or links"}
+            continue
+        for r in fresh:
+            rows.setdefault(r["id"],r)
+        visited.add(url)
+        missing.pop(url)
+        for child in sorted(children - known):
+            if not child.startswith(root):
+                continue
+            known.add(child)
+            missing[child] = {"url":child, "issue":"FileNotFoundError"}
+            frontier.append(child)
+    return {**info,"records":rows,"pending":list(missing.values()),"seen":known}
+
+
+def publish(collections):
+    indexes = []
+    for key, item in sorted(collections.items()):
+        records = list(item["records"].values())
+        module = f"MunicipalCodes{key}"
+        if records:
+            lean_module(ROOT / f"ColoradoLaw/Published/{module}.lean", module, records, item["url"])
+        visited = sorted(item["seen"] - {entry["url"] for entry in item["pending"]})
+        write_json(OUTPUT / f"{key}.json", {"records": records, "pending": item["pending"], "visited": visited})
+        indexes.append({"id": key, "name": item["name"], "url": item["url"], "records": len(records),
+                        "pending": len(item["pending"]), "pages": len(item["seen"]),
+                        "module": module if records else None})
+    write_json(OUTPUT / "index.json", {"source": "https://municipal.codes/", "collections": indexes})
+    print(f"{sum(item['records'] for item in indexes)} provisions across {len(indexes)} local collections.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("work", type=Path)
     parser.add_argument("--jobs", type=int, default=12)
     parser.add_argument("--cached-only", action="store_true")
+    parser.add_argument("--merge", action="store_true", help="Merge cached downloads into the existing snapshot without a network request.")
     args = parser.parse_args()
     args.work.mkdir(parents=True, exist_ok=True)
     OUTPUT.mkdir(exist_ok=True)
+    if args.merge:
+        items = json.loads((OUTPUT / "index.json").read_text())["collections"]
+        result = {}
+        for item in items:
+            key = item["id"]
+            saved = json.loads((OUTPUT / f"{key}.json").read_text())
+            result[key] = resume_collection(item, saved, args.work)
+        publish(result)
+        return
+    if args.cached_only and not (args.work / "publisher.html").exists():
+        parser.error("The full cache is missing. Use --merge to extend an existing snapshot from new downloads.")
     sources = [item for item in directory(args.work)
                if PUBLISHER.search(urlsplit(item["url"]).hostname)
                and item["name"].startswith(("City of ", "Town of "))]
@@ -101,18 +174,12 @@ def main():
                     collection["seen"].add(child)
                     frontier.append((key, child))
             print(f"Municipal Codes: {len(jobs)} pages processed, {len(frontier)} remaining links.", flush=True)
-    indexes = []
-    for key, item in sorted(collections.items()):
-        records = list(item["records"].values())
-        module = f"MunicipalCodes{key}"
-        if records:
-            lean_module(ROOT / f"ColoradoLaw/Published/{module}.lean", module, records, item["url"])
-        write_json(OUTPUT / f"{key}.json", {"records": records, "pending": item["pending"]})
-        indexes.append({"id": key, "name": item["name"], "url": item["url"], "records": len(records),
-                        "pending": len(item["pending"]), "pages": len(item["seen"]),
-                        "module": module if records else None})
-    write_json(OUTPUT / "index.json", {"source": "https://municipal.codes/", "collections": indexes})
-    print(f"{sum(item['records'] for item in indexes)} provisions across {len(indexes)} local collections.")
+    if args.cached_only and (OUTPUT / "index.json").is_file():
+        previous = json.loads((OUTPUT / "index.json").read_text())["collections"]
+        for old in previous:
+            if len(collections.get(old["id"], {}).get("records",{})) < old["records"]:
+                parser.error("The cache would shrink an existing collection. Use --merge to retain older texts.")
+    publish(collections)
 
 
 if __name__ == "__main__":

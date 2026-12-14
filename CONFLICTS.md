@@ -4,14 +4,14 @@ This snapshot compares published texts under specified assumptions. The legal re
 
 | Category | Comparisons |
 | --- | ---: |
-| Conditional municipal conflicts | 4 |
+| Conditional municipal conflicts | 6 |
 | Conditional HOA conflicts over collection and fines | 5 |
 | Local smoking provisions below the modeled state floor | 10 |
 | Conflicts addressed by courts under the law then before them | 7 |
 | Older HOA wording and subsequent resolutions | 2 |
-| Unresolved applicability or implementation | 6 |
-| Different factual or legal scopes | 6 |
-| Compatible applications | 33 |
+| Unresolved applicability or implementation | 7 |
+| Different factual or legal scopes | 7 |
+| Compatible applications | 37 |
 
 The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
 
@@ -54,6 +54,27 @@ For 400 covered bags at 25 cents, state law allocates $60 to the town and $40 to
 - [C.R.S. § 25-17-505(2)(a), (3)(d)](https://olls.info/crs/crs2026-title-25.pdf) — A higher local fee may replace ten cents. For a fee under subsection (2), the store remits sixty percent and retains forty percent. Quarterly remittance depends on the amount collected and a local collection process.
 - [Town Code § 5-13-4(A), (F)–(G)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-15262) — The town sets a 25-cent fee, allows the store to retain 15 cents for listed purposes and directs payment of the remaining 10 cents to the town.
 - [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
+
+### Northglenn · continued owner occupancy
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+An ongoing residential requirement goes beyond proof at the time of application. The city explicitly disputes state priority. This comparison assumes the state provision controls and the city enforces continued residence.
+
+- [C.R.S. § 29-35-403(2)(b)](https://olls.info/crs/crs2026-title-29.pdf) — Owner occupancy cannot be required. Proof of residency can be required when applying to construct or convert a unit, except for simultaneous construction with a new primary dwelling. A separate exception covers a short-term rental license or permit.
+- [City Code § 11-3-4(d)(2)(B)(i)](https://ecode360.com/51702313#51702765) — The owner must reside in the primary dwelling or in the accessory dwelling unit.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+- [City Code § 11-3-4(d)(1)(D)](https://ecode360.com/51702313#51702765) — The city expressly claims home-rule priority over House Bill 24-1152 for accessory dwelling units.
+
+### Johnstown · building both homes at once
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+The town’s filing clause states no simultaneous-construction exception. Requiring existing residency for this joint project would conflict if the state exception applies. Confirm the town’s application procedure.
+
+- [C.R.S. § 29-35-403(2)(b)](https://olls.info/crs/crs2026-title-29.pdf) — Owner occupancy cannot be required. Proof of residency can be required when applying to construct or convert a unit, except for simultaneous construction with a new primary dwelling. A separate exception covers a short-term rental license or permit.
+- [Town Code § 17-4-4(B)(2)(b)](https://ecode360.com/49253173#49250625) — The applicant must provide proof of owner residency when filing the application.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
 
 ## Conditional HOA conflicts over collection and fines
 
@@ -379,6 +400,16 @@ Test 7 unrelated adults against the same number of siblings. The siblings fit th
 - [Town Code § 16.10.020](https://ecode360.com/48018455#48018457) — One branch describes up to six unrelated people. The separate disability-related provision and listed non-household uses are excluded here.
 - [Town Code § 16.60.010](https://ecode360.com/48018810#48018811) — The mobile home district statement of intent describes one family per unit. Intent alone does not prove a binding occupancy rule.
 
+### Johnstown · historical zoning requirement unknown
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+The state exception has a third condition. The actual January 2024 zoning requirement must be established. Without it, the outcome remains open. No affected parcel is assumed to exist.
+
+- [C.R.S. § 29-35-403(2)(a), (3)(a)–(b)](https://olls.info/crs/crs2026-title-29.pdf) — A new space requires no usable existing space, a zone requiring at least one space for the primary unit on January 1, 2024, and a block where street parking is prohibited.
+- [Town Code § 17-4-4(B)(3)(f)](https://ecode360.com/49253173#49250625) — The text requires a new space if there is no existing off-street parking and on-street parking is prohibited.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+
 ## Different factual or legal scopes
 
 ### Beaver Creek Point · an addition with rooftop solar
@@ -435,6 +466,15 @@ The earlier opinion discusses probable prejudice. The later opinion quotes a dut
 
 - [Casper v. Pitkin, 24CA0719, ¶ 14](https://law.justia.com/cases/colorado/court-of-appeals/2025/24ca0719.html) — The quoted duty to preside is qualified by a reasonable inference of probable prejudice.
 - [People v. Julien, 01SC85](https://law.justia.com/cases/colorado/supreme-court/2002/01sc85-0.html) — A judge must not preside if bias will in all probability prevent fair treatment.
+
+### Woodmoor · older duplex restriction
+
+Design manual effective March 22, 2023 · date test only
+
+The modeled 2023 language falls outside this particular new-restriction test. No conclusion is drawn about local zoning, later amendments, transit-center restrictions or enforceability.
+
+- [C.R.S. § 38-33.3-106.5(6)](https://olls.info/crs/crs2026-title-38.pdf) — The restriction on new HOA barriers to zoning-allowed middle housing depends on recording, adoption or amendment from July 1, 2024 and the May 30, 2024 grandfather clause.
+- [Project Design Standards Manual, VIII. Building Elements](https://woodmoor.org/download/60/governing-documents/15079/wia-project-design-standards-manual-pdsm.pdf) — The 2023 manual states that only one single-family dwelling may be built on a lot and excludes duplexes.
 
 ## Compatible applications
 
@@ -748,13 +788,52 @@ The customer has provided proof and neither fee applies under these readings.
 - [Town Code § 5-13-4(E)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-15262) — The fee shall not apply to customers who provide proof of participation.
 - [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
 
+### Johnstown · adding to an existing home
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+The state expressly permits the residency check for this application. The exception does not establish a continuing residency duty.
+
+- [C.R.S. § 29-35-403(2)(b)](https://olls.info/crs/crs2026-title-29.pdf) — Owner occupancy cannot be required. Proof of residency can be required when applying to construct or convert a unit, except for simultaneous construction with a new primary dwelling. A separate exception covers a short-term rental license or permit.
+- [Town Code § 17-4-4(B)(2)(b)](https://ecode360.com/49253173#49250625) — The applicant must provide proof of owner residency when filing the application.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+
+### Johnstown · new parking space in a qualifying zone
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+All three state conditions are met here. A requirement for one new space fits the exception.
+
+- [C.R.S. § 29-35-403(2)(a), (3)(a)–(b)](https://olls.info/crs/crs2026-title-29.pdf) — A new space requires no usable existing space, a zone requiring at least one space for the primary unit on January 1, 2024, and a block where street parking is prohibited.
+- [Town Code § 17-4-4(B)(3)(f)](https://ecode360.com/49253173#49250625) — The text requires a new space if there is no existing off-street parking and on-street parking is prohibited.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+
+### Johnstown · 750-square-foot accessory unit
+
+Conditional application of Colorado ADU law · from June 30, 2025
+
+A 750-square-foot unit is on the upper boundary of the town’s range. Other permit requirements remain separate.
+
+- [C.R.S. §§ 29-35-402(18)(b), 29-35-403(2)(c), (3)(c)](https://olls.info/crs/crs2026-title-29.pdf) — The ordinary protected size range is 500 to 750 square feet. The local government may cap the unit at the size of the primary home.
+- [Town Code § 17-4-4(B)(3)(b)](https://ecode360.com/49253173#49250625) — On a lot at most 1.5 acres, the unit must be between 500 and 750 square feet and no larger than the main dwelling.
+- [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+
+### Douglas County · second accessory dwelling unit
+
+County code dated June 24, 2025 · state law in 2026
+
+A county may allow additional units. The 35-acre test is for a second unit, and the local review process does not guarantee approval.
+
+- [C.R.S. § 29-35-403(1), (3)(d)](https://olls.info/crs/crs2026-title-29.pdf) — The one-unit allowance does not prevent a local government from allowing multiple accessory units.
+- [Land Use Code § 1-325](https://ecode360.com/48762571#48762764) — A second unit may be allowed on at least 35 acres if one was already approved or built, subject to review.
+
 ## Automated wording review
 
-The scan visited 69,802 text records. The grammar recognized 131,911 fragments in 28,580 records. Lean and a separate Python implementation agreed on 14 opposite-phrase pairs in 3 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
+The scan visited 70,023 text records. The grammar recognized 132,135 fragments in 28,640 records. Lean and a separate Python implementation agreed on 14 opposite-phrase pairs in 3 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
 
 ## Priority and exception wording
 
-Lean resolved the target numbers of 108,797 explicit references against the C.R.S. index. 107,115 matched one record, 43 matched multiple records and 1,639 had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified 1,970 immediate markers.
+Lean resolved the target numbers of 108,829 explicit references against the C.R.S. index. 107,144 matched one record, 43 matched multiple records and 1,642 had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified 1,972 immediate markers.
 
 Three pairs had markers pointing both ways. Only the first involves competing time rules. The distinct legal questions in the other two pairs are readings supplied to Lean.
 

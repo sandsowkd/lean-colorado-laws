@@ -1,6 +1,6 @@
 """Incrementally resume municipal.codes downloads, obeying per-site crawl delays.
 
-Only downloads to cache. Run import_municipalcodes.py --cached-only to publish.
+Only downloads to cache. Run import_municipalcodes.py CACHE --merge to publish.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -9,7 +9,6 @@ import json
 import time
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
-from urllib.parse import urlsplit
 import subprocess
 from import_municipalcodes import OUTPUT
 
@@ -51,6 +50,8 @@ if __name__=='__main__':
     p.add_argument("work",type=Path)
     p.add_argument("--per-site",type=int,default=75)
     a=p.parse_args()
+    if a.per_site < 1: p.error('--per-site must be at least 1')
+    a.work.mkdir(parents=True,exist_ok=True)
     sites=json.loads((OUTPUT / "index.json").read_text())["collections"]
     with ThreadPoolExecutor(max_workers=len(sites)) as pool:
         futures=[pool.submit(resume,s,a.work,a.per_site) for s in sites if s["pending"]]

@@ -210,7 +210,29 @@ def protections : List Protection := [
   ⟨"Early payoff of an accepted plan", "38-33.3-209.5(7)(b)",
    "The unit owner may elect to pay off the remaining balance at any time during the plan.",
    ⟨["The unit owner entered a repayment plan under subsection (7)(a).",
-     "The owner wants to pay the remaining balance in full while the plan is in effect."],[]⟩⟩
+     "The owner wants to pay the remaining balance in full while the plan is in effect."],[]⟩⟩,
+  ⟨"Accessory unit at a detached home", "38-33.3-106.5(4) and 29-35-402 to -403",
+   "The covered association provision is void to the extent it imposes this prohibited restriction on the creation of an accessory dwelling unit. This covers both earlier and later provisions.",
+   ⟨["The site is in a subject jurisdiction under section 29-35-402(21) or a certified ADU supportive jurisdiction.",
+     "The proposal is for a qualifying accessory dwelling unit at a single-unit detached dwelling.",
+     "The restriction is of a kind prohibited by section 29-35-403, accounting for the parcel and all exceptions."],
+    ["This is a reasonable restriction as defined in section 38-33.3-106.5(4)(c)."]⟩⟩,
+  ⟨"Housing in a transit or neighborhood center", "38-33.3-106.5(5) and 29-35-103, 29-35-202",
+   "A provision restricting housing development more than the applicable local law is void on these facts, whether adopted before or after May 13, 2024.",
+   ⟨["The property lies within a statutory transit center or neighborhood center.",
+     "A declaration, bylaw or rule restricts housing development more than the applicable local law in that center."],[]⟩⟩,
+  ⟨"New restriction on a zoning-allowed ADU", "38-33.3-106.5(6)",
+   "The association may not prohibit or restrict construction of this accessory dwelling unit under subsection (6). Other permitting duties still apply.",
+   ⟨["The unit will be on the same lot as an existing or proposed primary residence.",
+     "Local zoning otherwise allows construction of the accessory dwelling unit.",
+     "The declaration was recorded, or the bylaw or rule adopted or amended, on or after July 1, 2024."],
+    ["The governing instrument already contained this restriction on May 30, 2024."]⟩⟩,
+  ⟨"New restriction on middle housing", "38-33.3-106.5(6)",
+   "The association may not prohibit or restrict this construction under subsection (6). This does not dispense with permits.",
+   ⟨["The project is a two-to-four-unit residential structure, townhome building or cottage cluster of up to four units.",
+     "Local zoning otherwise allows that use on the property.",
+     "The declaration was recorded, or the bylaw or rule adopted or amended, on or after July 1, 2024."],
+    ["The governing instrument already contained this restriction on May 30, 2024."]⟩⟩
 ]
 
 /-- Enumerate each complete truth assignment so the browser displays a Lean

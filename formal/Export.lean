@@ -1,4 +1,4 @@
-import ColoradoLaw.Review
+import ColoradoLaw.Completion
 
 open Lean ColoradoLaw
 
@@ -25,7 +25,10 @@ private def effectLabel : Effect → String
   | .wageFloor cents => s!"Minimum wage ({cents} cents/hour)"
 
 private def comparisonJson (comparison : Comparison) : Json :=
+  let review := comparison.finding == .needsReview
   Json.mkObj [
+    ("openFacts",toJson (if review then comparison.openFacts else [])),
+    ("resolutions",toJson (if review then comparison.reviews.map findingKey else [])),
     ("id", toJson comparison.id), ("title", toJson comparison.title),
     ("finding", toJson (findingKey comparison.finding)),
     ("period", toJson comparison.period), ("jurisdictions", toJson comparison.jurisdictionIds),
@@ -39,4 +42,4 @@ private def comparisonJson (comparison : Comparison) : Json :=
   ]
 
 def main : IO Unit :=
-  IO.println (toJson ((ColoradoLaw.fullRegister ++ Collections.conflicts ++ Collections.compatible ++ Education.checks ++ Review.checks).map comparisonJson)).compress
+  IO.println (toJson (ColoradoLaw.publishedComparisons.map comparisonJson)).compress

@@ -200,3 +200,9 @@ dialog p{margin-top:12px;color:var(--muted);font-size:13px}
 .period-controls p{font-size:12px;margin:0;color:#41554b}
 .period-controls a{text-decoration:underline}
 .date-outcome{font-weight:600;background:#e0ecd8;padding:10px 12px;border-radius:5px;font-size:14px}
+.model-questions{background:var(--sage);border-radius:7px;padding:15px;margin-top:15px;font-size:13px}
+.model-questions h3{font-size:16px}
+.model-questions p{margin:7px 0 12px}
+.model-questions label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0}
+.model-questions select{padding:5px;border:1px solid #bccaba;background:var(--paper);border-radius:4px;flex:none}
+.model-questions output{display:block;margin-top:12px;font-weight:700;color:var(--forest)}
