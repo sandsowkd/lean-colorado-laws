@@ -1,0 +1,655 @@
+# Colorado conflict register
+
+This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. Lean verifies their logical consequences. No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.
+
+| Category | Comparisons |
+| --- | ---: |
+| Conditional municipal conflicts | 3 |
+| Conditional HOA conflicts over collection and fines | 5 |
+| Local smoking provisions below the modeled state floor | 10 |
+| Conflicts addressed by courts under the law then before them | 7 |
+| Older HOA wording and subsequent resolutions | 2 |
+| Unresolved applicability or implementation | 2 |
+| Different factual or legal scopes | 4 |
+| Compatible applications | 30 |
+
+The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
+
+## Conditional municipal conflicts
+
+### Johnstown and relationship-based occupancy limits
+
+Published text · conditional application of the 2026 HOME Act
+
+Six unrelated people exceed even the discretionary cap of five. Six siblings pass the kinship test with the same dwelling and headcount. Applying that distinction clashes with the state prohibition. This is a test of the cited text. Application of the state statute, home-rule issues and actual enforcement require separate review.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [Johnstown Municipal Code § 17-4-3(H)](https://ecode360.com/49253173#49250504) — The published standard limits an unrelated household to three people. The director may approve up to five. Group homes are exempt.
+
+### Wiggins and relationship-based occupancy limits
+
+Published text · conditional application of the 2026 HOME Act
+
+Four unrelated people exceed three. With two related hosts and the same two independent roomers, there are at most three mutually unrelated occupants. This reads the condition as an occupancy limit and counts the related hosts as one group. This is a test of the cited text. Application of the state statute, home-rule issues and actual enforcement require separate review.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [Wiggins Code § 153.058(A)](https://codelibrary.amlegal.com/codes/wigginsco/latest/wiggins_co/0-0-0-4728) — For an accessory rental of rooms, the published condition limits the total number of unrelated occupants, including roomers, to three.
+
+### Northglenn and relationship-based occupancy limits
+
+Published text · conditional application of the 2026 HOME Act
+
+The modeled cap is six for unrelated occupants. The city expressly disputes state priority. The result is conditional on state law governing and this definition being applied to limit occupancy. This is a test of the cited text. Application of the state statute, home-rule issues and actual enforcement require separate review.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [Northglenn Municipal Code § 11-7-7(a)(4)–(7), (b)](https://ecode360.com/51705100#51705579) — The city expressly claims local priority over the HOME Act for its household definition. The definition limits an unrelated group to two per bedroom plus two.
+- [Northglenn Municipal Code § 11-7-6, Family](https://ecode360.com/51705100#51705450) — The definition uses separate alternatives for related and unrelated occupants.
+
+## Conditional HOA conflicts over collection and fines
+
+### Castle Pines · interest on assessments
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+At simple interest, 2% monthly is 24% over a year. For $1,000 outstanding, that gives $240 against a state ceiling of $80. The posted scan dates to 2014. Confirm any later collection policy before applying it.
+
+- [C.R.S. § 38-33.3-209.5(8)(a)](https://olls.info/crs/crs2026-title-38.pdf) — An association may not charge more than eight percent per year in interest on unpaid assessments, fines or fees.
+- [Collection Policy § 3 (2014)](https://thevillagecastlepines.com/wp-content/uploads/2024/05/CollectionPolicy.pdf) — An overdue assessment bears interest from the due date at two percent per month.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Castle Pines · payment credited to fees first
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+With $100 due in assessments and $40 in fees, applying $60 to fees first credits just $20 to assessments. State law requires all $60 there. Only exercising that option conflicts in this example. Paying the full $140 would erase the difference.
+
+- [C.R.S. § 38-33.3-316.3(4)](https://olls.info/crs/crs2026-title-38.pdf) — With unpaid assessments and other unpaid charges, a payment to the association goes first to assessments. Only the remainder goes to other amounts.
+- [Collection Policy § 6 (2014)](https://thevillagecastlepines.com/wp-content/uploads/2024/05/CollectionPolicy.pdf) — The association reserves a choice to credit legal fees and other costs before assessments.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Woodmoor · fines on consecutive days
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+The schedule adds $25 every day. If this is a daily fine against the owner, the frequency conflicts even before total fines reach $500. Check how the association classifies the charge and whether a replacement schedule controls.
+
+- [C.R.S. § 38-33.3-209.5(1.7)(b)(I)(B)](https://olls.info/crs/crs2026-title-38.pdf) — The association may not impose fines for governing-document violations on a daily basis against a unit owner.
+- [WIA Schedule of Fines, p. 1](https://woodmoor.org/download/60/governing-documents/15073/wia-schedule-of-fines.pdf) — The schedule lists $250 for an architectural violation and $500 for exterior maintenance. Each row adds $25 per day if an uncured violation persists after a specified date.
+- [WIA Rules and Regulations, D. Fines and Sanctions (May 27, 2026)](https://woodmoor.org/download/60/governing-documents/20125/wia-rules-and-regulations-final-adopted.pdf) — The rules say that each day of a continuing violation may be considered a separate violation. They describe a fine as a personal obligation that may create a lien which may be foreclosed. The document also states that WIA complies with state law.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Woodmoor · total fine for a single violation
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+Ten daily additions reach $500 and the eleventh reaches $525. This cap comparison assumes one continuous violation throughout. Treating separate incidents as separate violations would change the analysis. The daily-frequency test is independent.
+
+- [C.R.S. § 38-33.3-209.5(1.7)(b)(III)(A)](https://olls.info/crs/crs2026-title-38.pdf) — For a violation outside the public health and safety category, the total fines for that violation may not exceed $500.
+- [WIA Schedule of Fines, p. 1](https://woodmoor.org/download/60/governing-documents/15073/wia-schedule-of-fines.pdf) — The schedule lists $250 for an architectural violation and $500 for exterior maintenance. Each row adds $25 per day if an uncured violation persists after a specified date.
+- [WIA Rules and Regulations, D. Fines and Sanctions (May 27, 2026)](https://woodmoor.org/download/60/governing-documents/20125/wia-rules-and-regulations-final-adopted.pdf) — The rules say that each day of a continuing violation may be considered a separate violation. They describe a fine as a personal obligation that may create a lien which may be foreclosed. The document also states that WIA complies with state law.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Woodmoor · foreclosure for fines alone
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+Under the broad reading, carrying out the foreclosure would clash with the statute. Recording a lien is distinct from foreclosing. The policy can be read subject to state limits, and the example supplies no evidence of actual foreclosure.
+
+- [C.R.S. § 38-33.3-209.5(8)(c)](https://olls.info/crs/crs2026-title-38.pdf) — An assessment lien cannot be foreclosed for fines alone or for those fines and their associated collection costs or attorney fees.
+- [WIA Rules and Regulations, D. Fines and Sanctions (May 27, 2026)](https://woodmoor.org/download/60/governing-documents/20125/wia-rules-and-regulations-final-adopted.pdf) — The rules say that each day of a continuing violation may be considered a separate violation. They describe a fine as a personal obligation that may create a lien which may be foreclosed. The document also states that WIA complies with state law.
+- [C.R.S. § 38-33.3-316(1)(a)](https://olls.info/crs/crs2026-title-38.pdf) — A fine may be subject to a statutory lien without being subject to foreclosure under the act.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+## Local smoking provisions below the modeled state floor
+
+### Haxtun · Smoking in a rented hotel room
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(dd), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The state ban expressly includes hotel and motel rooms. The former hotel exception was repealed.
+- [§ 93.04(C)](https://codelibrary.amlegal.com/codes/haxtunco/latest/haxtun_co/0-0-0-1877) — The local text allows an exception for rented hotel or motel rooms within a 25% limit.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Winter Park · Smoking in a rented hotel room
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(dd), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The state ban expressly includes hotel and motel rooms. The former hotel exception was repealed.
+- [§ 4-11-4(A)(3)](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-2017) — The local text allows an exception for rented hotel or motel rooms within a 25% limit.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Vail · Smoking in a rented hotel room
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(dd), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The state ban expressly includes hotel and motel rooms. The former hotel exception was repealed.
+- [§ 5-4-3(A)(4)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-3448) — The local text allows an exception for rented hotel or motel rooms within a 25% limit.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Northglenn · Smoking in a small private workplace
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(k)(I), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The indoor smoking ban covers nonexempt workplaces regardless of employee count or public access.
+- [§ 9-14-5(1)(g)](https://ecode360.com/51681925#51682010) — The published clause excepts a workplace closed to the public under the control of an employer with at most three employees.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Haxtun · Smoking in a small private workplace
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(k)(I), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The indoor smoking ban covers nonexempt workplaces regardless of employee count or public access.
+- [§ 93.04(G)](https://codelibrary.amlegal.com/codes/haxtunco/latest/haxtun_co/0-0-0-1877) — The published clause excepts a workplace closed to the public under the control of an employer with at most three employees.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Winter Park · Smoking in a small private workplace
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(k)(I), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The indoor smoking ban covers nonexempt workplaces regardless of employee count or public access.
+- [§ 4-11-4(A)(6)](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-2017) — The published clause excepts a workplace closed to the public under the control of an employer with at most three employees.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Vail · Smoking in a small private workplace
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(k)(I), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The indoor smoking ban covers nonexempt workplaces regardless of employee count or public access.
+- [§ 5-4-3(A)(6)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-3448) — The published clause excepts a workplace closed to the public under the control of an employer with at most three employees.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Vail · Smoking on an indoor theater stage
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(x), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The statewide restriction covers theaters.
+- [§ 5-4-3(A)(7)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-3448) — Vail lists performers smoking as part of a theater stage production.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Vail · Smoking in an assisted living facility
+
+Published code compared with 2026 C.R.S.
+
+The cited local language is less restrictive for this scenario. State law still prohibits smoking here. The model treats local permission as relief from the municipal ban only. The test does not determine the validity of an older ordinance.
+
+- [C.R.S. §§ 25-14-204(1)(ee), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — The statewide restriction covers assisted living facilities.
+- [§ 5-4-3(A)(8)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-3448) — The local text lists enclosed, ventilated smoking areas restricted to residents and their guests.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+### Northglenn’s hotel-room smoking exception
+
+2026 C.R.S. and published Northglenn code
+
+The published municipal exemption is less stringent in this hotel-room scenario. The state prohibition still applies. This is a comparison of published provisions and does not rely on a judicial holding about Northglenn.
+
+- [C.R.S. §§ 25-14-204(1)(dd), 25-14-205](https://olls.info/crs/crs2026-title-25.pdf) — Colorado prohibits smoking in hotel and motel rooms. The scenario excludes the separately listed statutory exceptions.
+- [Northglenn Municipal Code § 9-14-5(1)(c)](https://ecode360.com/51681925#51682010) — The city’s published code exempts rented hotel and motel rooms from its local restriction if no more than 25% of the rooms are designated for smoking.
+- [C.R.S. § 25-14-207(2)(a)(I)](https://olls.info/crs/crs2026-title-25.pdf) — Local smoking regulations cannot be less stringent than Part 2, subject to specified entryway exceptions.
+
+## Conflicts addressed by courts under the law then before them
+
+### Westminster · penalty ceiling for theft under $300
+
+Colorado Supreme Court · December 22, 2025
+
+A sentence of 11 days with no fine fits the challenged municipal ceiling and exceeds the state ceiling. This is a mathematical witness to the difference. It is not a sentence imposed in the case.
+
+- [C.R.S. §§ 18-4-401(2)(b), 18-1.3-503(1.5) (2025)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — For the offense as litigated, the state caps were 10 days and 300 dollars.
+- [Westminster Code §§ 6-3-1(A)(1), (I), 1-8-1(A)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — The provisions before the Court authorized up to 364 days in jail and a $2,650 fine.
+- [People v. Camp, 2025 CO 64, ¶¶ 3–5, 8–17, 59–61](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — State caps preempt the municipal penalties to the extent they exceed the corresponding state caps for identical conduct. The Court allowed municipal prosecution to continue.
+
+### Aurora · penalty ceiling for motor vehicle trespass
+
+Colorado Supreme Court · December 22, 2025
+
+A sentence of 121 days with no fine fits the challenged municipal ceiling and exceeds the state ceiling. This is a mathematical witness to the difference. It is not a sentence imposed in the case.
+
+- [C.R.S. §§ 18-4-503(1)(c), (2)(b), 18-1.3-501(1)(a.5) (2025)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — For the offense as litigated, the state caps were 120 days and 750 dollars.
+- [Aurora Code §§ 94-83, 1-13(a)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — The provisions before the Court authorized up to 364 days in jail and a $2,650 fine.
+- [People v. Camp, 2025 CO 64, ¶¶ 3–5, 8–17, 59–61](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — State caps preempt the municipal penalties to the extent they exceed the corresponding state caps for identical conduct. The Court allowed municipal prosecution to continue.
+
+### Aurora · penalty ceiling for third-degree trespass
+
+Colorado Supreme Court · December 22, 2025
+
+A sentence of 11 days with no fine fits the challenged municipal ceiling and exceeds the state ceiling. This is a mathematical witness to the difference. It is not a sentence imposed in the case.
+
+- [C.R.S. §§ 18-4-504(1)–(2), 18-1.3-503(1.5) (2025)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — For the offense as litigated, the state caps were 10 days and 300 dollars.
+- [Aurora Code §§ 94-71(a)(6), 1-13(a)](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — The provisions before the Court authorized up to 364 days in jail and a $2,650 fine.
+- [People v. Camp, 2025 CO 64, ¶¶ 3–5, 8–17, 59–61](https://law.justia.com/cases/colorado/supreme-court/2025/24sa276.html) — State caps preempt the municipal penalties to the extent they exceed the corresponding state caps for identical conduct. The Court allowed municipal prosecution to continue.
+
+### Aurora · early removal of housing commissioners
+
+Unpublished Colorado Court of Appeals decision · April 9, 2026
+
+The described early removals conflicted with the state removal procedure. This unpublished decision is included for the outcome in that case. No precedential effect or later appellate disposition is assumed.
+
+- [C.R.S. § 29-4-208 (2025)](https://law.justia.com/cases/colorado/court-of-appeals/2026/25ca0831.html) — Under the court’s reading, removal must proceed through the mayor with statutory cause, notice of charges and an opportunity to be heard.
+- [2024 ordinance as described in ¶¶ 3–4, 29–32](https://law.justia.com/cases/colorado/court-of-appeals/2026/25ca0831.html) — Shortening and staggering existing terms would have ended six commissioners’ appointments early.
+- [Housing Authority of Aurora v. City of Aurora, No. 25CA0831, ¶¶ 29–34](https://law.justia.com/cases/colorado/court-of-appeals/2026/25ca0831.html) — The panel held that the removal provision superseded the ordinance. The decision is marked unpublished under C.A.R. 35(e).
+
+### Black Hawk’s bicycle ban on Gregory Street
+
+Historical · decided February 4, 2013
+
+The modeled municipal ban prohibits what the state traffic law protected on Gregory Street in the absence of a suitable alternate bikeway. The statute, ordinance and facts are those litigated in Webb.
+
+- [Former C.R.S. §§ 42-4-109(11), 42-4-110(1), 42-4-111(1)(h)](https://cases.justia.com/colorado/supreme-court/11sc536.pdf?ts=1462305983) — The Court read state traffic law to protect travel by bicycle against local bans unless a suitable alternate bikeway meets the statutory conditions.
+- [Black Hawk Municipal Code § 8-111 and Ordinance 2010-3, as litigated](https://cases.justia.com/colorado/supreme-court/11sc536.pdf?ts=1462305983) — The city prohibited riding bicycles on streets designated by the city manager, including Gregory Street.
+- [Webb v. City of Black Hawk, 2013 CO 9, ¶¶ 43–46](https://cases.justia.com/colorado/supreme-court/11sc536.pdf?ts=1462305983) — The Court held the ordinance preempted where the city failed to provide a suitable alternate route.
+
+### Longmont’s hydraulic fracturing ban
+
+Historical · decided May 2, 2016
+
+Lean verifies the classification using the Colorado Supreme Court’s recorded material-impediment finding under the statutory regime litigated in 2016.
+
+- [Former Oil and Gas Conservation Act and commission rules](https://cases.justia.com/colorado/supreme-court/2016-15sc667.pdf) — The then-current state regulatory scheme recognized and regulated the technique and the handling of its wastes. See 2016 CO 29, ¶¶ 50–54.
+- [Longmont Charter art. XVI, as litigated](https://cases.justia.com/colorado/supreme-court/2016-15sc667.pdf) — The charter amendment banned fracking and storage and disposal of fracking wastes within the city.
+- [City of Longmont v. Colo. Oil & Gas Ass’n, 2016 CO 29, ¶¶ 42, 50–54](https://cases.justia.com/colorado/supreme-court/2016-15sc667.pdf) — The Court held that the complete ban materially impeded the state interest and was preempted by operational conflict.
+
+### Fort Collins’s five-year fracking moratorium
+
+Historical · decided May 2, 2016
+
+Lean verifies the classification using the Court’s recorded holding about the five-year moratorium under the state law in effect for that case.
+
+- [Former Oil and Gas Conservation Act and commission rules](https://cases.justia.com/colorado/supreme-court/2016-15sc668.pdf) — Under the then-current state scheme, the Court found an interest in the efficient and responsible development of oil and gas. See 2016 CO 28, ¶¶ 27–30.
+- [Citizen-initiated ordinance (2013); former Fort Collins Code § 12-135](https://cases.justia.com/colorado/supreme-court/2016-15sc668.pdf) — The voter-initiated measure imposed a five-year moratorium on fracking and storage of its waste products within the city.
+- [City of Fort Collins v. Colo. Oil & Gas Ass’n, 2016 CO 28, ¶¶ 30, 39–40](https://cases.justia.com/colorado/supreme-court/2016-15sc668.pdf) — The Court held the five-year moratorium preempted by operational conflict and reserved the question of a materially shorter moratorium.
+
+## Older HOA wording and subsequent resolutions
+
+### Green Valley Ranch · older garden restriction
+
+Earlier wording · 2020 guidelines compared with 2026 law
+
+The older placement restriction would conflict if applied today. The same HOA published a resolution effective August 16, 2023 expressly allowing front-yard gardens. This is a version comparison, not evidence of present enforcement.
+
+- [C.R.S. § 38-33.3-106.5(1)(i.5)(I)(D), (V)–(VI)](https://olls.info/crs/crs2026-title-38.pdf) — For a detached single-family home, the association may regulate design but may not prohibit vegetable gardens in front, side or back yards. Safety, fire protection and protective structural restrictions are preserved.
+- [Residential Improvement Guidelines § 3.45 (2020)](https://www.gvrhoa.com/_files/ugd/35c3df_c2db77bd597947e1a812bf83aa761814.pdf) — The 2020 guidelines limit vegetable gardens to the rear or side yard.
+- [Xeriscaping and Gardens Resolution, part b (August 16, 2023)](https://www.gvrhoa.com/_files/ugd/35c3df_e4875dabc5cc4d4eb5db11aa14b7e2d3.pdf) — The resolution expressly permits vegetable gardens in the front, back and side yards.
+
+### Green Valley Ranch · superseded political sign deadline
+
+Replaced September 7, 2021 · comparison against 2026 law
+
+An election-specific cutoff would clash with the state protection if enforced today. Section 1.2 of the 2021 resolution expressly replaced this section. The comparison does not claim a conflict during a period of concurrent legal effect.
+
+- [C.R.S. § 38-33.3-106.5(1)(c)](https://olls.info/crs/crs2026-title-38.pdf) — The association cannot regulate noncommercial yard or window signs on the basis of their message. Reasonable content-neutral rules are allowed.
+- [Residential Improvement Guidelines § 3.80(A) (2020)](https://www.gvrhoa.com/_files/ugd/35c3df_c2db77bd597947e1a812bf83aa761814.pdf) — The earlier political-sign clause disallows display more than 45 days before the election.
+- [Flags and Signs Resolution §§ 1.2, 3, 5 (September 7, 2021)](https://www.gvrhoa.com/_files/ugd/35c3df_1650d0cdf7564f96b871dc041a6b6374.pdf) — Section 1.2 expressly replaces §§ 3.39, 3.40 and 3.80 of the earlier guidelines. The replacement regulates signs by number, size and location and addresses commercial messages separately.
+
+## Unresolved applicability or implementation
+
+### The Pinery · sign exceptions in 14 covenant filings
+
+Earlier recorded language · applicability unresolved
+
+The text distinguishes professional and sale or rental signs by size. Coverage, the applicable filing, amendments, the reason for denial and the validity of any neutral size limit remain unknown. The fourteen filings are alternatives for different properties. The model leaves the result open.
+
+- [C.R.S. § 38-33.3-106.5(1)(c)](https://olls.info/crs/crs2026-title-38.pdf) — A covered association cannot restrict a noncommercial yard or window sign by its message. Reasonable content-neutral rules may apply.
+- [Filing 1, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-1.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 2B, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-2b.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 3D, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-3d.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 6A, covenant 7](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-6a.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 7, covenant 7](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-7.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 1C, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-1c.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 3A/B, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-3a-b.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 4A, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-4a.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 8, covenant 7](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-8.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 2, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-2.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 5A, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-5a.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 2A, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-2a.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 3C, covenant 8](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-3c.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Filing 6, covenant 7](https://www.pinery.org/sites/default/files/media/documents/pinery-filing-6.pdf) — The posted text lists an exception for a professional sign up to one square foot and a sale or rental sign up to five square feet, plus a builder exception.
+- [Covenant directory](https://www.pinery.org/arc-covenants) — The association cautions that the posted copies are informational and directs readers to their specific filings and architectural standards.
+
+### Boulder Valley · consent for grade placement
+
+JEG-R revised June 2002 · placement practice unresolved
+
+Choosing a proposed grade and obtaining parental consent can coexist. Implementation over an objection would raise a conflict, but the regulation does not establish such a practice. This case remains open.
+
+- [C.R.S. § 22-33-104.5(4)](https://olls.info/crs/crs2026-title-22.pdf) — Placement at the grade level deemed most appropriate requires parental or guardian consent.
+- [Regulation JEG-R](https://www.bvsd.org/about/board-of-education/policies/policy/~board/j-policies/post/jeg-r) — The principal determines the appropriate grade and may consider documentation and testing. The cited passage does not say consent may be disregarded.
+
+## Different factual or legal scopes
+
+### Beaver Creek Point · an addition with rooftop solar
+
+Unpublished Colorado Court of Appeals decision · July 24, 2025
+
+The panel distinguished a denial of the addition from an effective prohibition on solar panels. With that finding as an input, the statutory bar is outside this scenario. This does not resolve the association’s other obligations.
+
+- [C.R.S. §§ 38-33.3-106.5(1.5), 38-30-168 (2024)](https://law.justia.com/cases/colorado/court-of-appeals/2025/23ca1519.html) — An association may not effectively prohibit a qualifying renewable energy generation device.
+- [Design decision described in ¶¶ 2–4, 28–30](https://law.justia.com/cases/colorado/court-of-appeals/2025/23ca1519.html) — The association refused an addition that included a garage and deck. The solar equipment was not integrated with those structures.
+- [2001 Beaver Creek Point Ass’n v. Malahide, No. 23CA1519, ¶¶ 28–30](https://law.justia.com/cases/colorado/court-of-appeals/2025/23ca1519.html) — The panel upheld the rejection of this solar claim. Other matters were remanded. The decision is unpublished.
+
+### Colorado Springs · provisional and cured mail ballots
+
+Published election rules · 2026 C.R.S.
+
+The provisional-ballot prohibition has a different trigger. The example concerns a nonprovisional ballot from a verified voter who resolved a signature mismatch.
+
+- [C.R.S. § 1-8.5-106](https://olls.info/crs/crs2026-title-01.pdf) — A provisional ballot must not be counted when voter registration cannot be verified.
+- [City Code § 5.1.121(B)](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/colo_spgs_co/0-0-0-6262) — The cited provision calls for counting an otherwise valid ballot after timely confirmation with a copy of identification.
+
+### Colorado Springs · animal license types
+
+Published licensing provisions · 2026 C.R.S.
+
+The word license refers to different instruments. The state farm licensing condition does not apply to this city dog license.
+
+- [C.R.S. § 35-41.5-106(2)](https://olls.info/crs/crs2026-title-35.pdf) — The section restricts issuance of an alternative livestock farm license.
+- [City Code § 6.8.104](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-7181) — The municipal licensing text concerns dogs and cats.
+
+### St. Vrain Valley · age six and the notice procedure
+
+Published scope · verify notice separately
+
+The policy’s introductory age range misses the notice example at six. Silence in this procedure does not waive the statute or bar a parent from giving notice.
+
+- [C.R.S. § 22-33-104.5(3)(e)(I)–(III)](https://olls.info/crs/crs2026-title-22.pdf) — The notice exemption ends at six. A parent need not establish the program before seven. The statute separately addresses the end of the program and notice requirement.
+- [Policy IHBG introduction and § 1](https://www.svvsd.org/wp-content/uploads/2020/11/IHBG.pdf) — The procedures expressly address children who have attained seven and are below sixteen.
+
+## Compatible applications
+
+### Green Valley Ranch · front-yard gardens
+
+Resolution effective August 16, 2023 · 2026 C.R.S.
+
+The 2023 resolution allows a detached homeowner’s front-yard vegetable garden on the assumed facts. This newer text addresses the apparent conflict in the 2020 guidelines.
+
+- [C.R.S. § 38-33.3-106.5(1)(i.5)(I)(D), (V)–(VI)](https://olls.info/crs/crs2026-title-38.pdf) — For a detached single-family home, the association may regulate design but may not prohibit vegetable gardens in front, side or back yards. Safety, fire protection and protective structural restrictions are preserved.
+- [Xeriscaping and Gardens Resolution, part b (August 16, 2023)](https://www.gvrhoa.com/_files/ugd/35c3df_e4875dabc5cc4d4eb5db11aa14b7e2d3.pdf) — The resolution expressly permits vegetable gardens in the front, back and side yards.
+
+### Green Valley Ranch · replacement sign policy
+
+Resolution effective September 7, 2021 · 2026 C.R.S.
+
+The 2021 replacement allows the modeled single noncommercial sign under the stated neutral limits. This test does not adjudicate the reasonableness of every restriction.
+
+- [C.R.S. § 38-33.3-106.5(1)(c)](https://olls.info/crs/crs2026-title-38.pdf) — The association cannot regulate noncommercial yard or window signs on the basis of their message. Reasonable content-neutral rules are allowed.
+- [Flags and Signs Resolution §§ 1.2, 3, 5 (September 7, 2021)](https://www.gvrhoa.com/_files/ugd/35c3df_1650d0cdf7564f96b871dc041a6b6374.pdf) — Section 1.2 expressly replaces §§ 3.39, 3.40 and 3.80 of the earlier guidelines. The replacement regulates signs by number, size and location and addresses commercial messages separately.
+
+### Green Valley Ranch · commercial advertising flag
+
+Resolution effective September 7, 2021 · 2026 C.R.S.
+
+A commercial product advertisement falls within the statute’s express exception. This comparison does not cover noncommercial notices.
+
+- [C.R.S. § 38-33.3-106.5(1)(a)](https://olls.info/crs/crs2026-title-38.pdf) — The state expressly allows associations to prohibit flags bearing commercial messages.
+- [Flags and Signs Resolution § 4.4](https://www.gvrhoa.com/_files/ugd/35c3df_1650d0cdf7564f96b871dc041a6b6374.pdf) — The resolution prohibits flags with commercial messages or advertisements.
+
+### Highlands Ranch · front-yard gardens
+
+Guidelines updated June 2025 · 2026 C.R.S.
+
+Both texts accommodate a compliant front-yard vegetable garden. The test assumes all applicable design conditions have been satisfied.
+
+- [C.R.S. § 38-33.3-106.5(1)(i.5)(I)(D), (V)–(VI)](https://olls.info/crs/crs2026-title-38.pdf) — For a detached single-family home, the association may regulate design but may not prohibit vegetable gardens in front, side or back yards. Safety, fire protection and protective structural restrictions are preserved.
+- [Residential Improvement Guidelines § 2.34](https://hrcaonline.org/Portals/0/Documents/covenants/2025-06_ResidentialmprovementGuidelines.pdf?ver=3ZUlKLMOpiB58cPyCpGDJw%3d%3d) — Vegetable gardens are allowed in the front, back and side yards. Architectural approval may be required.
+
+### Highlands Ranch · screened retractable clothesline
+
+Guidelines updated June 2025 · 2026 C.R.S.
+
+The approval exception accommodates the qualifying line. Independent supplemental declarations are outside this example.
+
+- [C.R.S. § 38-33.3-106.7(1)(b)(V), (2)–(3)](https://olls.info/crs/crs2026-title-38.pdf) — The statute protects qualifying retractable clotheslines against effective prohibition, with exceptions for specified property interests, aesthetics and safety.
+- [Residential Improvement Guidelines § 2.18](https://hrcaonline.org/Portals/0/Documents/covenants/2025-06_ResidentialmprovementGuidelines.pdf?ver=3ZUlKLMOpiB58cPyCpGDJw%3d%3d) — The guidelines dispense with approval for screened backyard lines that are retracted or removed after use.
+
+### Poudre School District · smoking on school property
+
+Published policy ADC · 2026 C.R.S.
+
+The visitor ban matches the policy content required by state law in this scenario. The state duty falls on the district board.
+
+- [C.R.S. § 25-14-103.5(3)(a)(I), (4)](https://olls.info/crs/crs2026-title-25.pdf) — District boards must adopt and enforce a prohibition on tobacco use on school property. Subsection (4) excludes limited classroom demonstrations of tobacco hazards.
+- [Policy ADC](https://resources.finalsite.net/images/v1782927890/psdschoolsorg9/jjdmmao6ntpq2tywvhc5/ADC.pdf) — The policy forbids students, staff and the public from using tobacco on school property.
+
+### St. Vrain Valley School District · smoking on school property
+
+Published policy ADC · 2026 C.R.S.
+
+The visitor ban matches the policy content required by state law in this scenario. The state duty falls on the district board.
+
+- [C.R.S. § 25-14-103.5(3)(a)(I), (4)](https://olls.info/crs/crs2026-title-25.pdf) — District boards must adopt and enforce a prohibition on tobacco use on school property. Subsection (4) excludes limited classroom demonstrations of tobacco hazards.
+- [Policy ADC](https://www.svvsd.org/wp-content/uploads/2020/08/ADC.pdf) — The policy forbids students, staff and the public from using tobacco on school property.
+
+### Denver Public Library · indoor tobacco smoking
+
+Published library use policy · 2026 C.R.S.
+
+Both texts prohibit the modeled indoor smoking.
+
+- [C.R.S. § 25-14-204(1)(v), (z)](https://olls.info/crs/crs2026-title-25.pdf) — The state smoking prohibition covers indoor public buildings and libraries, subject to statutory exceptions.
+- [Library Use Policy, Healthy and Clean Environment](https://www.denverlibrary.org/node/176) — The library maintains a smoke-free environment.
+
+### Smoking inside a Glendale municipal library
+
+2026 C.R.S. and published Glendale code
+
+Both published rules prohibit smoking tobacco in the stated indoor city-controlled library scenario.
+
+- [C.R.S. § 25-14-204(1)(v), (z)](https://olls.info/crs/crs2026-title-25.pdf) — The state smoking prohibition covers indoor public buildings and libraries, subject to statutory exceptions.
+- [Glendale Municipal Code §§ 8.28.010–.020](https://ecode360.com/47869259#47869262) — Smoking is unlawful in all enclosed areas of buildings or facilities controlled by the city.
+
+### Smoking on an RTD passenger bus
+
+2026 C.R.S. and published RTD Code of Conduct
+
+The district’s passenger-bus rule and the statewide indoor smoking rule impose the same prohibition for the stated tobacco-smoking scenario.
+
+- [C.R.S. § 25-14-204(1)(c)](https://olls.info/crs/crs2026-title-25.pdf) — Colorado prohibits smoking in government-owned or operated means of mass transportation, including buses.
+- [RTD Code of Conduct ¶ 9](https://www.rtd-denver.com/transit-police/code-of-conduct) — Rule 9 prohibits smoking or vaping any substance and the use of chewing tobacco on any RTD vehicle or within prohibited areas.
+
+### Tobacco use on Boulder Valley school property
+
+2026 C.R.S. and policy revised December 11, 2018
+
+Both provisions call for prohibiting a visitor from smoking tobacco on Boulder Valley school property in the stated scenario. The state provision is modeled as the required content of district policy. Other products, possession, remedies and school demonstrations are outside this comparison.
+
+- [C.R.S. § 25-14-103.5(3)(a)(I), (4)](https://olls.info/crs/crs2026-title-25.pdf) — District boards must adopt and enforce a prohibition on tobacco use on school property. Subsection (4) excludes limited classroom demonstrations of tobacco hazards.
+- [Board Policy ADC](https://www.bvsd.org/about/board-of-education/policies/policy/~board/a-policies/post/adc) — The published policy prohibits smoking and other tobacco or nicotine use by staff, students and members of the public on school property.
+
+### Smoking inside a Boulder County tobacco shop
+
+2026 C.R.S. and Boulder County Ordinance 2021-1
+
+The state's exception removes its own general prohibition for this scenario. The county prohibition can apply alongside that exception because § 25-14-207 preserves otherwise applicable smoking restrictions and authorizes local smoking regulations.
+
+- [C.R.S. § 25-14-205(1)(d)](https://olls.info/crs/crs2026-title-25.pdf) — Part 2 generally exempts retail tobacco businesses, with the requirements and penalties under § 25-14-204(3) preserved.
+- [Ordinance 2021-1, § 3(a)(i)(16)](https://assets.bouldercounty.gov/wp-content/uploads/2021/05/Ordinance-2021-1-smoking-regulations.pdf) — The county ordinance includes retail tobacco businesses among covered indoor public places where smoking is prohibited.
+- [C.R.S. § 25-14-207(1), (2)](https://olls.info/crs/crs2026-title-25.pdf) — Part 2 does not authorize smoking where another applicable law restricts it. Subsection (2) authorizes covered local regulations.
+
+### Colorado and Boulder County minimum wages
+
+Calendar year 2026
+
+The $16.82 county floor and $15.16 statewide floor are compatible. For the stated employee and work location, an hourly wage of at least $16.82 satisfies both modeled floors. The comparison uses the ordinance’s explicit 2026 rate.
+
+- [Colo. Const. art. XVIII, § 15; C.R.S. § 8-6-101(3)](https://olls.info/crs/crs2026-title-08.pdf) — Colorado imposes a statewide wage floor and expressly permits higher local minimum wages under the conditions in § 8-6-101(3).
+- [Ordinance 2025-001, § III(2)(a)](https://assets.bouldercounty.gov/wp-content/uploads/2025/11/Ordinance-2025-1-Amending-Local-Minimum-Wage.pdf) — The ordinance sets the county minimum at $16.82 beginning January 1, 2026.
+- [State Minimum Wage Laws, Colorado](https://www.dol.gov/agencies/whd/minimum-wage/state) — The published Colorado basic minimum wage is $15.16 per hour.
+- [Colo. Const. art. XVIII, § 15](https://olls.info/crs/crs2026-title-00.pdf) — The constitutional provision establishes a wage floor with annual inflation adjustments.
+
+### Colorado Springs · contract obligations of pawnbrokers
+
+Published municipal code · 2026 C.R.S.
+
+Both provisions forbid the pawnbroker from breaching the contract. Reading the last noun in the local list without its opening negative would reverse the rule.
+
+- [C.R.S. § 29-11.9-104(3)(a)](https://olls.info/crs/crs2026-title-29.pdf) — A pawnbroker must not violate a contract for purchase.
+- [City Code § 2.3.810(C)](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-2547) — The initial negative applies across the list of the pawnbroker, employees and agents.
+
+### Northglenn · contract obligations of pawnbrokers
+
+Published municipal code · 2026 C.R.S.
+
+Both provisions forbid the pawnbroker from breaching the contract. Reading the last noun in the local list without its opening negative would reverse the rule.
+
+- [C.R.S. § 29-11.9-104(3)(a)](https://olls.info/crs/crs2026-title-29.pdf) — A pawnbroker must not violate a contract for purchase.
+- [Municipal Code § 18-3-14(d)](https://ecode360.com/51709162#51709237) — The initial negative applies across the list of the pawnbroker, employees and agents.
+
+### Colorado Springs · timely signature confirmation
+
+Published election rules · 2026 C.R.S.
+
+Both provisions require counting on these facts. No conclusion is drawn about missing identification or which election rules govern a particular home-rule election.
+
+- [C.R.S. § 31-10-910.3, signature confirmation](https://olls.info/crs/crs2026-title-31.pdf) — The municipal election provision requires counting an otherwise valid ballot if the clerk receives timely confirmation.
+- [City Code § 5.1.121(B)](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/colo_spgs_co/0-0-0-6262) — The cited provision calls for counting an otherwise valid ballot after timely confirmation with a copy of identification.
+
+### Highlands Ranch Community Association · two rain barrels
+
+Guidelines updated June 2025 · 2026 C.R.S.
+
+The count and total capacity lie exactly at the statutory limits. Both readings allow the approved installation in this example. This does not resolve whether a particular denial or aesthetic condition is reasonable.
+
+- [C.R.S. § 38-33.3-106.5(1)(j)](https://olls.info/crs/crs2026-title-38.pdf) — An association cannot prohibit qualifying rooftop collection but may impose reasonable appearance and placement rules. The specified property exclusions are assumed absent.
+- [Residential Improvement Guidelines § 3.11](https://hrcaonline.org/Portals/0/Documents/covenants/2025-06_ResidentialmprovementGuidelines.pdf?ver=3ZUlKLMOpiB58cPyCpGDJw%3d%3d) — The guidelines allow up to two rain barrels per dwelling and 110 gallons combined, with approval and placement rules.
+- [C.R.S. § 37-96.5-103](https://olls.info/crs/crs2026-title-37.pdf) — The statute caps the count at two and combined capacity at 110 gallons. It restricts building type, location and use.
+
+### Green Valley Ranch HOA · two rain barrels
+
+Guidelines updated June 2020 · 2026 C.R.S.
+
+The count and total capacity lie exactly at the statutory limits. Both readings allow the approved installation in this example. This does not resolve whether a particular denial or aesthetic condition is reasonable.
+
+- [C.R.S. § 38-33.3-106.5(1)(j)](https://olls.info/crs/crs2026-title-38.pdf) — An association cannot prohibit qualifying rooftop collection but may impose reasonable appearance and placement rules. The specified property exclusions are assumed absent.
+- [Residential Improvement Guidelines § 3.85](https://www.gvrhoa.com/_files/ugd/35c3df_c2db77bd597947e1a812bf83aa761814.pdf) — The guidelines require architectural approval and compliance with government rules. They recommend screening and side or rear placement.
+- [C.R.S. § 37-96.5-103](https://olls.info/crs/crs2026-title-37.pdf) — The statute caps the count at two and combined capacity at 110 gallons. It restricts building type, location and use.
+
+### Central Park · annual interest rate
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+Eight percent per year meets the rate ceiling exactly. The computation excludes late fees and does not test compounding.
+
+- [C.R.S. § 38-33.3-209.5(8)(a)](https://olls.info/crs/crs2026-title-38.pdf) — An association may not charge more than eight percent per year in interest on unpaid assessments, fines or fees.
+- [Collection Policy, Late Charges (October 2025)](https://www.mca80238.com/s/Policy-Adopting-Procedures-for-Collection-Of-Unpaid-Assessments.pdf) — For a sufficiently overdue assessment the stated annual rate is eight percent.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Highlands Ranch · assessments credited first
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+The $60 payment reduces the $100 assessment balance to $40. The $40 in fees remains unpaid under both readings.
+
+- [C.R.S. § 38-33.3-316.3(4)](https://olls.info/crs/crs2026-title-38.pdf) — With unpaid assessments and other unpaid charges, a payment to the association goes first to assessments. Only the remainder goes to other amounts.
+- [Collection Policy § 7 (August 2022)](https://hrcaonline.org/Portals/0/Documents/governing/collection-policy.pdf) — The association directs payments first to unpaid assessments and the remainder to other charges.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Castle Pines · six-month minimum and longer plans
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+The phrase ‘at least six months’ leaves room for eighteen. A plan offering only six would fail the state minimum. The two minimum terms can both be met.
+
+- [C.R.S. § 38-33.3-316.3(2)](https://olls.info/crs/crs2026-title-38.pdf) — The negotiated plan must permit repayment of the deficiency in equal installments over at least eighteen months.
+- [Collection Policy § 7(b) (2014)](https://thevillagecastlepines.com/wp-content/uploads/2024/05/CollectionPolicy.pdf) — The policy calls for equal installments over at least six months.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Central Park · minimum repayment period
+
+Posted policy tested against 2026 law · actual enforcement unverified
+
+The eighteen-month option meets both minimum periods. This scenario addresses duration alone.
+
+- [C.R.S. § 38-33.3-316.3(2)](https://olls.info/crs/crs2026-title-38.pdf) — The negotiated plan must permit repayment of the deficiency in equal installments over at least eighteen months.
+- [Collection Policy, Repayment Plan (October 2025)](https://www.mca80238.com/s/Policy-Adopting-Procedures-for-Collection-Of-Unpaid-Assessments.pdf) — The policy calls for a minimum of eighteen months, allowing a longer term with approval.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Boulder Valley School District · whole-day truancy threshold
+
+Published district policy · 2026 C.R.S.
+
+Both definitions classify a ten-year-old with four whole unexcused days in the same month. The thresholds also agree at ten during a school year. Partial-day counting is outside this comparison.
+
+- [C.R.S. § 22-33-102(3.5)](https://olls.info/crs/crs2026-title-22.pdf) — Four unexcused absences in a month or ten in an academic year meet the threshold at compulsory ages. Suspensions and expulsions are excused.
+- [Policy JH](https://www.bvsd.org/about/board-of-education/policies/policy/~board/j-policies/post/jh) — The policy counts four total unexcused days in a month or ten in the school year for a student of compulsory attendance age.
+
+### Poudre School District · whole-day truancy threshold
+
+Published district policy · 2026 C.R.S.
+
+Both definitions classify a ten-year-old with four whole unexcused days in the same month. The thresholds also agree at ten during a school year. Partial-day counting is outside this comparison.
+
+- [C.R.S. § 22-33-102(3.5)](https://olls.info/crs/crs2026-title-22.pdf) — Four unexcused absences in a month or ten in an academic year meet the threshold at compulsory ages. Suspensions and expulsions are excused.
+- [Policy JH/JHB](https://resources.finalsite.net/images/v1782928192/psdschoolsorg9/uesmox9oy1i15luvhz2q/JH_JHB.pdf) — The policy counts four total unexcused days in a month or ten in the school year for a student of compulsory attendance age.
+
+### St. Vrain Valley School District · whole-day truancy threshold
+
+Published district policy · 2026 C.R.S.
+
+Both definitions classify a ten-year-old with four whole unexcused days in the same month. The thresholds also agree at ten during a school year. Partial-day counting is outside this comparison.
+
+- [C.R.S. § 22-33-102(3.5)](https://olls.info/crs/crs2026-title-22.pdf) — Four unexcused absences in a month or ten in an academic year meet the threshold at compulsory ages. Suspensions and expulsions are excused.
+- [Policy JHB](https://www.svvsd.org/wp-content/uploads/2020/11/JHB-1.pdf) — The policy counts four total unexcused days in a month or ten in the school year for a student of compulsory attendance age.
+
+### Boulder Valley School District · score at the 13th percentile
+
+Published district policy · 2026 C.R.S.
+
+The score lies on the retest side of the boundary. An initial low score by itself cannot trigger immediate placement under this rule. An evaluation by a qualified person follows a different procedure.
+
+- [C.R.S. § 22-33-104.5(5)(a)(I)](https://olls.info/crs/crs2026-title-22.pdf) — At or below the 13th percentile the child must be given the opportunity for a retest before placement action.
+- [Regulation JEG-R](https://www.bvsd.org/about/board-of-education/policies/policy/~board/j-policies/post/jeg-r) — The district allows a retest on an initial standardized composite score at or below the national 13th percentile.
+
+### Poudre School District · score at the 13th percentile
+
+Published district policy · 2026 C.R.S.
+
+The score lies on the retest side of the boundary. An initial low score by itself cannot trigger immediate placement under this rule. An evaluation by a qualified person follows a different procedure.
+
+- [C.R.S. § 22-33-104.5(5)(a)(I)](https://olls.info/crs/crs2026-title-22.pdf) — At or below the 13th percentile the child must be given the opportunity for a retest before placement action.
+- [Policy IHBG § 5](https://resources.finalsite.net/images/v1782928163/psdschoolsorg9/e82yeillfak3lhgds46w/IHBG.pdf) — The district allows a retest on an initial standardized composite score at or below the national 13th percentile.
+
+### St. Vrain Valley School District · score at the 13th percentile
+
+Published district policy · 2026 C.R.S.
+
+The score lies on the retest side of the boundary. An initial low score by itself cannot trigger immediate placement under this rule. An evaluation by a qualified person follows a different procedure.
+
+- [C.R.S. § 22-33-104.5(5)(a)(I)](https://olls.info/crs/crs2026-title-22.pdf) — At or below the 13th percentile the child must be given the opportunity for a retest before placement action.
+- [Policy IHBG § 5](https://www.svvsd.org/wp-content/uploads/2020/11/IHBG.pdf) — The district allows a retest on an initial standardized composite score at or below the national 13th percentile.
+
+### Boulder Valley · home instruction time
+
+Published district policy · 2026 C.R.S.
+
+The example meets both time requirements exactly. Spreading 688 hours over 173 days would fall below the four-hour average.
+
+- [C.R.S. § 22-33-104.5(3)(c)](https://olls.info/crs/crs2026-title-22.pdf) — The instruction minimum is 172 days averaging four instructional contact hours per day.
+- [Regulation JEG-R](https://www.bvsd.org/about/board-of-education/policies/policy/~board/j-policies/post/jeg-r) — The regulation uses the same day and average-hour figures.
+
+### Poudre · notice at age six
+
+Published district policy · 2026 C.R.S.
+
+The notice thresholds agree here. This notice test does not require the parent to start the program at six.
+
+- [C.R.S. § 22-33-104.5(3)(e)(I)–(III)](https://olls.info/crs/crs2026-title-22.pdf) — The notice exemption ends at six. A parent need not establish the program before seven. The statute separately addresses the end of the program and notice requirement.
+- [Policy IHBG § 1](https://resources.finalsite.net/images/v1782928163/psdschoolsorg9/e82yeillfak3lhgds46w/IHBG.pdf) — The notice paragraph applies from six to under sixteen.
+
+## Automated wording review
+
+The scan visited 66,983 text records. The grammar recognized 123,613 fragments in 26,670 records. Lean and a separate Python implementation agreed on 13 opposite-phrase pairs in 2 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. These matches do not establish further legal contradictions. The UI provides the excerpts.
