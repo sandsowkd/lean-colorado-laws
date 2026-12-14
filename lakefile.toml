@@ -1,0 +1,10 @@
+name = "colorado-law"
+version = "0.1.0"
+defaultTargets = ["ColoradoLaw"]
+
+[[lean_lib]]
+name = "ColoradoLaw"
+
+[[lean_exe]]
+name = "screen"
+root = "formal.Screen"
