@@ -37,7 +37,7 @@ cats=[
  ('gap','Smoking rules below the state floor','State law still prohibits the modeled smoking. A municipal exception can leave a gap even when it creates no right to smoke.'),
  ('holding','Court findings','Read each decision under the law then in effect. The three sentencing scenarios come from a single decision. The Aurora housing ruling is unpublished.'),
  ('older','Older HOA language','These are comparisons of earlier wording against later law. Both examples have newer resolutions on the same subject.'),
- ('review','Questions for review','The text alone does not establish what happens in practice. Check the property-specific documents or the implementation of the district procedure.'),
+ ('review','Questions for review','The text alone does not establish what happens in practice. Check amendments, exemptions and any specific rule relied upon in practice.'),
  ('disjoint','Different scopes','The conditions that would trigger one of the two rules are absent from the example.'),
  ('compatible','Compatible applications','Both rules can be followed on the listed assumptions. These examples leave other fact patterns open.')]
 
@@ -76,7 +76,7 @@ def title(value):
 header()
 title('Colorado conflict register')
 y=para(672,'Which local rules differ from state law?',18,ink,'AtlasSansBold')
-y=para(y-8,'Three occupancy limits and five HOA collection or fine scenarios conflict if the cited restrictions are applied and state law governs. Each finding links to the published language.',11,gray)
+y=para(y-8,'Three occupancy limits, Vail’s bag fee split and five HOA scenarios conflict if the cited terms apply and state law governs. Each finding links to the published language.',11,gray)
 y-=20
 for key,label,_ in cats:
     count=sum(group(r)==key for r in findings)
@@ -93,7 +93,7 @@ y=para(y-14,'HOA coverage',16,green,'AtlasSerifBold')
 y=para(y-5,f'The atlas includes 115 documents from six associations, 84 Common Interest Ownership Act records and {len(read("hoa-checks"))} interactive state protection tests. A county location cannot establish HOA membership or which covenant applies to a property.',10.5,gray)
 y=para(y-15,'How much was screened',16,green,'AtlasSerifBold')
 count=sum(x['records'] for x in screen['summary'].values())
-y=para(y-5,f"The text pass examined {count:,} published records and parsed {screen['fragments']:,} fragments. Its {screen['pairs']} opposite-wording pairs concerned ballots and licenses. Conditions and instrument types differed. No further legal contradiction was established by this pass. Statewide coverage remains incomplete.",10.5,gray)
+y=para(y-5,f"The text pass examined {count:,} published records and parsed {screen['fragments']:,} fragments. Its {screen['pairs']} opposite-wording pairs concerned ballots, licenses and judicial bias. Conditions differed. No further legal contradiction was established by this pass. Statewide coverage remains incomplete.",10.5,gray)
 assert y>50,y
 pdf.showPage()
 for key,label,desc in cats:
@@ -128,4 +128,23 @@ for key,label,desc in cats:
         assert y>46,(key,y)
         y-=6
     pdf.showPage()
+header()
+title('Cross-reference review')
+refs=read('references')
+terms=read('periods')
+y=para(669, f"Of {refs['references']:,} explicit references, {refs['counts']['unique']:,} matched one statutory record by number, {refs['counts']['multiple']} matched more than one and {refs['counts']['unmatched']:,} had no exact match. A number can be historical or part of a grouped repeal. Exact matches still need a date and scope check.",11,gray)
+y=para(y-19,'Three pairs with priority wording in both directions',16,green,'AtlasSerifBold')
+y=para(y-8,f"Lean classified {len(refs['marked']):,} adjacent exception or priority phrases. The cited text may give one rule priority over another only in certain circumstances. The following three pairs require review at the subsection level.",10.5,gray)
+for label,description,links in [
+ ('Housing authority tax refunds', 'A 2016 exception and the procedure from January 2017 concern different filing periods. See the refund comparison in Different scopes.', [('29','§ 29-4-227(2)'),('39','§ 39-26-703(2)(d)')]),
+ ('Vehicle inspection', 'Inspection procedures and the duration of an emissions certificate raise different questions. The matched version of § 42-4-309(3)(b) is marked effective July 1, 2027.', [('42','§§ 42-4-309 and 42-4-310')]),
+ ('Alcohol licenses', 'The restrictions on using another licensee’s privileges and the conditions on issuing a location permit refer to different subsections.', [('44','§§ 44-3-301 and 44-3-402')])]:
+    line(y-12)
+    y=para(y-25,label,12,ink,'AtlasSansBold')
+    y=para(y-4,description,10.5,gray)
+    y=para(y-4,' &nbsp; / &nbsp; '.join(link({'url':'https://olls.info/crs/crs2026-title-'+n+'.pdf','citation':t}) for n,t in links),10,green)
+y=para(y-26,'Statutory time periods',16,green,'AtlasSerifBold')
+y=para(y-5,f"The date tool covers {len(terms):,} positive day counts from {len(set(r['citation'] for r in terms)):,} statutory citations. Lean and Python agreed on {len(terms)*7:,} weekday offsets before holidays. The browser adds recurring holidays and dates supplied by the reader. Verify the governing rule and trigger independently.",10.5,gray)
+assert y>50,y
+pdf.showPage()
 pdf.save()

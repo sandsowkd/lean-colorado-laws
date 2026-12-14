@@ -194,3 +194,9 @@ dialog p{margin-top:12px;color:var(--muted);font-size:13px}
 .phrase-group table{width:100%;max-width:740px;text-align:left;font-size:12px}
 .phrase-group :is(th,td){padding:5px 0;border-bottom:1px solid var(--line)}
 .phrase-group :is(th,td):not(:first-child){text-align:right}
+.period-controls{display:flex;flex-wrap:wrap;gap:12px;background:#eef1e7;padding:16px;border-radius:8px;margin:16px 0}
+.period-controls label{display:grid;gap:5px;font-weight:600;font-size:12px;flex:1;min-width:175px}
+.period-controls input{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:white;font:400 14px var(--sans);width:100%;min-width:0}
+.period-controls p{font-size:12px;margin:0;color:#41554b}
+.period-controls a{text-decoration:underline}
+.date-outcome{font-weight:600;background:#e0ecd8;padding:10px 12px;border-radius:5px;font-size:14px}

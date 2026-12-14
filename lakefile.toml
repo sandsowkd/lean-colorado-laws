@@ -8,3 +8,7 @@ name = "ColoradoLaw"
 [[lean_exe]]
 name = "screen"
 root = "formal.Screen"
+
+[[lean_exe]]
+name = "references"
+root = "formal.References"

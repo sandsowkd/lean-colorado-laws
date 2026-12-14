@@ -9,3 +9,6 @@ import ColoradoLaw.Fragments
 import ColoradoLaw.Associations
 import ColoradoLaw.Collections
 import ColoradoLaw.Education
+import ColoradoLaw.Periods
+import ColoradoLaw.References
+import ColoradoLaw.Review

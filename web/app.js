@@ -53,6 +53,8 @@ const types = {
 const collections = {
   statutes: 'Colorado Revised Statutes',
   constitution: 'Colorado Constitution',
+  periods: 'Statutory time periods',
+  references: 'Rule exceptions and priority',
   session: '2026 session laws',
   agencies: 'Code of Colorado Regulations',
   municipal: 'Municipal and county codes',
@@ -319,7 +321,7 @@ function findingsHtml(findings, openId = '', idPrefix = 'finding') {
         <span class="badge ${text(finding.finding)}">${text(statusLabels[groupOf(finding)] || labels[finding.finding])}</span></summary>
       <div class="finding-detail"><strong class="citation">Lean result · ${text(labels[finding.finding])}</strong><p>${text(finding.explanation)}</p>
         <div class="rule-grid">${sourceTile(finding.higher, `${finding.higher.authority} · ${finding.id.startsWith('collections-') && finding.finding === 'compatible' ? 'Statutory limit' : finding.higherEffect}`)}
-          ${sourceTile(finding.local, `${finding.local.authority} · ${finding.id.startsWith('collections-') ? 'Selected policy action' : finding.localEffect}`)}</div>
+          ${sourceTile(finding.local, `${finding.local.authority} · ${finding.id.startsWith('collections-') ? 'Selected policy action' : finding.finding === 'review' ? 'Hypothetical application' : finding.localEffect}`)}</div>
         ${finding.holding || finding.support.length ? `<div class="rule-grid">${finding.holding ? sourceTile(finding.holding) : ''}
           ${finding.support.map((source) => sourceTile(source)).join('')}</div>` : ''}
         <h3 class="detail-heading">Scenario facts</h3>
@@ -333,6 +335,7 @@ function reviewSummary(report) {
   const bucket = Object.values(report.summary);
   const total = (key) => nf.format(bucket.reduce((count, row) => count + (row[key] || 0), 0));
   const note = {ballot: 'The conditions differ. A voter who cured a signature mismatch may be eligible even when another voter’s registration cannot be verified.',
+    judge: 'The passages in Julien and Casper address different facts about bias. See the judicial disqualification entry in Outside scope.',
     license: 'The license type and eligibility conditions differ. This group includes alternative livestock farms, local permits and animal tags.'};
   return `<details class="review-panel">
     <summary>Wording review · ${nf.format(report.pairs)} pairs across ${report.groups.length} phrase groups</summary>
@@ -429,6 +432,49 @@ const sourceCollections = [
   ['Boulder Valley School District board policies', 'School district policy catalog.', 'https://www.bvsd.org/about/board-of-education/policies'],
 ];
 
+// ISO civil dates, with UTC arithmetic to avoid daylight saving transitions.
+// Only the weekend offset comes from Lean. The calendar here supplies
+// recurring holidays and user-specified closures for a conditional example.
+const dayMs = 86400000;
+const dateCode = (date) => new Date(date).toISOString().slice(0,10);
+function parseDate(code) {
+  const t = Date.parse(code+'T00:00:00Z');
+  return /^\d{4}-\d{2}-\d{2}$/.test(code) && Number.isFinite(t) && dateCode(t) === code ? t : null;
+}
+function recurringHoliday(t) {
+  const date = new Date(t);
+  const m = date.getUTCMonth()+1, d = date.getUTCDate(), weekday = date.getUTCDay();
+  const nth = Math.ceil(d/7);
+  return ['1-1','6-19','7-4','11-11','12-25'].includes(m+'-'+d) ||
+    (weekday === 1 && (([1,2].includes(m) && nth === 3) || (m === 5 && d+7>31) ||
+                       ([9,10].includes(m) && nth === 1))) ||
+    (weekday === 4 && m === 11 && nth === 4);
+}
+function deadline(record) {
+  const start = parseDate(el('#period-start').value);
+  if (start === null) return 'Choose the date of the triggering event above to test this time phrase.';
+  const additional = el('#period-closed').value.trim().split(/[,\s]+/).filter(Boolean).map(parseDate);
+  if (additional.includes(null)) return 'Enter valid additional holiday dates as YYYY-MM-DD.';
+  const holiday = (t) => recurringHoliday(t) || additional.includes(t);
+  const weekday = (new Date(start).getUTCDay()+6)%7;
+  const nominal = start + record.days * dayMs;
+  let end = start + record.offsets[weekday]*dayMs;
+  for (let i=0; i<366; i++,end+=dayMs) {
+    const wd = new Date(end).getUTCDay();
+    if (wd===0 || wd===6 || holiday(end) || (wd===1 && holiday(end-dayMs))) continue;
+    return 'Day '+record.days+' falls on '+dateCode(nominal)+'. Modeled end date · '+dateCode(end);
+  }
+  return 'No eligible end date was found in the supplied calendar.';
+}
+
+function periodControls() {
+  return `<div class="period-controls">
+    <label>Trigger date<input type="date" id="period-start"></label>
+    <label>Other applicable holidays<input type="text" id="period-closed" placeholder="YYYY-MM-DD, YYYY-MM-DD"></label>
+    <p>Assumes ${external('https://olls.info/crs/crs2026-title-02.pdf','C.R.S. § 2-4-108')} governs. The first day is excluded. Lean supplies the weekend adjustment. The browser adds recurring holidays and Sunday observance under ${external('https://olls.info/crs/crs2026-title-24.pdf','§ 24-11-101')} and any dates you enter. Verify one-off holidays, exceptions, court rules, filing times and the actual trigger before relying on a date.</p>
+  </div>`;
+}
+
 async function openLibrary(collection, selectedTitle = '') {
   if (!Object.hasOwn(collections, collection)) collection = 'statutes';
   const revision = ++state.libraryRevision;
@@ -440,6 +486,8 @@ async function openLibrary(collection, selectedTitle = '') {
   state.library = null;
   const assoc = collection === 'hoa';
   const ccioa = collection === 'ccioa';
+  const periods = collection === 'periods';
+  const refs = collection === 'references';
   const community = assoc || collection === 'community';
   const decisions = collection === 'decisions';
   const prior = collection === 'prior';
@@ -450,7 +498,7 @@ async function openLibrary(collection, selectedTitle = '') {
   const municipal = collection === 'municipal';
   const supplements = {tribal: 'southern-ute', district: 'district-rules', court: 'court-orders', register: 'register'};
   const supplement = supplements[collection];
-  const transcribed = community || ccioa || decisions || prior || statute || session || local || agency || municipal || Boolean(supplement);
+  const transcribed = refs || periods || community || ccioa || decisions || prior || statute || session || local || agency || municipal || Boolean(supplement);
   if (collection === 'sources') {
     main.innerHTML = heading(collections.sources, 'Public collections for continuing source research.') +
       sourceCollections.map(([name, description, url]) =>
@@ -463,7 +511,16 @@ async function openLibrary(collection, selectedTitle = '') {
     collection === 'district' ? [{id: 'all', name: 'All district and utility collections'}, ...state.coverage.districts] :
     state.corpus.groups.filter((group) => statute && ((collection === 'constitution') === (group.id === '00')));
   const selected = groups.find(({id}) => id === selectedTitle) ?? groups[0];
-  if (ccioa) {
+  if (refs) {
+    const data = await load('references');
+    if (revision !== state.libraryRevision) return;
+    main.innerHTML = heading(collections.references,
+      `Lean checked ${nf.format(data.references)} section references in ${nf.format(data.records)} publication records. ${nf.format(data.marked.length)} have an explicit priority or exception phrase. Each match needs a reading of both provisions. The phrase alone cannot resolve a conflict.`);
+    main.insertAdjacentHTML('beforeend', '<details class="review-panel"><summary>Three section pairs point both ways</summary><p>§ 29-4-227(2) changes the refund rule for § 39-26-703(2)(d) at the start of 2017. The two periods do not overlap.</p><p>§§ 42-4-309 and 42-4-310 cover inspection procedures and certificate duration. The matched version of § 309(3)(b) is marked effective July 1, 2027.</p><p>§§ 44-3-301 and 44-3-402 distinguish use of another licensee’s privileges from issuance of a permit. Their exceptions address different subsections.</p></details>');
+  } else if (periods) {
+    main.innerHTML = heading(collections.periods,
+      'Search conditional time phrases by citation or topic. Confirm the operative language in the source. Some excerpts include exceptions, earlier versions or nonbinding statements.') + periodControls();
+  } else if (ccioa) {
     main.innerHTML = heading(collections.ccioa, `${state.coverage.ccioa} records from Title 38, Article 33.3. Includes repeals and publication notes.`,
       'https://olls.info/crs/crs2026-title-38.pdf', 'Title 38');
   } else if (community || decisions || prior) {
@@ -501,7 +558,7 @@ async function openLibrary(collection, selectedTitle = '') {
   } else {
     main.innerHTML = heading(collections[collection], 'Publisher links indexed from public sources.');
   }
-  if (window.publisherEdition) {
+  if (window.publisherEdition && !periods && !refs) {
     const fixed = {
       boulder: [['Boulder County ordinances', 'https://bouldercounty.gov/government/ordinances/']],
       bvsd: [['Boulder Valley School District', 'https://www.bvsd.org/about/board-of-education/policies']],
@@ -530,6 +587,8 @@ async function openLibrary(collection, selectedTitle = '') {
     const sessionData = session ? await load('session-text') : null;
     const extra = community || decisions ? await load(`${community ? 'community' : 'decisions'}/${selected.id}`) : null;
     const records = extra ? [...extra.records,...extra.pending.map((r) => ({...r,issue:'Full text pending',method:'Source link only'}))] :
+      refs ? (await load('references')).marked :
+      periods ? await load('periods') :
       prior ? await load('prior/'+selected.id) :
       ccioa ? (await load('crs/38')).filter((r) => r.citation.startsWith('38-33.3-')) :
       statute ? await load(`crs/${selected.id}`) :
@@ -561,7 +620,7 @@ function renderLibraryRows() {
   const {records, query, transcribed, page} = state.library;
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const matching = terms.length ? records.filter((record) => {
-    const find = [record.citation, record.heading, record.text, record.description, record.department, record.date]
+    const find = [record.citation, record.heading, record.text, record.phrase,record.description, record.method, record.department, record.date]
       .filter(Boolean).join(' ').toLowerCase();
     return terms.every((term) => find.includes(term));
   }).sort((first, second) => {
@@ -577,13 +636,15 @@ function renderLibraryRows() {
   const shown = matching.slice(page * pageSize, (page + 1) * pageSize);
   el('#library-rows').innerHTML = shown.length ? shown.map((record) => transcribed ?
     `<details class="law-entry"${record.version && record.status === 'imported' ? ` data-rule-text="${text(record.id)}"` : ''}>
-      <summary><span class="citation">${text(record.citation)}</span>${text(record.heading)}</summary>
+      <summary><span class="citation">${text(record.citation)}${record.offsets ? ' · '+Number(record.days)+' days' : ''}</span>${text(record.heading)}</summary>
+      ${record.offsets ? `<p class="date-outcome">${text(deadline(record))}</p>` : ''}
        ${record.method || record.date || record.status ? `<p class="library-note">${text([record.status, record.date,
         record.expires ? `Expires ${record.expires}` : '', record.method].filter(Boolean).join(' · '))}</p>` : ''}
       ${record.description ? `<p class="library-note">${text(record.description)}</p>` : ''}
       ${record.url ? external(record.pdf ?? record.url, 'Original published document') : ''}
       ${record.pdf ? external(record.url, 'Publisher version history') : ''}
-      <pre>${text(record.text || (record.status === 'imported' ? 'Loading rule text…' :
+      ${record.targetURL ? external(record.targetURL, 'Referenced statute · § '+record.target) : ''}
+      <pre>${text(record.text || (record.target ? 'Open the original to review the scope of the cross-reference.' : record.offsets ? 'Open the linked title for the text of this time phrase.' : record.status === 'imported' ? 'Loading rule text…' :
         record.status === 'repealed' ? 'The publisher lists this rule as repealed.' :
         record.issue || 'The source link is available for this record.'))}</pre></details>` :
     `<div class="law-row"><span class="citation">${text(record.citation)}</span>${external(record.url, record.heading)}
@@ -688,6 +749,11 @@ function journey() {
     }
   });
   document.addEventListener('input', (event) => {
+    if (['period-start','period-closed'].includes(event.target.id) && state.library) {
+      const selected = all('#library-rows details').map(d => d.open);
+      renderLibraryRows();
+      all('#library-rows details').forEach((d,i) => { d.open = selected[i]; });
+    }
     if (event.target.id === 'law-query' && state.library) {
       state.library.query = event.target.value;
       state.library.page = 0;

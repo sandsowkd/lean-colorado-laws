@@ -1,4 +1,4 @@
-import ColoradoLaw.Education
+import ColoradoLaw.Review
 
 open Lean ColoradoLaw
 
@@ -39,4 +39,4 @@ private def comparisonJson (comparison : Comparison) : Json :=
   ]
 
 def main : IO Unit :=
-  IO.println (toJson ((ColoradoLaw.fullRegister ++ Collections.conflicts ++ Collections.compatible ++ Education.checks).map comparisonJson)).compress
+  IO.println (toJson ((ColoradoLaw.fullRegister ++ Collections.conflicts ++ Collections.compatible ++ Education.checks ++ Review.checks).map comparisonJson)).compress

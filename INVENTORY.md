@@ -2,11 +2,14 @@
 
 The December 14, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.
 
-- 66,983 text records. The numbered record list is in `sources/records.tsv`.
+- 69,802 text records. The numbered record list is in `sources/records.tsv`.
 - 4,522 earlier chapter links. These are metadata entries outside the text count.
-- 63 scenario comparisons, 35 statewide HOA protection tests and 370 complete HOA fact assignments.
-- 111,271 positive and 12,342 negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.
-- 40,313 records without a grammar match. These could contain duties that this extraction misses.
+- 73 scenario comparisons, 35 statewide HOA protection tests and 370 complete HOA fact assignments.
+- 118,239 positive and 13,672 negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.
+- 41,222 records without a grammar match. These could contain duties that this extraction misses.
+
+- 108,797 explicit C.R.S. references with 1,970 priority or exception markers.
+- 3,905 positive day periods across 2,288 statutory citations. All 27,335 weekday calculations were checked.
 
 ## Local codes
 
@@ -14,7 +17,7 @@ Pending counts refer to discovered publisher pages or links. Reading an index pa
 
 | Publisher collection | Texts | Pending |
 | --- | ---: | ---: |
-| [City of Aurora](https://aurora.municipal.codes/) | 754 | 1,982 |
+| [City of Aurora](https://aurora.municipal.codes/) | 828 | 1,908 |
 | [City of Colorado Springs](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/overview) | 2,814 | 0 |
 | [City of Creede](https://codelibrary.amlegal.com/codes/creede/latest/overview) | 675 | 0 |
 | [City of Glendale](https://ecode360.com/GL4460) | 1,275 | 0 |
@@ -25,26 +28,26 @@ Pending counts refer to discovered publisher pages or links. Reading an index pa
 | [City of Ouray](https://ouray.municipal.codes/) | 170 | 0 |
 | [Douglas County land-use code](https://ecode360.com/DO6971) | 833 | 0 |
 | [Town of Akron](https://codelibrary.amlegal.com/codes/akron_co/latest/overview) | 646 | 0 |
-| [Town of Breckenridge](https://breckenridge.town.codes/) | 392 | 1,521 |
+| [Town of Breckenridge](https://breckenridge.town.codes/) | 466 | 1,447 |
 | [Town of Flagler](https://codelibrary.amlegal.com/codes/flaglerco/latest/overview) | 259 | 0 |
-| [Town of Frederick](https://frederick.municipal.codes/) | 72 | 1,812 |
+| [Town of Frederick](https://frederick.municipal.codes/) | 85 | 1,738 |
 | [Town of Granby](https://ecode360.com/GR4807) | 871 | 0 |
 | [Town of Haxtun](https://codelibrary.amlegal.com/codes/haxtunco/latest/overview) | 493 | 0 |
 | [Town of Johnstown](https://ecode360.com/JO6992) | 848 | 0 |
 | [Town of La Jara](https://codelibrary.amlegal.com/codes/lajaraco/latest/overview) | 417 | 0 |
 | [Town of Limon](https://codelibrary.amlegal.com/codes/limonco/latest/overview) | 662 | 0 |
 | [Town of Morrison](https://codelibrary.amlegal.com/codes/morrisonco/latest/overview) | 455 | 0 |
-| [Town of Mountain View](https://mountainview.municipal.codes/) | 188 | 825 |
-| [Town of Mountain Village](https://mountainvillage.municipal.codes/) | 154 | 617 |
+| [Town of Mountain View](https://mountainview.municipal.codes/) | 262 | 751 |
+| [Town of Mountain Village](https://mountainvillage.municipal.codes/) | 228 | 543 |
 | [Town of Mt. Crested Butte](https://ecode360.com/MT4975) | 1,245 | 0 |
-| [Town of Parachute](https://parachute.municipal.codes/) | 186 | 728 |
+| [Town of Parachute](https://parachute.municipal.codes/) | 260 | 654 |
 | [Town of Simla](https://codelibrary.amlegal.com/codes/simlaco/latest/overview) | 378 | 0 |
-| [Town of Telluride](https://telluride.municipal.codes/) | 127 | 1,698 |
+| [Town of Telluride](https://telluride.municipal.codes/) | 201 | 1,624 |
 | [Town of Vail](https://codelibrary.amlegal.com/codes/vailco/latest/overview) | 1,822 | 0 |
 | [Town of Wiggins](https://codelibrary.amlegal.com/codes/wigginsco/latest/overview) | 553 | 0 |
 | [Town of Winter Park](https://codelibrary.amlegal.com/codes/winterparkco/latest/overview) | 530 | 0 |
 | [Yuma County](https://codelibrary.amlegal.com/codes/yumaco/latest/overview) | 969 | 0 |
-| **Total** | **22,709** | **9,183** |
+| **Total** | **23,166** | **8,665** |
 
 ## Additional association, district and county sources
 
@@ -68,6 +71,19 @@ Pending counts refer to discovered publisher pages or links. Reading an index pa
 
 | Collection | Records | Records with fragments | Positive fragments | Negative fragments |
 | --- | ---: | ---: | ---: | ---: |
+| 2000 · Supreme Court | 198 | 157 | 595 | 118 |
+| 2001 · Supreme Court | 200 | 151 | 532 | 100 |
+| 2002 · Supreme Court | 207 | 171 | 599 | 112 |
+| 2003 · Supreme Court | 158 | 122 | 574 | 137 |
+| 2004 · Supreme Court | 150 | 109 | 531 | 100 |
+| 2005 · Supreme Court | 189 | 132 | 619 | 155 |
+| 2006 · Supreme Court | 149 | 99 | 281 | 50 |
+| 2007 · Supreme Court | 193 | 137 | 547 | 102 |
+| 2008 · Supreme Court | 197 | 136 | 422 | 76 |
+| 2009 · Supreme Court | 157 | 114 | 383 | 95 |
+| 2010 · Supreme Court | 189 | 129 | 424 | 58 |
+| 2011 · Supreme Court | 211 | 163 | 647 | 86 |
+| 2012 · Supreme Court | 164 | 134 | 404 | 62 |
 | 2013 · Supreme Court | 159 | 123 | 468 | 44 |
 | 2014 · Supreme Court | 175 | 132 | 475 | 87 |
 | 2015 · Supreme Court | 157 | 140 | 474 | 99 |
@@ -93,7 +109,7 @@ Pending counts refer to discovered publisher pages or links. Reading an index pa
 | CCR | 889 | 700 | 36,287 | 3,047 |
 | Castle Pines Homes Association | 9 | 5 | 18 | 6 |
 | Central Park Master Community Association | 23 | 23 | 246 | 36 |
-| City of Aurora | 754 | 242 | 506 | 61 |
+| City of Aurora | 828 | 292 | 673 | 96 |
 | City of Colorado Springs | 2,814 | 990 | 2,335 | 308 |
 | City of Creede | 675 | 226 | 500 | 65 |
 | City of Glendale | 1,275 | 447 | 749 | 101 |
@@ -117,21 +133,21 @@ Pending counts refer to discovered publisher pages or links. Reading an index pa
 | St. Vrain Valley School District RE 1J | 389 | 248 | 623 | 71 |
 | The Pinery Homeowners’ Association | 18 | 18 | 93 | 80 |
 | Town of Akron | 646 | 175 | 236 | 39 |
-| Town of Breckenridge | 392 | 84 | 163 | 16 |
+| Town of Breckenridge | 466 | 110 | 216 | 24 |
 | Town of Flagler | 259 | 74 | 124 | 17 |
-| Town of Frederick | 72 | 17 | 55 | 7 |
+| Town of Frederick | 85 | 28 | 118 | 9 |
 | Town of Granby | 871 | 282 | 709 | 102 |
 | Town of Haxtun | 493 | 131 | 243 | 41 |
 | Town of Johnstown | 848 | 333 | 789 | 109 |
 | Town of La Jara | 417 | 88 | 123 | 23 |
 | Town of Limon | 662 | 211 | 389 | 55 |
 | Town of Morrison | 455 | 178 | 341 | 64 |
-| Town of Mountain View | 188 | 7 | 10 | 2 |
-| Town of Mountain Village | 154 | 10 | 15 | 8 |
+| Town of Mountain View | 262 | 23 | 37 | 10 |
+| Town of Mountain Village | 228 | 41 | 88 | 26 |
 | Town of Mt. Crested Butte | 1,245 | 474 | 887 | 93 |
-| Town of Parachute | 186 | 18 | 27 | 5 |
+| Town of Parachute | 260 | 30 | 43 | 9 |
 | Town of Simla | 378 | 136 | 321 | 35 |
-| Town of Telluride | 127 | 2 | 2 | 0 |
+| Town of Telluride | 201 | 12 | 13 | 4 |
 | Town of Vail | 1,822 | 695 | 1,388 | 149 |
 | Town of Wiggins | 553 | 186 | 502 | 73 |
 | Town of Winter Park | 530 | 169 | 453 | 50 |

@@ -4,14 +4,14 @@ This snapshot compares published texts under specified assumptions. The legal re
 
 | Category | Comparisons |
 | --- | ---: |
-| Conditional municipal conflicts | 3 |
+| Conditional municipal conflicts | 4 |
 | Conditional HOA conflicts over collection and fines | 5 |
 | Local smoking provisions below the modeled state floor | 10 |
 | Conflicts addressed by courts under the law then before them | 7 |
 | Older HOA wording and subsequent resolutions | 2 |
-| Unresolved applicability or implementation | 2 |
-| Different factual or legal scopes | 4 |
-| Compatible applications | 30 |
+| Unresolved applicability or implementation | 6 |
+| Different factual or legal scopes | 6 |
+| Compatible applications | 33 |
 
 The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
 
@@ -44,6 +44,16 @@ The modeled cap is six for unrelated occupants. The city expressly disputes stat
 - [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
 - [Northglenn Municipal Code § 11-7-7(a)(4)–(7), (b)](https://ecode360.com/51705100#51705579) — The city expressly claims local priority over the HOME Act for its household definition. The definition limits an unrelated group to two per bedroom plus two.
 - [Northglenn Municipal Code § 11-7-6, Family](https://ecode360.com/51705100#51705450) — The definition uses separate alternatives for related and unrelated occupants.
+
+### Vail · division of the carryout bag fee
+
+Conditional application of state fee allocation · 2026
+
+For 400 covered bags at 25 cents, state law allocates $60 to the town and $40 to the store. Vail’s published split gives the town $40 and the store $60. This is a $20 shortfall if both provisions govern the same fee. Verify how the town treats local fees and whether later instructions supersede this wording.
+
+- [C.R.S. § 25-17-505(2)(a), (3)(d)](https://olls.info/crs/crs2026-title-25.pdf) — A higher local fee may replace ten cents. For a fee under subsection (2), the store remits sixty percent and retains forty percent. Quarterly remittance depends on the amount collected and a local collection process.
+- [Town Code § 5-13-4(A), (F)–(G)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-15262) — The town sets a 25-cent fee, allows the store to retain 15 cents for listed purposes and directs payment of the remaining 10 cents to the town.
+- [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
 
 ## Conditional HOA conflicts over collection and fines
 
@@ -330,6 +340,45 @@ Choosing a proposed grade and obtaining parental consent can coexist. Implementa
 - [C.R.S. § 22-33-104.5(4)](https://olls.info/crs/crs2026-title-22.pdf) — Placement at the grade level deemed most appropriate requires parental or guardian consent.
 - [Regulation JEG-R](https://www.bvsd.org/about/board-of-education/policies/policy/~board/j-policies/post/jeg-r) — The principal determines the appropriate grade and may consider documentation and testing. The cited passage does not say consent may be disregarded.
 
+### Winter Park · discretionary food assistance waiver
+
+Town wording and scope of the charge unresolved
+
+The town says a store may waive the charge. Colorado makes its specified fee inapplicable on proof. A store could honor the exemption under both. Check whether any charge demanded is the state-governed fee or an independent local obligation.
+
+- [C.R.S. § 25-17-505(2)(b)](https://olls.info/crs/crs2026-title-25.pdf) — The fee in subsection (2)(a) does not apply when the customer provides evidence of federal or state food-assistance participation.
+- [Town Code § 3-8-5](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-1225) — A retail or food store may waive the fee if the customer presents qualifying evidence.
+- [Town Code § 3-8-2(A), (D)](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-1197) — The general payment rule directs readers to § 3-8-5 for exemptions.
+- [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
+
+### Yuma County · definition of family
+
+Definition located · application as an occupancy limit unconfirmed
+
+Test 5 unrelated adults against the same number of siblings. The siblings fit the related-person branch. The unrelated adults exceed the ordinary 4-person cap. A definition alone does not establish an occupancy ceiling. Check the operative use restriction, statutory priority and any special categories before drawing a conclusion.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [County Code § 17.03.302](https://codelibrary.amlegal.com/codes/yumaco/latest/yuma_co/0-0-0-4370) — The family definition permits up to four unrelated people. The single-family dwelling definition describes a building used exclusively for one family.
+
+### Frederick · definition of family
+
+Definition located · application as an occupancy limit unconfirmed
+
+Test 4 unrelated adults against the same number of siblings. The siblings fit the related-person branch. The unrelated adults exceed the ordinary 3-person cap. A definition alone does not establish an occupancy ceiling. Check the operative use restriction, statutory priority and any special categories before drawing a conclusion.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [Land Use Code § 1.15](https://frederick.municipal.codes/LUC/1.15(1)#1.15) — One alternative allows three unrelated people. Other alternatives address two adults and children or a qualifying nonprofit household, both outside this example.
+
+### Granby · definition of family
+
+Definition located · application as an occupancy limit unconfirmed
+
+Test 7 unrelated adults against the same number of siblings. The siblings fit the related-person branch. The unrelated adults exceed the ordinary 6-person cap. A definition alone does not establish an occupancy ceiling. Check the operative use restriction, statutory priority and any special categories before drawing a conclusion.
+
+- [C.R.S. § 29-20-111(2)–(4)](https://olls.info/crs/crs2026-title-29.pdf) — A local government may not limit how many people live in one dwelling on the basis of familial relationship. The statute identifies health and safety standards and affordable-housing program guidelines as permissible bases.
+- [Town Code § 16.10.020](https://ecode360.com/48018455#48018457) — One branch describes up to six unrelated people. The separate disability-related provision and listed non-household uses are excluded here.
+- [Town Code § 16.60.010](https://ecode360.com/48018810#48018811) — The mobile home district statement of intent describes one family per unit. Intent alone does not prove a binding occupancy rule.
+
 ## Different factual or legal scopes
 
 ### Beaver Creek Point · an addition with rooftop solar
@@ -368,6 +417,24 @@ The policy’s introductory age range misses the notice example at six. Silence 
 
 - [C.R.S. § 22-33-104.5(3)(e)(I)–(III)](https://olls.info/crs/crs2026-title-22.pdf) — The notice exemption ends at six. A parent need not establish the program before seven. The statute separately addresses the end of the program and notice requirement.
 - [Policy IHBG introduction and § 1](https://www.svvsd.org/wp-content/uploads/2020/11/IHBG.pdf) — The procedures expressly address children who have attained seven and are below sixteen.
+
+### Housing authority refunds · different dates
+
+Temporary window in 2016 and general rule from 2017
+
+Section 29-4-227(2) both overrides and incorporates § 39-26-703(2)(d). Those instructions concern different filing periods. The temporary exception does not extend into January 2017.
+
+- [C.R.S. § 29-4-227(2), final sentence](https://olls.info/crs/crs2026-title-29.pdf) — Claims from January 1, 2017 are subject to the ordinary provision.
+- [C.R.S. § 29-4-227(2), temporary exception](https://olls.info/crs/crs2026-title-29.pdf) — The earlier sentence provides a 2016 exception to the ordinary procedure.
+
+### Judicial disqualification · different predicates
+
+People v. Julien (2002) and Casper v. Pitkin (2025, unpublished)
+
+The earlier opinion discusses probable prejudice. The later opinion quotes a duty to sit unless the facts permit the specified inference. A phrase match drops those conditions. Assuming established disqualifying bias would support a reasonable inference, the two predicates cannot both hold.
+
+- [Casper v. Pitkin, 24CA0719, ¶ 14](https://law.justia.com/cases/colorado/court-of-appeals/2025/24ca0719.html) — The quoted duty to preside is qualified by a reasonable inference of probable prejudice.
+- [People v. Julien, 01SC85](https://law.justia.com/cases/colorado/supreme-court/2002/01sc85-0.html) — A judge must not preside if bias will in all probability prevent fair treatment.
 
 ## Compatible applications
 
@@ -650,6 +717,47 @@ The notice thresholds agree here. This notice test does not require the parent t
 - [C.R.S. § 22-33-104.5(3)(e)(I)–(III)](https://olls.info/crs/crs2026-title-22.pdf) — The notice exemption ends at six. A parent need not establish the program before seven. The statute separately addresses the end of the program and notice requirement.
 - [Policy IHBG § 1](https://resources.finalsite.net/images/v1782928163/psdschoolsorg9/e82yeillfak3lhgds46w/IHBG.pdf) — The notice paragraph applies from six to under sixteen.
 
+### Vail · charging 25 cents for a covered paper bag
+
+Conditional application of state fee allocation · 2026
+
+The state expressly allows a local increase above ten cents. The amount charged is a separate question from the division of proceeds.
+
+- [C.R.S. § 25-17-505(2)(a), (3)(d)](https://olls.info/crs/crs2026-title-25.pdf) — A higher local fee may replace ten cents. For a fee under subsection (2), the store remits sixty percent and retains forty percent. Quarterly remittance depends on the amount collected and a local collection process.
+- [Town Code § 5-13-4(A)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-15262) — The town sets a fee of 25 cents per covered carryout bag.
+- [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
+
+### Winter Park · sixty percent remittance
+
+Conditional application of state fee allocation · 2026
+
+For 400 qualifying bags sold at 20 cents each, both rules yield $48 to the town. The amount collected exceeds the small quarterly balance threshold.
+
+- [C.R.S. § 25-17-505(2)(a), (3)(d)](https://olls.info/crs/crs2026-title-25.pdf) — A higher local fee may replace ten cents. For a fee under subsection (2), the store remits sixty percent and retains forty percent. Quarterly remittance depends on the amount collected and a local collection process.
+- [Town Code § 3-8-3(A)](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-1202) — The store must remit sixty percent of the disposable bag fees collected.
+- [Town Code § 3-8-2(A)](https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-1197) — The code sets a 20-cent disposable bag fee.
+- [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
+
+### Vail · food assistance exemption
+
+Conditional application of state fee allocation · 2026
+
+The customer has provided proof and neither fee applies under these readings.
+
+- [C.R.S. § 25-17-505(2)(b)](https://olls.info/crs/crs2026-title-25.pdf) — The fee in subsection (2)(a) does not apply when the customer provides evidence of federal or state food-assistance participation.
+- [Town Code § 5-13-4(E)](https://codelibrary.amlegal.com/codes/vailco/latest/vail_co/0-0-0-15262) — The fee shall not apply to customers who provide proof of participation.
+- [C.R.S. §§ 25-17-503(13)–(14), 25-17-508](https://olls.info/crs/crs2026-title-25.pdf) — A small store is outside the state definition. From July 1, 2024 local rules may be as stringent or more stringent. Whether a particular local program is distinct from the state fee matters.
+
 ## Automated wording review
 
-The scan visited 66,983 text records. The grammar recognized 123,613 fragments in 26,670 records. Lean and a separate Python implementation agreed on 13 opposite-phrase pairs in 2 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. These matches do not establish further legal contradictions. The UI provides the excerpts.
+The scan visited 69,802 text records. The grammar recognized 131,911 fragments in 28,580 records. Lean and a separate Python implementation agreed on 14 opposite-phrase pairs in 3 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
+
+## Priority and exception wording
+
+Lean resolved the target numbers of 108,797 explicit references against the C.R.S. index. 107,115 matched one record, 43 matched multiple records and 1,639 had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified 1,970 immediate markers.
+
+Three pairs had markers pointing both ways. Only the first involves competing time rules. The distinct legal questions in the other two pairs are readings supplied to Lean.
+
+- [§ 29-4-227(2)](https://olls.info/crs/crs2026-title-29.pdf) refers to [§ 39-26-703(2)(d)](https://olls.info/crs/crs2026-title-39.pdf) for two different periods. See the refund entry above.
+- [§§ 42-4-309 and 42-4-310](https://olls.info/crs/crs2026-title-42.pdf) concern inspection procedure and certificate duration. The matched text of § 309(3)(b) is marked effective July 1, 2027.
+- [§§ 44-3-301 and 44-3-402](https://olls.info/crs/crs2026-title-44.pdf) address exercising another licensee’s privileges and issuance of a location permit. The references point to different subsections.

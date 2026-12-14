@@ -3,6 +3,7 @@ import argparse
 from base64 import b64encode
 from pathlib import Path
 import gzip
+import json
 from import_crs import ROOT
 
 WEB=ROOT/'web'
@@ -46,9 +47,16 @@ def main():
         dest.write(index.split('</body>')[0])
         for p in sorted((WEB/'data').rglob('*.json')):
             key=p.relative_to(WEB/'data').with_suffix('').as_posix()
-            if args.review and not (key.startswith('map/') or key in ('crs/index','findings','hoa-checks','session-index','coverage','screen')): continue
+            if args.review and not (key.startswith('map/') or key in ('references','periods','crs/index','findings','hoa-checks','session-index','coverage','screen')): continue
             if not all(ch.isalnum() or ch in '/-._' for ch in key):raise ValueError(key)
-            encoded=b64encode(gzip.compress(p.read_bytes(),compresslevel=5,mtime=0)).decode()
+            data=p.read_bytes()
+            if args.review and key=='references':
+                refs=json.loads(data)
+                for row in refs['marked']:row.pop('text')
+                data=json.dumps(refs,separators=(',',':')).encode()
+            if args.review and key=='periods':
+                data=json.dumps([{k:r[k] for k in ('citation','heading','days','offsets','url','method')} for r in json.loads(data)],separators=(',',':')).encode()
+            encoded=b64encode(gzip.compress(data,compresslevel=5,mtime=0)).decode()
             dest.write(f'<script id="bundle-{key}" type="application/octet-stream">{encoded}</script>\n')
         dest.write('<script>'+js+'</script></body></html>\n')
     print(args.out,args.out.stat().st_size,'bytes')

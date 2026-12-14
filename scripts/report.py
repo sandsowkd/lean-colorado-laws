@@ -28,6 +28,10 @@ def main():
     screen=read('screen')
     findings=read('findings')
     groups=Counter(group(f) for f in findings)
+    refs=read('references')
+    terms=read('periods')
+    assert sum(groups.values())==sum(groups[k] for k in SECTIONS)
+
     total=lambda field:sum(x.get(field,0) for x in screen['summary'].values())
     result=['# Colorado conflict register','',
         'This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. Lean verifies their logical consequences. No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.','',
@@ -48,7 +52,13 @@ def main():
     result.extend(['## Automated wording review','',
       f"The scan visited {total('records'):,} text records. The grammar recognized {screen['fragments']:,} fragments in {total('matched'):,} records. "
       f"Lean and a separate Python implementation agreed on {screen['pairs']} opposite-phrase pairs in {len(screen['groups'])} groups. "
-      "Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. These matches do not establish further legal contradictions. The UI provides the excerpts.",''])
+      "Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.",''])
+    result.extend(['## Priority and exception wording','',
+        f"Lean resolved the target numbers of {refs['references']:,} explicit references against the C.R.S. index. {refs['counts']['unique']:,} matched one record, {refs['counts']['multiple']:,} matched multiple records and {refs['counts']['unmatched']:,} had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified {len(refs['marked']):,} immediate markers.",'',
+        'Three pairs had markers pointing both ways. Only the first involves competing time rules. The distinct legal questions in the other two pairs are readings supplied to Lean.','',
+        '- [§ 29-4-227(2)](https://olls.info/crs/crs2026-title-29.pdf) refers to [§ 39-26-703(2)(d)](https://olls.info/crs/crs2026-title-39.pdf) for two different periods. See the refund entry above.',
+        '- [§§ 42-4-309 and 42-4-310](https://olls.info/crs/crs2026-title-42.pdf) concern inspection procedure and certificate duration. The matched text of § 309(3)(b) is marked effective July 1, 2027.',
+        '- [§§ 44-3-301 and 44-3-402](https://olls.info/crs/crs2026-title-44.pdf) address exercising another licensee’s privileges and issuance of a location permit. The references point to different subsections.',''])
     (ROOT/'CONFLICTS.md').write_text('\n'.join(result))
     inventory=['# Colorado atlas inventory','',
         'The December 14, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.','',
@@ -57,6 +67,8 @@ def main():
         f"- {len(findings)} scenario comparisons, {len(read('hoa-checks'))} statewide HOA protection tests and {sum(len(x['answers']) for x in read('hoa-checks'))} complete HOA fact assignments.",
         f"- {total('requires'):,} positive and {total('prohibits'):,} negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.",
         f"- {total('records')-total('matched'):,} records without a grammar match. These could contain duties that this extraction misses.",'',
+        f"- {refs['references']:,} explicit C.R.S. references with {len(refs['marked']):,} priority or exception markers.",
+        f"- {len(terms):,} positive day periods across {len(set(t['citation'] for t in terms)):,} statutory citations. All {7*len(terms):,} weekday calculations were checked.",'',
         '## Local codes','',
         'Pending counts refer to discovered publisher pages or links. Reading an index page may reveal additional sections. A zero means no known retrieval gap within the visited links. It does not establish a comprehensive code inventory.','',
         '| Publisher collection | Texts | Pending |','| --- | ---: | ---: |']
