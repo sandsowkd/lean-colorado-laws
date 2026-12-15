@@ -53,6 +53,8 @@ def field(s):
     return ' '.join(s.split())
 
 def scan():
+    if not (DATA/'ccr/index.json').exists():
+        raise SystemExit("The full text archive is required. Use scripts/verify_checkpoint.py for the GitHub edition.")
     counts=defaultdict(Counter)
     buckets=defaultdict(list)
     rows=[]
@@ -85,11 +87,6 @@ def scan():
                 buckets[(actor,action)].append(index)
             if covered:summary['matched']+=1
     print('Extracted',len(rows),'fragments.',flush=True)
-    # Lake does not track a relative include_str as a module dependency.
-    module=ROOT/'ColoradoLaw/Published/ClauseCorpus.lean'
-    checksum=hashlib.sha256((ROOT/'sources/clauses.tsv').read_bytes()).hexdigest()
-    module.write_text(re.sub(r'^-- SHA-256: .*\n','',module.read_text()))
-    module.write_text('-- SHA-256: '+checksum+'\n'+module.read_text())
     subprocess.run(['lake','build','screen'],check=True,cwd=ROOT)
     result=subprocess.check_output([str(ROOT/'.lake/build/bin/screen')],text=True,cwd=ROOT)
     *lines, summary = result.splitlines()
@@ -110,6 +107,13 @@ def scan():
             a,c,e,serial,s,url,heading,context,actor,action=rows[i]
             groups[actor,action][i]=dict(authority=a,citation=c,effect=e,record=serial,clause=s,
                 url=url,heading=heading,context=context)
+    # Keep the exact matched occurrences for replay without the full corpus.
+    matched = {index for pair in witnesses for index in pair}
+    table = (ROOT/'sources/clauses.tsv').read_bytes()
+    sample = ROOT/'tests/fixtures/clauses.tsv'
+    sample.parent.mkdir(parents=True, exist_ok=True)
+    sample.write_bytes(b''.join(line for i,line in enumerate(table.splitlines(keepends=True)) if i in matched))
+    (ROOT/'sources/clauses.sha256').write_text(hashlib.sha256(table).hexdigest()+'  sources/clauses.tsv\n')
     return dict(summary=counts,fragments=len(rows),pairs=len(witnesses),within=same,
         keys=len(buckets),demanded=len(positive),unmet=len(violations),
         groups=[dict(actor=actor,action=action,rows=list(values.values())) for (actor,action),values in groups.items()])

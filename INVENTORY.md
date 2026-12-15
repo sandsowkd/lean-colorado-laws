@@ -2,7 +2,7 @@
 
 The December 14–15, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.
 
-- 70,347 text records. The numbered record list is in `sources/records.tsv`.
+- 70,347 text records. See the [numbered source index](https://github.com/sandsowkd/lean-colorado-laws/blob/main/sources/records.tsv).
 - 4,522 earlier chapter links. 23 have archived chapter text included in the text count.
 - 109 scenario comparisons, 57 statewide HOA protection tests and 566 complete HOA fact assignments.
 - 119,197 positive and 13,788 negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.

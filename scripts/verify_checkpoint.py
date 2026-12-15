@@ -11,8 +11,30 @@ ROOT=Path(__file__).resolve().parents[1]
 def run(*args):
     return subprocess.check_output(args,cwd=ROOT)
 
+def check_wording(screen):
+    """Replay all matched occurrences, including repeated phrases in one record."""
+    table = ROOT / "tests/fixtures/clauses.tsv"
+    rows = [line.split("\t") for line in table.read_text().splitlines()]
+    effects = {"shall": "requires", "must": "requires", "must not": "prohibits",
+               "shall not": "prohibits", "may not": "prohibits", "no": "prohibits"}
+    expected = sorted((r["record"], r["effect"], g["actor"], g["action"])
+                      for g in screen["groups"] for r in g["rows"])
+    assert sorted((int(n), effects[m], a, v) for n,m,a,v in rows) == expected
+    pairs = {(i,j) for j, right in enumerate(rows) for i, left in enumerate(rows[:j])
+             if left[2:] == right[2:] and effects[left[1]] != effects[right[1]]}
+    result = run(str(ROOT / ".lake/build/bin/screen"), str(table)).decode().splitlines()
+    *lines, summary = result
+    assert len(lines) == len(pairs) == screen["pairs"]
+    assert {tuple(map(int,line.split("\t"))) for line in lines} == pairs
+    assert sum(rows[i][0] == rows[j][0] for i,j in pairs) == screen["within"]
+    assert summary == f"summary\t{len(screen['groups'])}\t{len(screen['groups'])}\t{screen['unmet']}"
+    print(f"Replayed {len(rows)} matched occurrences and {len(pairs)} pairs in Lean.")
+
+
 def check():
-    subprocess.run(['lake','build'],cwd=ROOT,check=True)
+    if not __debug__:
+        raise SystemExit("Run with Python assertions enabled.")
+    subprocess.run(['lake','build','ColoradoLaw','screen','references'],cwd=ROOT,check=True)
     subprocess.run(['lake','env','lean','formal/Audit.lean'],cwd=ROOT,check=True)
     html=(ROOT/'Review.html').read_text()
     bundles=dict(re.findall(r'<script id="bundle-([^"]+)" type="application/octet-stream">([^<]+)</script>',html))
@@ -24,6 +46,7 @@ def check():
         assert decoded(name)==(ROOT/'web/data'/f'{name}.json').read_bytes(),name
     for script,name in [('Export','findings'),('ExportHOA','hoa-checks')]:
         assert run('lake','env','lean','--run',f'formal/{script}.lean')==decoded(name),script
+    check_wording(read('screen'))
     findings=read('findings')
     topics=read('hoa-checks')
     assert len(findings)==len(set(case['id'] for case in findings))

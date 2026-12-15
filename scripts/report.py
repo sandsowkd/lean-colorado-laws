@@ -36,9 +36,11 @@ def main():
 
     total=lambda field:sum(x.get(field,0) for x in screen['summary'].values())
     result=['# Colorado conflict register','',
-        'This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. Lean verifies their logical consequences. No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.','',
+        'This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. [Lean verifies the conditional results](ColoradoLaw/Findings.lean). No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.','',
         '| Category | Comparisons |','| --- | ---: |']
-    for key,label in SECTIONS.items(): result.append(f'| {label} | {groups[key]} |')
+    for key,label in SECTIONS.items():
+        slug = label.lower().replace(' ', '-')
+        result.append(f'| [{label}](#{slug}) | {groups[key]} |')
     result.extend(['','The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. '
         'The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.',''])
     for key,label in SECTIONS.items():
@@ -64,7 +66,7 @@ def main():
     (ROOT/'CONFLICTS.md').write_text('\n'.join(result))
     inventory=['# Colorado atlas inventory','',
         'The December 14–15, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.','',
-        f"- {total('records'):,} text records. The numbered record list is in `sources/records.tsv`.",
+        f"- {total('records'):,} text records. See the [numbered source index](https://github.com/sandsowkd/lean-colorado-laws/blob/main/sources/records.tsv).",
         f"- {sum(g['records'] for g in coverage['prior']):,} earlier chapter links. {sum(g.get('textRecords',0) for g in coverage['prior']):,} have archived chapter text included in the text count.",
         f"- {len(findings)} scenario comparisons, {len(read('hoa-checks'))} statewide HOA protection tests and {sum(len(x['answers']) for x in read('hoa-checks'))} complete HOA fact assignments.",
         f"- {total('requires'):,} positive and {total('prohibits'):,} negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.",

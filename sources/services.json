@@ -1,0 +1,116 @@
+[
+  {
+    "id": "hrwater",
+    "name": "Highlands Ranch Water and Sanitation District",
+    "regions": [
+      "special-18025"
+    ],
+    "kind": "district",
+    "urls": [
+      "https://www.highlandsranchwater.org/rules-and-regulations",
+      "https://www.highlandsranchwater.org/policies"
+    ],
+    "documents": [
+      {
+        "url": "https://www.highlandsranchwater.org/files/4680438c4/CWSD+Rules++Regulations_q.pdf",
+        "citation": "HRW · 1",
+        "heading": "Rules and regulations"
+      },
+      {
+        "url": "https://centennialwater.specialdistrict.org/files/e12371498/Exhibit+A+to+the+Rules++Re.pdf",
+        "citation": "HRW · 2",
+        "heading": "Exhibit A rules and regulations"
+      },
+      {
+        "url": "https://www.highlandsranchwater.org/files/e49e57c25/CWSD+investment+policy+Mar.pdf",
+        "citation": "HRW · 3",
+        "heading": "Investments Policy"
+      },
+      {
+        "url": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf",
+        "citation": "HRW · 4",
+        "heading": "Purchasing Guidelines"
+      }
+    ]
+  },
+  {
+    "id": "denverlibrary",
+    "name": "Denver Public Library",
+    "regions": [
+      "08031",
+      "place-0820000"
+    ],
+    "kind": "county",
+    "urls": [
+      "https://www.denverlibrary.org/content/library-policies-resources"
+    ],
+    "documents": [
+      {
+        "url": "https://www.denverlibrary.org/node/206",
+        "citation": "DPL · 206",
+        "heading": "Collection Development Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/211",
+        "citation": "DPL · 211",
+        "heading": "Computer & Internet Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/23456",
+        "citation": "DPL · 23456",
+        "heading": "Exhibits Policy Guidelines and Procedures",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/324",
+        "citation": "DPL · 324",
+        "heading": "Interlibrary Loan & Purchase Suggestion FAQs",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/10407",
+        "citation": "DPL · 10407",
+        "heading": "Library Card and Borrowing Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/176",
+        "citation": "DPL · 176",
+        "heading": "Library Use Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/24745",
+        "citation": "DPL · 24745",
+        "heading": "Meeting Space Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/672442",
+        "citation": "DPL · 672442",
+        "heading": "Photo & Video Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/323408",
+        "citation": "DPL · 323408",
+        "heading": "Programming Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/139499",
+        "citation": "DPL · 139499",
+        "heading": "Recognition Policy",
+        "html": true
+      },
+      {
+        "url": "https://www.denverlibrary.org/node/210",
+        "citation": "DPL · 210",
+        "heading": "Safety Policy for Minors",
+        "html": true
+      }
+    ]
+  }
+]

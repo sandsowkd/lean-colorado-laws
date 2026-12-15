@@ -1,0 +1,1960 @@
+[
+  {
+    "id": "stvrain",
+    "name": "St. Vrain Valley School District RE 1J",
+    "regions": [
+      "school-0805370"
+    ],
+    "kind": "district",
+    "urls": [
+      "https://www.svvsd.org/about/board-of-education/board-policies/"
+    ],
+    "documents": [
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AA_0.pdf",
+        "citation": "SVVSD AA",
+        "heading": "School District Legal Status"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AC_1.pdf",
+        "citation": "SVVSD AC",
+        "heading": "Nondiscrimination/Equal Opportunity"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AC-E-1_0.pdf",
+        "citation": "SVVSD AC-E-1",
+        "heading": "Nondiscrimination/Equal Opportunity (Sample Notice)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AC-E-2_01.pdf",
+        "citation": "SVVSD AC-E-2",
+        "heading": "Nondiscrimination/Equal Opportunity (Complaint Form)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AC-R_1.pdf",
+        "citation": "SVVSD AC-R-1",
+        "heading": "Harassment and Discrimination Investigation Procedures for Students – Regulation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AC-R-21.pdf",
+        "citation": "SVVSD AC-R-2",
+        "heading": "Harassment and Discrimination Investigation Procedures for Employees, Applicants for Employment and Members of the Public – Regulation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2024/07/AC-R-3.pdf",
+        "citation": "SVVSD AC-R-3",
+        "heading": "Sex-Based Harassment Investigation Procedures"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2024/07/ACC.pdf",
+        "citation": "SVVSD ACC",
+        "heading": "Auxiliary Aids and Services"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AD_0.pdf",
+        "citation": "SVVSD AD",
+        "heading": "School District Mission/Educational Philosphy"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/ADC.pdf",
+        "citation": "SVVSD ADC",
+        "heading": "Tobacco-Free Schools"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/ADD_2.pdf",
+        "citation": "SVVSD ADD",
+        "heading": "Safe Schools"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/ADD_R.pdf",
+        "citation": "SVVSD ADD-R",
+        "heading": "District Safety/Security Committees"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/ADF_0.pdf",
+        "citation": "SVVSD ADF",
+        "heading": "School Wellness"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AE_1.pdf",
+        "citation": "SVVSD AE",
+        "heading": "Accountability/Commitment to Accomplishment"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AED_0.pdf",
+        "citation": "SVVSD AED*",
+        "heading": "Accreditation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/AEE.pdf",
+        "citation": "SVVSD AEE*",
+        "heading": "Waiver of State Law and Regulation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BBA_0.pdf",
+        "citation": "SVVSD BBA",
+        "heading": "School Board Powers and Responsibilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BBBA.pdf",
+        "citation": "SVVSD BBBA",
+        "heading": "Board Member Qualifications"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BBBE_0.pdf",
+        "citation": "SVVSD BBBE",
+        "heading": "Unexpired Term Fulfillment/Vacancies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BBBG_0.pdf",
+        "citation": "SVVSD BBBG",
+        "heading": "Board Elections"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BC_1.pdf",
+        "citation": "SVVSD BC",
+        "heading": "School Board Member Conduct"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BC_E_1.pdf",
+        "citation": "SVVSD BC-E-1",
+        "heading": "Code of Ethics for School Board Members"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BC-E-2.pdf",
+        "citation": "SVVSD BC-E-2",
+        "heading": "Board Member Code of Ethics"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BC_R_0.pdf",
+        "citation": "SVVSD BC-R",
+        "heading": "School Board Member Financial Disclosure"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BCAA.pdf",
+        "citation": "SVVSD BCAA",
+        "heading": "Gifting, Awards, Honorariums and Sponsorships"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BCAA_-E.pdf",
+        "citation": "SVVSD BCAA-E",
+        "heading": "Gifting, Awards, Honorariums and Sponsorships"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BCB_0.pdf",
+        "citation": "SVVSD BCB",
+        "heading": "School Board Member Conflict of Interest"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDA_0.pdf",
+        "citation": "SVVSD BDA",
+        "heading": "Board Organizational Meeting"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDB.pdf",
+        "citation": "SVVSD BDB",
+        "heading": "Board Officers"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDF_0.pdf",
+        "citation": "SVVSD BDF",
+        "heading": "Advisory Committees"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDFA_3.pdf",
+        "citation": "SVVSD BDFA*",
+        "heading": "District Personnel Performance Evaluation Council"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDFB_0.pdf",
+        "citation": "SVVSD BDFB*",
+        "heading": "Career and Technical Advisory Committees Council (Career and Technical Program Advisory Committees)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDFC_0.pdf",
+        "citation": "SVVSD BDFC*",
+        "heading": "Preschool Council"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BDG.pdf",
+        "citation": "SVVSD BDG",
+        "heading": "Legal Claims and Charges"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BE_0.pdf",
+        "citation": "SVVSD BE",
+        "heading": "School Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEAA_0.pdf",
+        "citation": "SVVSD BEAA*",
+        "heading": "Electronic Participation in School Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEC_0.pdf",
+        "citation": "SVVSD BEC",
+        "heading": "Executive Sessions"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDA_0.pdf",
+        "citation": "SVVSD BEDA",
+        "heading": "Notification of School Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDB_0.pdf",
+        "citation": "SVVSD BEDB",
+        "heading": "Agenda"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDD_0.pdf",
+        "citation": "SVVSD BEDD",
+        "heading": "Rules of Order"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDF_1.pdf",
+        "citation": "SVVSD BEDF",
+        "heading": "Voting Method"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDG_0.pdf",
+        "citation": "SVVSD BEDG",
+        "heading": "Minutes"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDH_0.pdf",
+        "citation": "SVVSD BEDH",
+        "heading": "Public Participation at School Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDH_R_0.pdf",
+        "citation": "SVVSD BEDH-R",
+        "heading": "Public Participation at School Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BEDJ_0.pdf",
+        "citation": "SVVSD BEDJ",
+        "heading": "Media Coverage of Board Meetings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BG_0.pdf",
+        "citation": "SVVSD BG",
+        "heading": "School Board Policy Process"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BIBA_1.pdf",
+        "citation": "SVVSD BIBA",
+        "heading": "Board Member Travel, Conventions, Workshops and Other Expenses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BIBA_R.pdf",
+        "citation": "SVVSD BIBA-R",
+        "heading": "Board Member Travel, Conventions, Workshops and Other Expenses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/08/BID_BIE_0.pdf",
+        "citation": "SVVSD BID/BIE",
+        "heading": "Board Member Compensation/Expenses/Insurance/Liability"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CBA_CBC_0.pdf",
+        "citation": "SVVSD CBA/CBC",
+        "heading": "Qualifications, Powers and Responsibilities of Superintendent (Job Description)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CBB_1.pdf",
+        "citation": "SVVSD CBB",
+        "heading": "Recruitment of Superintendent"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CBD_0.pdf",
+        "citation": "SVVSD CBD",
+        "heading": "Superintendent’s Contract"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CBF_1.pdf",
+        "citation": "SVVSD CBF",
+        "heading": "Superintendent’s Conduct"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CBI.pdf",
+        "citation": "SVVSD CBI",
+        "heading": "Evaluation of Superintendent"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CC.pdf",
+        "citation": "SVVSD CC",
+        "heading": "Administrative Organization"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CC-E_0.pdf?t=1797247687",
+        "citation": "SVVSD CC-E",
+        "heading": "Administrative Organization"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2026/01/CCB.pdf",
+        "citation": "SVVSD CCB",
+        "heading": "Line and Staff Relations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CH_0.pdf",
+        "citation": "SVVSD CH",
+        "heading": "Policy Implementation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CHD_0.pdf",
+        "citation": "SVVSD CHD",
+        "heading": "Administration in the Absence of Policy"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/CI_0.pdf",
+        "citation": "SVVSD CI",
+        "heading": "Temporary Administrative Assignments"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DA.pdf",
+        "citation": "SVVSD DA",
+        "heading": "Fiscal Management Goals/Priority Objectives"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DAB_0.pdf",
+        "citation": "SVVSD DAB*",
+        "heading": "Financial Administration"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DAC.pdf",
+        "citation": "SVVSD DAC*",
+        "heading": "Federal Fiscal Compliance"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DB_0.pdf",
+        "citation": "SVVSD DB",
+        "heading": "Annual Budget"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DBD_0.pdf",
+        "citation": "SVVSD DBD",
+        "heading": "Determination of Budget Priorities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DBG_0.pdf",
+        "citation": "SVVSD DBG",
+        "heading": "Budget Adoption"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DBG-E-1.pdf",
+        "citation": "SVVSD DBG-E-1",
+        "heading": "Deadlines in Budgeting Process Set by Statute"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DBK_0.pdf",
+        "citation": "SVVSD DBK*",
+        "heading": "Fiscal Emergencies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DD_1.pdf",
+        "citation": "SVVSD DD",
+        "heading": "Grants Management"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DEA_0.pdf",
+        "citation": "SVVSD DEA",
+        "heading": "Funds from Local Tax Sources"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DFA_DFAA_0.pdf",
+        "citation": "SVVSD DFA/DFAA",
+        "heading": "Revenues from Investments/Use of Surplus Funds"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DG_0.pdf",
+        "citation": "SVVSD DG",
+        "heading": "Banking Services (And Deposit of Funds)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DGA_DGB_0.pdf",
+        "citation": "SVVSD DGA/DGB",
+        "heading": "Authorized Signatures on District Checks"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DH_1.pdf",
+        "citation": "SVVSD DH",
+        "heading": "Bonded Employees and Officers"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DI_0.pdf",
+        "citation": "SVVSD DI",
+        "heading": "Fiscal Accounting"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DIE_0.pdf",
+        "citation": "SVVSD DIE",
+        "heading": "Annual Audit"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJ_DJA.pdf",
+        "citation": "SVVSD DJ/DJA",
+        "heading": "Procurement Authority"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJB_0.pdf",
+        "citation": "SVVSD DJB*",
+        "heading": "Federal Procurement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJB-R_0.pdf",
+        "citation": "SVVSD DJB*-R",
+        "heading": "Federal Procurement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJCA_0.pdf",
+        "citation": "SVVSD DJCA*",
+        "heading": "Purchasing Procedures"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJCA-R_0.pdf",
+        "citation": "SVVSD DJCA*-R",
+        "heading": "Purchasing Procedures"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2021/03/DJE.pdf",
+        "citation": "SVVSD DJE-Procurement Procedures",
+        "heading": "DJE-Procurement Procedures"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DJG_0.pdf",
+        "citation": "SVVSD DJG",
+        "heading": "Vendor Relations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DKC_1.pdf",
+        "citation": "SVVSD DKC",
+        "heading": "Expense Authorization/Reimbursement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DLB_0.pdf",
+        "citation": "SVVSD DLB",
+        "heading": "Retirement Plans"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DLB_R.pdf",
+        "citation": "SVVSD DLB-R",
+        "heading": "Retirement Plans"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DN_0.pdf",
+        "citation": "SVVSD DN",
+        "heading": "School Properties Disposition"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/DN_R.pdf",
+        "citation": "SVVSD DN-R",
+        "heading": "School Properties Disposition"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBAB_0.pdf",
+        "citation": "SVVSD EBAB",
+        "heading": "Hazardous Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBAB_R.pdf",
+        "citation": "SVVSD EBAB-R",
+        "heading": "Hazardous Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBBA_1.pdf",
+        "citation": "SVVSD EBBA",
+        "heading": "Prevention of Disease/Infection Transmission (Handling Body Fluids)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBBA-R_0.pdf",
+        "citation": "SVVSD EBBA-R",
+        "heading": "Prevention of Disease/Infection Transmission (Handling Body Fluids and Substances)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBBB_0.pdf",
+        "citation": "SVVSD EBBB",
+        "heading": "Accident Reports"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBCB.pdf",
+        "citation": "SVVSD EBCB",
+        "heading": "Safety Drills and Exercises"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBCB_E.pdf",
+        "citation": "SVVSD EBCB-E",
+        "heading": "Record of Fire Evacuation Drill (Fire Code Section 405.5)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBCB_R.pdf",
+        "citation": "SVVSD EBCB-R",
+        "heading": "Safety Drills"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EBCE_1.pdf",
+        "citation": "SVVSD EBCE",
+        "heading": "School Closings and Cancellations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/ECA_ECAB.pdf",
+        "citation": "SVVSD ECA/ECAB",
+        "heading": "Security/Access to Buildings"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/ECAC_0.pdf",
+        "citation": "SVVSD ECAC",
+        "heading": "Vandalism"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEA_0.pdf",
+        "citation": "SVVSD EEA",
+        "heading": "Student Transportation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAA_0.pdf",
+        "citation": "SVVSD EEAA",
+        "heading": "Walkers and Riders"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAC_0.pdf",
+        "citation": "SVVSD EEAC",
+        "heading": "Bus Scheduling and Routing"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAE.pdf",
+        "citation": "SVVSD EEAE",
+        "heading": "Bus Safety Program"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAEA_0.pdf",
+        "citation": "SVVSD EEAEA",
+        "heading": "School Transportation Vehicle Operator Requirements and Training"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAEAA_0.pdf",
+        "citation": "SVVSD EEAEAA*",
+        "heading": "Drug and Alcohol Testing for CDL Drivers"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAEAA_R_0.pdf",
+        "citation": "SVVSD EEAEAA*-R",
+        "heading": "Drug and Alcohol Testing for CDL Drivers"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAEF.pdf",
+        "citation": "SVVSD EEAEF*",
+        "heading": "Video Cameras on Transportation Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAFA_0.pdf",
+        "citation": "SVVSD EEAFA",
+        "heading": "Extracurricular Activity Buses/Field Trips/Special Events Transportation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAFA_R.pdf",
+        "citation": "SVVSD EEAFA-R",
+        "heading": "Extracurricular Activity Buses/Field Trips/Special Events Transportation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAFB_0.pdf",
+        "citation": "SVVSD EEAFB*",
+        "heading": "Use of School Vehicles by Community Groups"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAFB_R.pdf",
+        "citation": "SVVSD EEAFB*-R",
+        "heading": "Use of School Vehicles by Community Groups"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAG_0.pdf",
+        "citation": "SVVSD EEAG",
+        "heading": "Student Transportation in Private Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAG_E.pdf",
+        "citation": "SVVSD EEAG-E",
+        "heading": "Form for Drivers of Private Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEAG_R.pdf",
+        "citation": "SVVSD EEAG-R",
+        "heading": "Student Transportation in Private Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEBA.pdf",
+        "citation": "SVVSD EEBA",
+        "heading": "School Transportation Vehicles (Use of Safety Belts)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EEBAA_0.pdf",
+        "citation": "SVVSD EEBAA",
+        "heading": "Use of Wireless Communication Devices by Employees Driving District-Owned Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EF_1.pdf",
+        "citation": "SVVSD EF",
+        "heading": "School Nutrition Program"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EFC_1.pdf",
+        "citation": "SVVSD EFC",
+        "heading": "Free and Reduced-Price Food Services"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EFEA_0.pdf",
+        "citation": "SVVSD EFEA*",
+        "heading": "Nutritious Food Choices"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGAD_0.pdf",
+        "citation": "SVVSD EGAD",
+        "heading": "Copyright Compliance"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGADA.pdf",
+        "citation": "SVVSD EGADA*",
+        "heading": "Intellectual Property (Students)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGADA-E-1.pdf",
+        "citation": "SVVSD EGADA*-E-1",
+        "heading": "Intellectual Property (SVVSD Waiver of Rights)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGADA-E-2.pdf",
+        "citation": "SVVSD EGADA*-E-2",
+        "heading": "Intellectual Property (Student Waiver of Rights)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGADAB.pdf",
+        "citation": "SVVSD EGADAB*",
+        "heading": "Intellectual Property (Employee and Mentor)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGADAB-E.pdf",
+        "citation": "SVVSD EGADAB*-E",
+        "heading": "Intellectual Property (Mentor Acknowledgement and Release)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EGAEA_0.pdf",
+        "citation": "SVVSD EGAEA",
+        "heading": "Electronic Communication"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EHB_0.pdf",
+        "citation": "SVVSD EHB",
+        "heading": "Records Retention"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EHC_0.pdf",
+        "citation": "SVVSD EHC*",
+        "heading": "Safeguarding Personal Identifying Information"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EI_0.pdf",
+        "citation": "SVVSD EI",
+        "heading": "Insurance Program/Risk Management"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EID_0.pdf",
+        "citation": "SVVSD EID*",
+        "heading": "Compliance with the Health Insurance Portability and Accountability Act"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EIE.pdf",
+        "citation": "SVVSD EIE*",
+        "heading": "Compliance with the Affordable Care Act"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EJ.pdf",
+        "citation": "SVVSD EJ",
+        "heading": "Service Animals"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EJ_E_1.pdf",
+        "citation": "SVVSD EJ-E-1",
+        "heading": "Appendix A-Request to be Accompanied by Service Animal/Miniature Horse (Annual Request Required)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EJ_E_2.pdf",
+        "citation": "SVVSD EJ-E-2",
+        "heading": "Appendix B-Service Animal/Miniature Horse Agreement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/EJ_R.pdf",
+        "citation": "SVVSD EJ-R",
+        "heading": "Service Animals"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FA_R.pdf",
+        "citation": "SVVSD FA-R",
+        "heading": "Facilities Development Goals/Priority Objectives"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FB.pdf",
+        "citation": "SVVSD FB",
+        "heading": "Facilities Planning"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FB_R.pdf",
+        "citation": "SVVSD FB-R",
+        "heading": "Long-Range Facilities Planning Committee"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FBC.pdf",
+        "citation": "SVVSD FBC*",
+        "heading": "Prioritization of Facility Improvements"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FC.pdf",
+        "citation": "SVVSD FC",
+        "heading": "School Capacity Mitigation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FD.pdf",
+        "citation": "SVVSD FD",
+        "heading": "Facilities Funding"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FDA.pdf",
+        "citation": "SVVSD FDA",
+        "heading": "Bond Campaigns"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FDB.pdf",
+        "citation": "SVVSD FDB",
+        "heading": "Voluntary Capital Mitigation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FDB_R.pdf",
+        "citation": "SVVSD FDB-R",
+        "heading": "Voluntary Capital Mitigation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEA.pdf",
+        "citation": "SVVSD FEA",
+        "heading": "Educational Specifications for Construction"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEB.pdf",
+        "citation": "SVVSD FEB",
+        "heading": "Architect/Engineer/Project Manager/Construction Manager"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEB_R.pdf",
+        "citation": "SVVSD FEB-R",
+        "heading": "Architect/Engineer/Project Manager/Construction Manager"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEE.pdf",
+        "citation": "SVVSD FEE",
+        "heading": "Site Acquisition"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEE_R.pdf",
+        "citation": "SVVSD FEE-R",
+        "heading": "Site Acquisition"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEG_1.pdf",
+        "citation": "SVVSD FEG",
+        "heading": "Construction Contracts Bidding and Awards"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEGB.pdf",
+        "citation": "SVVSD FEGB",
+        "heading": "Contractor’s Insurances, Affidavits and Guarantees"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FEH.pdf",
+        "citation": "SVVSD FEH",
+        "heading": "Construction Change Orders"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FF.pdf",
+        "citation": "SVVSD FF",
+        "heading": "Naming of Facilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/FFA.pdf",
+        "citation": "SVVSD FFA",
+        "heading": "Dedications, Memorials and Recognitions"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBA_1.pdf",
+        "citation": "SVVSD GBA",
+        "heading": "Open Hiring/Equal Employment Opportunity"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBAA.pdf",
+        "citation": "SVVSD GBAA",
+        "heading": "Sex-Based Harassment of Employees"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBAB_0.pdf",
+        "citation": "SVVSD GBAB",
+        "heading": "Workplace Health and Safety Protection"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEA_0.pdf",
+        "citation": "SVVSD GBEA",
+        "heading": "Staff Ethics/Conflict of Interest"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEA_E.pdf",
+        "citation": "SVVSD GBEA-E",
+        "heading": "Staff Ethics/Conflict of Interest"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEB_1.pdf",
+        "citation": "SVVSD GBEB",
+        "heading": "Staff Conduct (And Responsibilities)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEB_R_1.pdf",
+        "citation": "SVVSD GBEB-R",
+        "heading": "Staff Conduct (And Responsibilities)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEB-R-2_0.pdf",
+        "citation": "SVVSD GBEB-R-2",
+        "heading": "Staff Conduct (And Responsibilities)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEBA.pdf",
+        "citation": "SVVSD GBEBA",
+        "heading": "Staff Dress Code"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEBC.pdf",
+        "citation": "SVVSD GBEBC",
+        "heading": "Gifts to and Solicitations by Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEC.pdf",
+        "citation": "SVVSD GBEC",
+        "heading": "Alcohol and Drug-Free Workplace"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEC_E.pdf",
+        "citation": "SVVSD GBEC-E",
+        "heading": "Employee Acknowledgment Form, Alcohol and Drug-Free Workplace"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEE_0.pdf",
+        "citation": "SVVSD GBEE*",
+        "heading": "Staff Responsible Use of the Internet and Electronic Communications"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEE_R.pdf",
+        "citation": "SVVSD GBEE*-R",
+        "heading": "Staff Responsible Use of the Internet and Electronic Communications Guidelines"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBEF.pdf",
+        "citation": "SVVSD GBEF",
+        "heading": "Weapons in the Workplace"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGA.pdf",
+        "citation": "SVVSD GBGA",
+        "heading": "Staff Health"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGA-R_1.pdf",
+        "citation": "SVVSD GBGA-R",
+        "heading": "Staff Health"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGAB.pdf",
+        "citation": "SVVSD GBGAB",
+        "heading": "First Aid Training"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGB_1.pdf",
+        "citation": "SVVSD GBGB",
+        "heading": "Staff Personal Security and Safety"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGC.pdf",
+        "citation": "SVVSD GBGC",
+        "heading": "Staff Benefits"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGD.pdf",
+        "citation": "SVVSD GBGD",
+        "heading": "Workers’ Compensation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGF.pdf",
+        "citation": "SVVSD GBGF",
+        "heading": "Federally-Mandated Family and Medical Leave"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGF_R.pdf",
+        "citation": "SVVSD GBGF-R",
+        "heading": "Federally-Mandated Family and Medical Leave"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGI.pdf",
+        "citation": "SVVSD GBGI",
+        "heading": "Staff Military Leave"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBGK.pdf",
+        "citation": "SVVSD GBGK",
+        "heading": "Staff Legal/Civic Duty Leave"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2025/09/GBI.pdf",
+        "citation": "SVVSD GBI*",
+        "heading": "Criminal History Record Information"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBJ.pdf",
+        "citation": "SVVSD GBJ",
+        "heading": "Personnel Records and Files"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GBK_1.pdf",
+        "citation": "SVVSD GBK",
+        "heading": "Staff Concerns/Complaints/Grievances"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCBA.pdf",
+        "citation": "SVVSD GCBA",
+        "heading": "Instructional Staff Contracts/Compensation/Salary Schedules"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCE-GCF_0.pdf",
+        "citation": "SVVSD GCE/GCF",
+        "heading": "Professional Staff Recruiting/Hiring"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCE_GCF-R.pdf",
+        "citation": "SVVSD GCE/GCF-R",
+        "heading": "Professional Staff Recruiting/Hiring"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCFA.pdf",
+        "citation": "SVVSD GCFA",
+        "heading": "Hiring of Instructional Staff/Portability of Non-Probationary Status"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCG_GCGA.pdf",
+        "citation": "SVVSD GCG/GCGA",
+        "heading": "Part-Time and Substitute Professional Staff Employment/Qualifications of Substitute Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCI_1.pdf",
+        "citation": "SVVSD GCI",
+        "heading": "Professional Staff Development"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCKAA.pdf",
+        "citation": "SVVSD GCKAA*",
+        "heading": "Teacher Displacement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCO.pdf",
+        "citation": "SVVSD GCO",
+        "heading": "Evaluation of Licensed Personnel"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCOE.pdf",
+        "citation": "SVVSD GCOE",
+        "heading": "Evaluation of Evaluators"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCQC-GCQD_0.pdf",
+        "citation": "SVVSD GCQC/GCQD",
+        "heading": "Resignation of Instructional Staff/Administrative Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCQC-GCQD-R_1.pdf",
+        "citation": "SVVSD GCQC/GCQD-R — Resignation of Instructional Staff/Administrative Staff (Mandatory Reporting Requirements)",
+        "heading": "GCQC/GCQD-R — Resignation of Instructional Staff/Administrative Staff (Mandatory Reporting Requirements)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCQF_1.pdf",
+        "citation": "SVVSD GCQF",
+        "heading": "Discipline, Suspension and Dismissal of Professional Staff (And Contract Non-Renewal)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCQF-R_0.pdf",
+        "citation": "SVVSD GCQF-R",
+        "heading": "Discipline, Suspension and Dismissal of Professional Staff (Mandatory Reporting Requirements)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GCS.pdf",
+        "citation": "SVVSD GCS",
+        "heading": "Professional Research and Publishing"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDA_1.pdf",
+        "citation": "SVVSD GDA",
+        "heading": "Support Staff Positions"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDBA.pdf",
+        "citation": "SVVSD GDBA",
+        "heading": "Support Staff Compensation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDE-GDF.pdf",
+        "citation": "SVVSD GDE/GDF",
+        "heading": "Support Staff Recruiting/Hiring"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDE-GDF_1.pdf",
+        "citation": "SVVSD GDE/GDF-R",
+        "heading": "Support Staff Recruiting/Hiring"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDG.pdf",
+        "citation": "SVVSD GDG",
+        "heading": "Part-Time and Substitute Support Staff Employment"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDO.pdf",
+        "citation": "SVVSD GDO",
+        "heading": "Evaluation of Support Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDQB_1.pdf",
+        "citation": "SVVSD GDQB",
+        "heading": "Resignation of Support Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/GDQD_1.pdf",
+        "citation": "SVVSD GDQD",
+        "heading": "Discipline, Suspension and Dismissal of Support Staff"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/HA.pdf",
+        "citation": "SVVSD HA",
+        "heading": "Negotiations Goals/Priority Objectives"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/HH.pdf",
+        "citation": "SVVSD HH",
+        "heading": "Negotiating Organization (Instructional Staff)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IC-ICA.pdf",
+        "citation": "SVVSD IC/ICA",
+        "heading": "School Year/School Calendar/Instruction Time"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IFC.pdf",
+        "citation": "SVVSD IFC",
+        "heading": "Multiculturalism"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IG.pdf",
+        "citation": "SVVSD IG",
+        "heading": "Curriculum Development"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHAI.pdf",
+        "citation": "SVVSD IHAI",
+        "heading": "Career and Technical Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHAM_0.pdf",
+        "citation": "SVVSD IHAM",
+        "heading": "Health and Family Life/Sex Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHAM_R.pdf",
+        "citation": "SVVSD IHAM-R",
+        "heading": "Health Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHAMA.pdf",
+        "citation": "SVVSD IHAMA",
+        "heading": "Teaching about Drugs, Alcohol and Tobacco"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBA.pdf",
+        "citation": "SVVSD IHBA",
+        "heading": "Special Education Programs for Students with Disabilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBB.pdf",
+        "citation": "SVVSD IHBB",
+        "heading": "Gifted Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBD.pdf",
+        "citation": "SVVSD IHBD",
+        "heading": "Equivalence of Services (Title I)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBEA.pdf",
+        "citation": "SVVSD IHBEA",
+        "heading": "English Language Learners"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBF.pdf",
+        "citation": "SVVSD IHBF",
+        "heading": "Homebound Instruction"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBG.pdf",
+        "citation": "SVVSD IHBG",
+        "heading": "Home Schooling"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBIB_1.pdf",
+        "citation": "SVVSD IHBIB",
+        "heading": "Primary/Preprimary Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBK_0.pdf",
+        "citation": "SVVSD IHBK",
+        "heading": "Preparation for Postsecondary and Workforce Success"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHBK-R_0.pdf",
+        "citation": "SVVSD IHBK-R",
+        "heading": "Preparation for Postsecondary and Workforce Success (Implementation Plan for Student Individual Career and Academic Plans)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IHCDA_1.pdf",
+        "citation": "SVVSD IHCDA",
+        "heading": "Concurrent Enrollment"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJ.pdf",
+        "citation": "SVVSD IJ",
+        "heading": "Instructional Resources and Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJK.pdf",
+        "citation": "SVVSD IJK",
+        "heading": "Supplementary Materials Selection and Adoption"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJNDAB.pdf",
+        "citation": "SVVSD IJNDAB*",
+        "heading": "Instruction through Online Programs"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOA.pdf",
+        "citation": "SVVSD IJOA",
+        "heading": "Field Trips"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOA_E.pdf",
+        "citation": "SVVSD IJOA-E",
+        "heading": "Field Trip/Activity Permission Form"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOA_E-Spanish.pdf",
+        "citation": "SVVSD IJOA-E",
+        "heading": "Field Trip/Activity Permission Form (Spanish)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOA_R.pdf",
+        "citation": "SVVSD IJOA-R",
+        "heading": "Field Trips"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOC.pdf",
+        "citation": "SVVSD IJOC",
+        "heading": "School Volunteers"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOC-E.pdf",
+        "citation": "SVVSD IJOC-E",
+        "heading": "School Volunteer Application"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IJOC-E-Spanish.pdf",
+        "citation": "SVVSD IJOC-E",
+        "heading": "School Volunteer Application (Spanish)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IK.pdf",
+        "citation": "SVVSD IK",
+        "heading": "Academic Achievement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKA.pdf?t=1797247689",
+        "citation": "SVVSD IKA",
+        "heading": "Grading/Assessment Systems"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKA_R-.pdf",
+        "citation": "SVVSD IKA-R",
+        "heading": "Grading/Assessment Systems (Exemption Procedure and Information to Parents/Guardians)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKE.pdf",
+        "citation": "SVVSD IKE",
+        "heading": "Ensuring All Students Meet Standards"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKF_0.pdf",
+        "citation": "SVVSD IKF",
+        "heading": "Graduation Requirements"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKF_R.pdf",
+        "citation": "SVVSD IKF-R",
+        "heading": "Graduations Requirements-Physical Education Waiver"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKFA.pdf",
+        "citation": "SVVSD IKFA",
+        "heading": "Early Graduation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IKFB.pdf",
+        "citation": "SVVSD IKFB",
+        "heading": "Graduation Exercises"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/ILBC_1.pdf",
+        "citation": "SVVSD ILBC",
+        "heading": "Early Literacy and Reading Comprehension (Colorado READ Act)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/ILBC_R_0.pdf",
+        "citation": "SVVSD ILBC-R",
+        "heading": "Early Literacy and Reading Comprehension (Procedures to Implement the Colorado READ Act)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IMB.pdf",
+        "citation": "SVVSD IMB",
+        "heading": "Teaching about Controversial Issues and Use of Controversial Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/IMDB.pdf",
+        "citation": "SVVSD IMDB",
+        "heading": "Flag Displays"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JB.pdf",
+        "citation": "SVVSD JB",
+        "heading": "Equal Educational Opportunities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JBB.pdf",
+        "citation": "SVVSD JBB*",
+        "heading": "Sex-Based Harassment of Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JC.pdf",
+        "citation": "SVVSD JC",
+        "heading": "School Attendance Areas"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JC_R.pdf",
+        "citation": "SVVSD JC-R",
+        "heading": "Determination of a Student’s School Attendance Area"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JCAA.pdf",
+        "citation": "SVVSD JCAA",
+        "heading": "School Districting/Redistricting"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JCAA_R.pdf",
+        "citation": "SVVSD JCAA-R",
+        "heading": "School Districting/Redistricting (School Boundary Change Guidelines)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JEA.pdf",
+        "citation": "SVVSD JEA",
+        "heading": "Compulsory Attendance Ages"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JEB_0.pdf",
+        "citation": "SVVSD JEB",
+        "heading": "Entrance Age Requirements"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JF_0.pdf",
+        "citation": "SVVSD JF",
+        "heading": "Admission and Denial of Admission"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JF_E_0-1.pdf",
+        "citation": "SVVSD JF-E",
+        "heading": "Admission and Denial of Admission"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABB_0.pdf",
+        "citation": "SVVSD JFABB",
+        "heading": "Admission of Non-Immigrant Foreign Exchange Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABB_E.pdf?t=1797246174",
+        "citation": "SVVSD JFABB-E",
+        "heading": "Admission of Non-Immigrant Foreign Exchange Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABB_R.pdf",
+        "citation": "SVVSD JFABB-R",
+        "heading": "Admission of Non-Immigrant Foreign Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABD_0.pdf",
+        "citation": "SVVSD JFABD",
+        "heading": "Homeless Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABD-R.pdf",
+        "citation": "SVVSD JFABD-R",
+        "heading": "Homeless Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABE_0.pdf",
+        "citation": "SVVSD JFABE*",
+        "heading": "Students in Foster Care"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFABE-R_0.pdf",
+        "citation": "SVVSD JFABE*-R",
+        "heading": "Students in Foster Care"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFBA_JFBB-1.pdf",
+        "citation": "SVVSD JFBA/JFBB",
+        "heading": "Open Enrollment"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFBA_JFBB_R_0.pdf",
+        "citation": "SVVSD JFBA/JFBB-R",
+        "heading": "Open Enrollment"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFC.pdf",
+        "citation": "SVVSD JFC",
+        "heading": "Student Withdrawal from School/Dropouts"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JFC_R.pdf",
+        "citation": "SVVSD JFC-R",
+        "heading": "Student Withdrawal from School/Dropouts"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JGA.pdf",
+        "citation": "SVVSD JGA",
+        "heading": "Assignment of New Students to Classes and Grade Levels"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JGA_R.pdf",
+        "citation": "SVVSD JGA-R",
+        "heading": "Assignment of New Students to Classes and Grade Levels (Students from Home Instruction or Non-accredited Private Schools)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JH.pdf",
+        "citation": "SVVSD JH",
+        "heading": "Student Absences and Excuses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JH_R.pdf",
+        "citation": "SVVSD JH-R",
+        "heading": "Student Absences and Excuses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JHB-1.pdf",
+        "citation": "SVVSD JHB",
+        "heading": "Truancy"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JHD-1.pdf",
+        "citation": "SVVSD JHD",
+        "heading": "Exclusions and Exemptions from School Attendance"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JIC.pdf",
+        "citation": "SVVSD JIC",
+        "heading": "Student Conduct"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICA.pdf",
+        "citation": "SVVSD JICA",
+        "heading": "Student Dress Code"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICC.pdf",
+        "citation": "SVVSD JICC",
+        "heading": "Student Conduct in School Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICC_R.pdf",
+        "citation": "SVVSD JICC-R",
+        "heading": "Student Conduct in School Vehicles"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICDA_0.pdf",
+        "citation": "SVVSD JICDA",
+        "heading": "Code of Conduct"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICDE.pdf",
+        "citation": "SVVSD JICDE*",
+        "heading": "Bullying Prevention and Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICEA-1.pdf",
+        "citation": "SVVSD JICEA",
+        "heading": "School-Related Student Publications (School Publications Code)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICEA-R-1.pdf",
+        "citation": "SVVSD JICEA-R",
+        "heading": "School-Related Student Publications (School Publications Code)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICEC.pdf",
+        "citation": "SVVSD JICEC*",
+        "heading": "Student Petitions and Distribution of Non-Curricular Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICEC_R_0.pdf",
+        "citation": "SVVSD JICEC*-R",
+        "heading": "Student Petitions and Distribution of Non-Curricular Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICF.pdf",
+        "citation": "SVVSD JICF",
+        "heading": "Secret Societies/Gang Activity"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICG.pdf",
+        "citation": "SVVSD JICG",
+        "heading": "Use of Tobacco by Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICH.pdf",
+        "citation": "SVVSD JICH",
+        "heading": "Drug and Alcohol Involvement by Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICH_R.pdf",
+        "citation": "SVVSD JICH-R",
+        "heading": "Drug and Alcohol Abuse by Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JICI-1.pdf",
+        "citation": "SVVSD JICI",
+        "heading": "Weapons in School"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JIH_0-1.pdf",
+        "citation": "SVVSD JIH",
+        "heading": "Student Interviews, Interrogations, Searches and Arrests"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JIH_R.pdf",
+        "citation": "SVVSD JIH-R",
+        "heading": "Student Interviews, Interrogations, Searches and Arrests"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JIHB.pdf",
+        "citation": "SVVSD JIHB",
+        "heading": "Parking Lot Searches"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JII.pdf",
+        "citation": "SVVSD JII",
+        "heading": "Student Concerns, Complaints, and Grievances"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JII_E.pdf",
+        "citation": "SVVSD JII-E",
+        "heading": "Grievance Form"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJA_1_0.pdf",
+        "citation": "SVVSD JJA-1",
+        "heading": "Curriculum Related Student Organizations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJA_2_0.pdf",
+        "citation": "SVVSD JJA-2",
+        "heading": "Student Organizations – Open Forum"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJA_E-1.pdf",
+        "citation": "SVVSD JJA-2-E",
+        "heading": "Request for Building Use by Non-Curricular Student Groups"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJA_2_R-1.pdf",
+        "citation": "SVVSD JJA-2-R",
+        "heading": "Non-Curricular Student Organizations (Secondary Schools)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJF.pdf",
+        "citation": "SVVSD JJF",
+        "heading": "Student Activities Funds"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJH.pdf",
+        "citation": "SVVSD JJH",
+        "heading": "Student Travel"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJIB_0.pdf",
+        "citation": "SVVSD JJIB",
+        "heading": "Interscholastic Sports"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJJ.pdf",
+        "citation": "SVVSD JJJ",
+        "heading": "Extracurricular Activity Eligibility"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JJJ_R.pdf",
+        "citation": "SVVSD JJJ-R",
+        "heading": "Extracurricular Activity Eligibility"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JK.pdf",
+        "citation": "SVVSD JK",
+        "heading": "Student Discipline"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JK_R-1.pdf",
+        "citation": "SVVSD JK-R",
+        "heading": "Student Discipline"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JK_2-1.pdf",
+        "citation": "SVVSD JK*-2",
+        "heading": "Discipline of Students with Disabilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKA.pdf",
+        "citation": "SVVSD JKA",
+        "heading": "Use of Physical Intervention and Restraint"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKA-E-2.pdf",
+        "citation": "SVVSD JKA-E-2",
+        "heading": "Complaint Procedures and Regulations Regarding the Use of Restraint or Seclusion"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKA-R.pdf",
+        "citation": "SVVSD JKA-R",
+        "heading": "Use of Physical Intervention and Restraint"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKBA.pdf",
+        "citation": "SVVSD JKBA*",
+        "heading": "Disciplinary Removal from Classroom"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKBA_R.pdf",
+        "citation": "SVVSD JKBA*-R",
+        "heading": "Disciplinary Removal from Classroom"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2025/09/JKBAA.pdf",
+        "citation": "SVVSD JKBAA*",
+        "heading": "Abbreviated School Day Schedules"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKD_JKE_0.pdf",
+        "citation": "SVVSD JKD/JKE",
+        "heading": "Suspension/Expulsion of Students (and Other Disciplinary Interventions)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKD_JKE_E_0-1.pdf",
+        "citation": "SVVSD JKD/JKE-E",
+        "heading": "Grounds for Suspension/Expulsion"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKD_JKE_R_0-1.pdf",
+        "citation": "SVVSD JKD/JKE-R",
+        "heading": "Suspension/Expulsion of Students (Hearing Procedures)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKF.pdf",
+        "citation": "SVVSD JKF*",
+        "heading": "Educational Alternatives for Expelled Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKF_R_0.pdf",
+        "citation": "SVVSD JKF*-R",
+        "heading": "Educational Alternatives for Expelled Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JKG.pdf",
+        "citation": "SVVSD JKG*",
+        "heading": "Expulsion Prevention"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLC_0.pdf",
+        "citation": "SVVSD JLC",
+        "heading": "Student Health Services and Requirements"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLC_R.pdf",
+        "citation": "SVVSD JLC-R",
+        "heading": "Student Health Services and Requirements (Special Health Problems)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCB.pdf",
+        "citation": "SVVSD JLCB",
+        "heading": "Immunization of Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCC_0-1.pdf",
+        "citation": "SVVSD JLCC",
+        "heading": "Communicable/Infectious Diseases"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCD-1.pdf",
+        "citation": "SVVSD JLCD",
+        "heading": "Administering Medications to Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCD-E.pdf",
+        "citation": "SVVSD JLCD-E",
+        "heading": "Written Plan-Administration of Medical Marijuana to Qualified Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCD_R_0.pdf",
+        "citation": "SVVSD JLCD-R",
+        "heading": "Administering Medications to Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCDA.pdf",
+        "citation": "SVVSD JLCDA*",
+        "heading": "Students with Food Allergies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2023/05/JLCDC.pdf",
+        "citation": "SVVSD JLCDC*",
+        "heading": "Medically Necessary Treatment in School Setting"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2023/05/JLCDC-R-1.pdf",
+        "citation": "SVVSD JLCDC*-R",
+        "heading": "Authorizing Private Health-Care Specialists to Provide Medically Necessary Treatment in School Setting"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCE.pdf",
+        "citation": "SVVSD JLCE",
+        "heading": "First Aid and Emergency Medical Care"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCE_R.pdf",
+        "citation": "SVVSD JLCE-R",
+        "heading": "First Aid and Emergency Medical Care"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCF.pdf",
+        "citation": "SVVSD JLCF",
+        "heading": "District School Nurses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLCF_R-1.pdf",
+        "citation": "SVVSD JLCF-R",
+        "heading": "District School Nurses"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLD-1.pdf",
+        "citation": "SVVSD JLD",
+        "heading": "School Counseling Programs"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLDAC_0.pdf",
+        "citation": "SVVSD JLDAC",
+        "heading": "Screening/Testing of Students (And Treatment of Mental Disorders)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLF_0.pdf",
+        "citation": "SVVSD JLF",
+        "heading": "Reporting Child Abuse/Child Protection"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLF-E_0.pdf",
+        "citation": "SVVSD JLF-E",
+        "heading": "Report of Suspected Child Abuse or Neglect"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLF_R_0.pdf",
+        "citation": "SVVSD JLF-R",
+        "heading": "Reporting Child Abuse/Child Protection"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLIB.pdf",
+        "citation": "SVVSD JLIB",
+        "heading": "Student Dismissal Precautions"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLIF.pdf",
+        "citation": "SVVSD JLIF",
+        "heading": "Use of Safety and Security Technologies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLIF_R-1.pdf",
+        "citation": "SVVSD JLIF-R",
+        "heading": "Use of Safety and Security Technologies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JLJ-1.pdf",
+        "citation": "SVVSD JLJ*",
+        "heading": "Physical Activity"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JQ_0.pdf",
+        "citation": "SVVSD JQ",
+        "heading": "Student Fees, Fines and Charges"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JQ-E_0.pdf",
+        "citation": "SVVSD JQ-E",
+        "heading": "Schedule of Student Fees"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JQ_R_0.pdf",
+        "citation": "SVVSD JQ-R",
+        "heading": "Student Fees, Fines and Charges"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JRA_JRC_0.pdf",
+        "citation": "SVVSD JRA/JRC",
+        "heading": "Student Records/Release of Information on Students"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JRA_JRC_R.pdf",
+        "citation": "SVVSD JRA/JRC-R",
+        "heading": "Student Records/Release of Information on Students (Notification to Parents and Students of Rights Concerning Student Education Records)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JRCA.pdf",
+        "citation": "SVVSD JRCA*",
+        "heading": "Sharing of Student Records/Information between School District and State Agencies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JRCB-1.pdf",
+        "citation": "SVVSD JRCB*",
+        "heading": "Student Information Privacy and Protection"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JRCB-R-1.pdf",
+        "citation": "SVVSD JRCB*-R",
+        "heading": "Student Information Privacy and Protection (Public Hearing and Complaint Procedures)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JS.pdf",
+        "citation": "SVVSD JS*",
+        "heading": "Student Responsible Use of the Internet and Electronic Communications"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JS_E_0.pdf",
+        "citation": "SVVSD JS*-E",
+        "heading": "Student Responsible Use of Technology, Access and Digital Communication Expectations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/JS_R.pdf",
+        "citation": "SVVSD JS*-R",
+        "heading": "Student Responsible Use of the Internet and Electronic Communications"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KB.pdf",
+        "citation": "SVVSD KB",
+        "heading": "Parent and Family Engagement in Education"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBA_1.pdf",
+        "citation": "SVVSD KBA",
+        "heading": "District Title I Parent and Family Engagement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBA-E.pdf",
+        "citation": "SVVSD KBA-E",
+        "heading": "School-Level Title I Parent and Family Engagement"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBBA.pdf",
+        "citation": "SVVSD KBBA",
+        "heading": "Custodial and Noncustodial Parent Rights and Responsibilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBBA_R.pdf",
+        "citation": "SVVSD KBBA-R",
+        "heading": "Custodial and Noncustodial Parent Rights and Responsibilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBE_1.pdf",
+        "citation": "SVVSD KBE",
+        "heading": "Relations with Parent Organizations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2025/08/KBE-E.pdf",
+        "citation": "SVVSD KBE-E",
+        "heading": "Parent Organization Attestation Form"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KBE_R_0.pdf",
+        "citation": "SVVSD KBE-R",
+        "heading": "Regulations for Operating a Parent Organization (PO)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KCB.pdf",
+        "citation": "SVVSD KCB",
+        "heading": "Public Participation in Decision Making"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KCD.pdf",
+        "citation": "SVVSD KCD",
+        "heading": "Public Gifts to Schools"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KCD_E.pdf",
+        "citation": "SVVSD KCD-E",
+        "heading": "St. Vrain Valley School District Gift Acceptance Form"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KD.pdf",
+        "citation": "SVVSD KD",
+        "heading": "Public Information and Communications"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KDB.pdf",
+        "citation": "SVVSD KDB",
+        "heading": "Public’s Right to Know/Freedom of Information"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KDB_R.pdf",
+        "citation": "SVVSD KDB-R",
+        "heading": "Public’s Right to Know/Freedom of Information"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KDBA.pdf",
+        "citation": "SVVSD KDBA*",
+        "heading": "Parent Notification of Employee Criminal Charges"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KDE_1.pdf",
+        "citation": "SVVSD KDE",
+        "heading": "Crisis Management (Safety, Readiness and Incident Management Planning)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2025/09/KE.pdf",
+        "citation": "SVVSD KE",
+        "heading": "Public Concerns and Complaints"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KEC_0.pdf",
+        "citation": "SVVSD KEC",
+        "heading": "Public Concerns/Complaints about Instructional Resources"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2024/05/KEC-E.pdf",
+        "citation": "SVVSD KEC-E Public Concerns/Complaints about Instructional Resources",
+        "heading": "Exhibit"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2024/05/KEC-R-1.pdf",
+        "citation": "SVVSD KEC-R Public Concerns/Complaints about Instructional Resources",
+        "heading": "Regulation"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KEF.pdf",
+        "citation": "SVVSD KEF*",
+        "heading": "Public Concerns/Complaints about Teaching Methods, Activities or Presentations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KF_1.pdf",
+        "citation": "SVVSD KF",
+        "heading": "Community Use of School Facilities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KFA.pdf",
+        "citation": "SVVSD KFA",
+        "heading": "Public Conduct on District Property"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KG.pdf",
+        "citation": "SVVSD KG",
+        "heading": "Public-Private Enterprise Opportunities"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KGA.pdf",
+        "citation": "SVVSD KGA",
+        "heading": "School Foundations"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KHB.pdf",
+        "citation": "SVVSD KHB",
+        "heading": "Advertising and Sponsorships"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KHB_R_0.pdf",
+        "citation": "SVVSD KHB-R",
+        "heading": "Advertising and Sponsorships"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KHC.pdf",
+        "citation": "SVVSD KHC",
+        "heading": "Distribution/Posting of Non-curricular Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KHC_R_0.pdf",
+        "citation": "SVVSD KHC-R",
+        "heading": "Distribution/Posting of Non-curricular Materials"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KI_2.pdf",
+        "citation": "SVVSD KI",
+        "heading": "Visitors to Schools"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/KLG.pdf",
+        "citation": "SVVSD KLG",
+        "heading": "Relations with State Agencies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LBB.pdf",
+        "citation": "SVVSD LBB",
+        "heading": "Cooperative Educational Programming"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LBD_1.pdf",
+        "citation": "SVVSD LBD*",
+        "heading": "Relations with District Charter Schools"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LBD_E.pdf",
+        "citation": "SVVSD LBD*-E",
+        "heading": "District Charter School Intent to Apply Form"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LBD_R.pdf",
+        "citation": "SVVSD LBD*-R",
+        "heading": "Relations with District Charter Schools (Procedure for Establishment, Review, Renewal, Revocation and Closure)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LBDB_1.pdf",
+        "citation": "SVVSD LBDB*-1",
+        "heading": "Relations with Institute Charter Schools (School Boards with Exclusive Chartering Authority)"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LC.pdf",
+        "citation": "SVVSD LC",
+        "heading": "Relations with Education Research Agencies"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LDA_1.pdf",
+        "citation": "SVVSD LDA",
+        "heading": "Student Teaching"
+      },
+      {
+        "url": "https://www.svvsd.org/wp-content/uploads/2020/11/LDA-R_2.pdf",
+        "citation": "SVVSD LDA-R",
+        "heading": "Student Teaching and Internships"
+      }
+    ]
+  }
+]

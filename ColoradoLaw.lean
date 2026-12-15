@@ -15,3 +15,5 @@ import ColoradoLaw.References
 import ColoradoLaw.Review
 import ColoradoLaw.Housing
 import ColoradoLaw.Completion
+import ColoradoLaw.Findings
+import ColoradoLaw.Catalog

@@ -1,3 +1,4 @@
+import ColoradoLaw.Catalog
 import ColoradoLaw.Published.ClauseCorpus
 import ColoradoLaw.JointDuties
 open ColoradoLaw.Fragments ColoradoLaw.Published.ClauseCorpus ColoradoLaw.JointDuties
@@ -5,8 +6,21 @@ open ColoradoLaw.Fragments ColoradoLaw.Published.ClauseCorpus ColoradoLaw.JointD
 /-- Compare occurrences even when the same record contains both. Revisit
     every row against the least plan for the purely lexical interpretation
     in which every row is active. A failed row must have a witness. -/
-def main : IO Unit := do
-  let .ok clauses := fragments | throw (IO.userError "Malformed input")
+def main (args : List String) : IO Unit := do
+  let path ← match args with
+    | [] => pure "sources/clauses.tsv"
+    | [file] => pure file
+    | _ => throw (IO.userError "Usage: screen [clauses.tsv]")
+  unless ← System.FilePath.pathExists path do
+    throw (IO.userError s!"Missing {path}. For the published matches run lake exe screen tests/fixtures/clauses.tsv")
+  let clauses ← IO.ofExcept (fragments (← IO.FS.readFile path))
+  if args.isEmpty then
+    let records ← ColoradoLaw.Catalog.load
+    let mut matched : Std.HashSet Nat := {}
+    for clause in clauses do
+      if clause.record ≥ records.size then throw (IO.userError s!"Unknown record {clause.record}")
+      matched := matched.insert clause.record
+    IO.eprintln s!"{matched.size} of {records.size} records have extracted fragments."
   let mut index : Std.HashMap Key (List Nat) := {}
   let mut demands : Std.HashSet Key := {}
   let mut failures : Std.HashSet Nat := {}

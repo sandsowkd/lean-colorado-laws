@@ -22,8 +22,8 @@ def main():
     parser.add_argument("--jobs", type=int, default=min(4, os.cpu_count() or 1))
     args = parser.parse_args()
     paths = sorted((ROOT / "ColoradoLaw" / "Published").glob("*.lean"))
-    if not paths:
-        raise SystemExit("Run scripts/import_crs.py first.")
+    if not any(path.stem not in {"ClauseCorpus", "PriorSessions"} for path in paths):
+        raise SystemExit("No publication text modules. Use the full archive or run scripts/verify_checkpoint.py.")
     subprocess.run(["lake", "build", "ColoradoLaw.Corpus"], cwd=ROOT, check=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as runner:
         for module in runner.map(check, paths):

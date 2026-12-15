@@ -55,7 +55,7 @@ def verify():
     assert all(x['jurisdiction'] in locations for x in read('coverage')['local'])
     assert reviewed['fragments']==sum(x.get('requires',0)+x.get('prohibits',0) for x in summary.values())
     assert len((ROOT/'sources/clauses.tsv').read_bytes().split(b'\n'))-1==reviewed['fragments']
-    assert hashlib.sha256((ROOT/'sources/clauses.tsv').read_bytes()).hexdigest() in (ROOT/'ColoradoLaw/Published/ClauseCorpus.lean').read_text()
+    assert hashlib.sha256((ROOT/'sources/clauses.tsv').read_bytes()).hexdigest() == (ROOT/'sources/clauses.sha256').read_text().split()[0]
     prior=read('prior/index')
     assert sum(x['records'] for x in prior)==sum(line.startswith('  ⟨') for line in (ROOT/'ColoradoLaw/Published/PriorSessions.lean').open())
     print(f"{len(modules)} modules, {count:,} source records and {reviewed['fragments']:,} fragments reconciled.")
