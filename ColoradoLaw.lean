@@ -6,6 +6,7 @@ import ColoradoLaw.Community
 import ColoradoLaw.HOA
 import ColoradoLaw.Holdings
 import ColoradoLaw.Fragments
+import ColoradoLaw.JointDuties
 import ColoradoLaw.Associations
 import ColoradoLaw.Collections
 import ColoradoLaw.Education

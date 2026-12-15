@@ -304,14 +304,15 @@ function sourceTile(source, label) {
     ${external(source.url, source.citation)}<p>${text(source.reading)}</p></div>`;
 }
 
-const hoaCase = (finding) => finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign','adu-woodmoor'].includes(finding.id);
+const hoaCase = (finding) => finding.id.startsWith('hoa-records-') || finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign','adu-woodmoor'].includes(finding.id);
 function groupOf(finding) {
+  if (finding.id.startsWith('school-') && finding.finding === 'direct') return 'district';
   if (finding.id.startsWith('collections-') && finding.finding === 'direct') return 'collection';
   if (finding.id.startsWith('gvr-old-')) return 'earlier';
   if (finding.holding) return 'historical';
   return finding.finding;
 }
-const statusLabels = {collection: 'Conditional HOA conflict', direct: 'Conditional text conflict', earlier: 'Earlier wording', historical: 'Historical holding',
+const statusLabels = {district: 'Conditional district conflict', collection: 'Conditional HOA conflict', direct: 'Conditional text conflict', earlier: 'Earlier wording', historical: 'Historical holding',
   gap: 'Local rule below state floor', compatible: 'Compatible in scenario'};
 function openQuestions(finding) {
   if (!finding.openFacts?.length) return '';
@@ -363,12 +364,16 @@ function findingsHtml(findings, openId = '', idPrefix = 'finding') {
 function reviewSummary(report) {
   const bucket = Object.values(report.summary);
   const total = (key) => nf.format(bucket.reduce((count, row) => count + (row[key] || 0), 0));
-  const note = {ballot: 'The conditions differ. A voter who cured a signature mismatch may be eligible even when another voter’s registration cannot be verified.',
+  const note = {
+    'district area': 'The Regional Transportation District provisions distinguish at least half from less than half of a subdivided lot. See the transit parcel comparison in Outside scope.',
+    'subsequent fiscal year': 'The clauses distinguish credits to the capital construction fund from transfers and expenditures out of it. See the capital fund comparison in Outside scope.',
+    ballot: 'The conditions differ. A voter who cured a signature mismatch may be eligible even when another voter’s registration cannot be verified.',
     judge: 'The passages in Julien and Casper address different facts about bias. See the judicial disqualification entry in Outside scope.',
     license: 'The license type and eligibility conditions differ. This group includes alternative livestock farms, local permits and animal tags.'};
   return `<details class="review-panel">
     <summary>Wording review · ${nf.format(report.pairs)} pairs across ${report.groups.length} phrase groups</summary>
-    <p>Scanned ${total('records')} published records. Lean parsed ${nf.format(report.fragments)} duty and prohibition fragments from ${total('matched')} records. It compared phrases with identical actor and action wording. A phrase match calls for a review of the source and the applicable conditions.</p>
+    <p>Scanned ${total('records')} published records. Lean parsed ${nf.format(report.fragments)} duty and prohibition fragments from ${total('matched')} records. It compared ${nf.format(report.keys)} distinct combinations of actor and action wording. ${report.within} pairs occur within a single record.</p>
+    <p>Assuming every phrase applies at once, doing everything required would leave ${report.unmet} prohibition fragments unsatisfied. This text test deliberately ignores differences of scope. The groups below explain why the matched terms can have different meanings.</p>
     <p>Different wording can hide equivalent duties. The extractor can miss conditions, negation, exceptions and dates. Orders, earlier texts and repeated publications are included. No legal conclusion follows from the absence of a match.</p>
     ${report.groups.map((group) => `<details class="phrase-group">
       <summary>${text(group.actor)} · ${text(group.action)}</summary>
@@ -383,10 +388,10 @@ function reviewSummary(report) {
 }
 
 function renderFindings(openId) {
-  const filters = [['all', 'All'], ['direct', 'Municipal conflicts'], ['collection', 'HOA conflicts'], ['gap', 'State floor gaps'],
-    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts'], ['adu','Accessory units']];
+  const filters = [['all', 'All'], ['direct', 'Municipal conflicts'], ['district', 'District conflicts'], ['collection', 'HOA conflicts'], ['gap', 'State floor gaps'],
+    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts'], ['adu','Accessory units'], ['records','Records access']];
   const matches = (filter) => state.findings.filter((f) => filter === 'all' ||
-    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')) || (filter === 'adu' && f.id.startsWith('adu-')));
+    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')) || (filter === 'adu' && f.id.startsWith('adu-')) || (filter === 'records' && f.id.includes('-records-')));
   el('#finding-filters').innerHTML = filters.map(([id, label]) =>
     `<button type="button" data-finding-filter="${id}" aria-pressed="${state.findingFilter === id}">${label} · ${matches(id).length}</button>`).join('');
   const shown = matches(state.findingFilter).sort((a,b) => {
@@ -408,7 +413,7 @@ function setupHOA(checks) {
   const topicGroups = new Map();
   checks.forEach((check, index) => {
     const section = check.citation.split('38-33.3-')[1]?.split('(')[0];
-    const label = /^38-33.3-106.5\([456]\)/.test(check.citation) ? 'Housing and development' : section?.startsWith('106') ? 'Home, yard and parking' :
+    const label = section === '317' ? 'Records and privacy' : /^38-33.3-106.5\([456]\)/.test(check.citation) ? 'Housing and development' : section?.startsWith('106') ? 'Home, yard and parking' :
       /[Ff]oreclos|[Pp]lan|[Pp]ayoff|installments/.test(check.title) ? 'Payment plans and foreclosure' : 'Fines, fees and collection';
     if (!topicGroups.has(label)) {
       const group = document.createElement('optgroup');

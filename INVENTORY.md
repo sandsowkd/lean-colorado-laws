@@ -4,8 +4,9 @@ The December 14, 2026 retrieval includes documents of different dates. A source 
 
 - 70,023 text records. The numbered record list is in `sources/records.tsv`.
 - 4,522 earlier chapter links. These are metadata entries outside the text count.
-- 81 scenario comparisons, 39 statewide HOA protection tests and 422 complete HOA fact assignments.
+- 95 scenario comparisons, 49 statewide HOA protection tests and 506 complete HOA fact assignments.
 - 118,428 positive and 13,707 negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.
+- 107,025 actor and action keys, 96,200 with at least one grammatical requirement. Assuming all fragments apply at once would leave 7 prohibition occurrences unsatisfied. The source scopes differ.
 - 41,383 records without a grammar match. These could contain duties that this extraction misses.
 
 - 108,829 explicit C.R.S. references with 1,972 priority or exception markers.

@@ -87,17 +87,26 @@ def scan():
     module.write_text('-- SHA-256: '+checksum+'\n'+module.read_text())
     subprocess.run(['lake','build','screen'],check=True,cwd=ROOT)
     result=subprocess.check_output([str(ROOT/'.lake/build/bin/screen')],text=True,cwd=ROOT)
-    witnesses=set(tuple(map(int,line.split())) for line in result.splitlines())
+    *lines, summary = result.splitlines()
+    label, keys, demanded, failed = summary.split('\t')
+    assert label == 'summary'
+    witnesses=set(tuple(map(int,line.split())) for line in lines)
     expected={(i,j) for group in buckets.values() if len({rows[k][2] for k in group})>1 for j in group for i in group
-              if i<j and rows[i][3]!=rows[j][3] and rows[i][2]!=rows[j][2]}
+              if i<j and rows[i][2]!=rows[j][2]}
     if witnesses != expected: raise ValueError("Lean and Python results differ")
+    positive={r[8:] for r in rows if r[2]=='requires'}
+    violations=[i for i,r in enumerate(rows) if r[2]=='prohibits' and r[8:] in positive]
+    assert (len(buckets),len(positive),len(violations))==tuple(map(int,(keys,demanded,failed)))
+    assert set(violations)=={i for pair in expected for i in pair if rows[i][2]=='prohibits'}
+    same=sum(1 for i,j in expected if rows[i][3]==rows[j][3])
     groups=defaultdict(dict)
     for pair in sorted(witnesses):
         for i in pair:
             a,c,e,serial,s,url,heading,context,actor,action=rows[i]
             groups[actor,action][i]=dict(authority=a,citation=c,effect=e,record=serial,clause=s,
                 url=url,heading=heading,context=context)
-    return dict(summary=counts,fragments=len(rows),pairs=len(witnesses),
+    return dict(summary=counts,fragments=len(rows),pairs=len(witnesses),within=same,
+        keys=len(buckets),demanded=len(positive),unmet=len(violations),
         groups=[dict(actor=actor,action=action,rows=list(values.values())) for (actor,action),values in groups.items()])
 
 if __name__=='__main__':

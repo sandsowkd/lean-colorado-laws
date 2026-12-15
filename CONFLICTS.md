@@ -5,13 +5,14 @@ This snapshot compares published texts under specified assumptions. The legal re
 | Category | Comparisons |
 | --- | ---: |
 | Conditional municipal conflicts | 6 |
+| Conditional school district conflicts | 1 |
 | Conditional HOA conflicts over collection and fines | 5 |
 | Local smoking provisions below the modeled state floor | 10 |
 | Conflicts addressed by courts under the law then before them | 7 |
 | Older HOA wording and subsequent resolutions | 2 |
-| Unresolved applicability or implementation | 7 |
-| Different factual or legal scopes | 7 |
-| Compatible applications | 37 |
+| Unresolved applicability or implementation | 10 |
+| Different factual or legal scopes | 9 |
+| Compatible applications | 45 |
 
 The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
 
@@ -75,6 +76,18 @@ The town’s filing clause states no simultaneous-construction exception. Requir
 - [C.R.S. § 29-35-403(2)(b)](https://olls.info/crs/crs2026-title-29.pdf) — Owner occupancy cannot be required. Proof of residency can be required when applying to construct or convert a unit, except for simultaneous construction with a new primary dwelling. A separate exception covers a short-term rental license or permit.
 - [Town Code § 17-4-4(B)(2)(b)](https://ecode360.com/49253173#49250625) — The applicant must provide proof of owner residency when filing the application.
 - [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
+
+## Conditional school district conflicts
+
+### Poudre · actual costs for standard paper copies
+
+Published July 2022 wording tested against 2026 state law
+
+Even with 100 free pages, 200 billed at 40 cents cost $80. The state ceiling for all 300 is $75. At that unit cost the total first crosses the ceiling at 267 pages. The figures are hypothetical. Verify actual practice, current policy and any special fee law.
+
+- [C.R.S. § 24-72-205(1), (3)–(5)](https://olls.info/crs/crs2026-title-24.pdf) — The ordinary copy fee cannot exceed 25 cents per standard page. Different rules can govern a specific fee prescribed by law, a certified transcript, data manipulation, nonstandard formats and special computer output.
+- [Policy KDB, p. 4 (revised July 2022)](https://resources.finalsite.net/images/v1782928233/psdschoolsorg9/ooupqfu1v41axqoelatl/KDB1.pdf) — For hard copies in excess of 100 pages, the district sets a 25-cent limit unless actual copying cost is higher. In that case the policy directs the district to charge actual cost.
+- [C.R.S. § 24-72-202(5), (6)](https://olls.info/crs/crs2026-title-24.pdf) — A school district is a political subdivision. Check whether the particular writing is a public record subject to inspection.
 
 ## Conditional HOA conflicts over collection and fines
 
@@ -410,6 +423,36 @@ The state exception has a third condition. The actual January 2024 zoning requir
 - [Town Code § 17-4-4(B)(3)(f)](https://ecode360.com/49253173#49250625) — The text requires a new space if there is no existing off-street parking and on-street parking is prohibited.
 - [C.R.S. §§ 29-35-402(2), (9), (21) and 29-35-403(4)](https://olls.info/crs/crs2026-title-29.pdf) — A covered municipality must meet the population and metropolitan planning tests. Water and sewer service, well permits, certain historic properties and mapped flood areas affect parcel coverage.
 
+### St. Vrain Valley · copying above 25 cents
+
+KDB-R copying schedule · application unresolved
+
+The district describes an exception without assigning a new price in that sentence. The outcome depends on its application. Charging 40 cents for an ordinary standard page under this schedule alone would exceed the cap by 15 cents.
+
+- [C.R.S. § 24-72-205(1), (3)–(5)](https://olls.info/crs/crs2026-title-24.pdf) — The ordinary copy fee cannot exceed 25 cents per standard page. Different rules can govern a specific fee prescribed by law, a certified transcript, data manipulation, nonstandard formats and special computer output.
+- [KDB-R, Fees 1 and 5, pp. 2–3](https://www.svvsd.org/wp-content/uploads/2020/11/KDB_R.pdf) — The schedule states 25 cents per photocopied page unless actual costs exceed that amount. It does not specify a replacement amount in that sentence.
+- [C.R.S. § 24-72-202(5), (6)](https://olls.info/crs/crs2026-title-24.pdf) — A school district is a political subdivision. Check whether the particular writing is a public record subject to inspection.
+
+### Highlands Ranch · copy charges above the deposit
+
+Unresolved basis for the final estimate
+
+If the original estimate still controls, collecting the additional $4 exceeds it. If a valid revised estimate covers $14, that arithmetic conflict falls away. Check whether an update was made and allowed, the reasonableness of the charge and which policy governs.
+
+- [C.R.S. § 38-33.3-317(4), (8)](https://olls.info/crs/crs2026-title-38.pdf) — Charges must be reasonable and cannot exceed the estimated production and reproduction costs, including copying, mailing and necessary special processing.
+- [Resolution 17-01-02, Fees/Costs](https://hrcaonline.org/Portals/0/Documents/governing/inspection-of-records-policy.pdf) — Owners owe actual copying costs. The policy permits an estimated deposit, requests the difference before delivery if costs rise and refunds any excess.
+- [C.R.S. §§ 38-33.3-115 to -119 and -317(8)](https://olls.info/crs/crs2026-title-38.pdf) — Confirm the community, date, applicable exceptions and any election. The 2021 copy-charge amendment does not apply to associations with time-share units.
+
+### Central Park · copy charges above the deposit
+
+Unresolved basis for the final estimate
+
+If the original estimate still controls, collecting the additional $4 exceeds it. If a valid revised estimate covers $14, that arithmetic conflict falls away. Check whether an update was made and allowed, the reasonableness of the charge and which policy governs.
+
+- [C.R.S. § 38-33.3-317(4), (8)](https://olls.info/crs/crs2026-title-38.pdf) — Charges must be reasonable and cannot exceed the estimated production and reproduction costs, including copying, mailing and necessary special processing.
+- [Records policy, Fees/Costs](https://www.mca80238.com/s/2024-Policy-on-Procedures-for-the-Retention-and-Inspection-of-Records.pdf) — Owners owe actual copying costs. The policy permits an estimated deposit, requests the difference before delivery if costs rise and refunds any excess.
+- [C.R.S. §§ 38-33.3-115 to -119 and -317(8)](https://olls.info/crs/crs2026-title-38.pdf) — Confirm the community, date, applicable exceptions and any election. The 2021 copy-charge amendment does not apply to associations with time-share units.
+
 ## Different factual or legal scopes
 
 ### Beaver Creek Point · an addition with rooftop solar
@@ -475,6 +518,25 @@ The modeled 2023 language falls outside this particular new-restriction test. No
 
 - [C.R.S. § 38-33.3-106.5(6)](https://olls.info/crs/crs2026-title-38.pdf) — The restriction on new HOA barriers to zoning-allowed middle housing depends on recording, adoption or amendment from July 1, 2024 and the May 30, 2024 grandfather clause.
 - [Project Design Standards Manual, VIII. Building Elements](https://woodmoor.org/download/60/governing-documents/15079/wia-project-design-standards-manual-pdsm.pdf) — The 2023 manual states that only one single-family dwelling may be built on a lot and excludes duplexes.
+
+### Regional Transportation District · exactly half of a lot
+
+One statute · two complementary instructions
+
+Exactly half falls on the inclusion side. The two instructions cover opposite sides of a threshold. The atlas map lacks the precision for a parcel determination.
+
+- [C.R.S. § 32-9-106.1(2)(b)(III)](https://olls.info/crs/crs2026-title-32.pdf) — Include subdivided parcels, tracts or lots lying at least 50% within the district.
+- [C.R.S. § 32-9-106.1(2)(b)(IV)](https://olls.info/crs/crs2026-title-32.pdf) — Exclude subdivided parcels, tracts or lots lying less than 50% within the district.
+- [C.R.S. § 32-9-106.1(2)(a), (3)(a)](https://olls.info/crs/crs2026-title-32.pdf) — The written description controls when it differs from the map, both district-wide and for a county.
+
+### Capital construction fund · deposits and withdrawals
+
+One statute · fiscal years after 1991–92
+
+The same dollars can arrive and later leave. The statutory instructions apply to separate postings viewed from the fund’s side. The wording match missed the direction of flow.
+
+- [C.R.S. § 24-75-302(1)(b)(I)](https://olls.info/crs/crs2026-title-24.pdf) — For purposes of section 24-77-103, count money credited to this fund in a subsequent fiscal year.
+- [C.R.S. § 24-75-302(1)(b)(II)](https://olls.info/crs/crs2026-title-24.pdf) — Do not count money transferred or spent from the fund in those years.
 
 ## Compatible applications
 
@@ -827,9 +889,82 @@ A county may allow additional units. The 35-acre test is for a second unit, and 
 - [C.R.S. § 29-35-403(1), (3)(d)](https://olls.info/crs/crs2026-title-29.pdf) — The one-unit allowance does not prevent a local government from allowing multiple accessory units.
 - [Land Use Code § 1-325](https://ecode360.com/48762571#48762764) — A second unit may be allowed on at least 35 acres if one was already approved or built, subject to review.
 
+### Poudre · first hour of research
+
+Published policy compared with 2026 state law
+
+The first hour carries no research fee under either rule. An estimate, a deposit or other service requires a separate analysis. This test makes no finding on current indexed rates.
+
+- [C.R.S. § 24-72-205(6)](https://olls.info/crs/crs2026-title-24.pdf) — The first hour of research and retrieval is free. Afterward the published policy and the periodically adjusted state maximum constrain the rate.
+- [KDB, p. 4](https://resources.finalsite.net/images/v1782928233/psdschoolsorg9/ooupqfu1v41axqoelatl/KDB1.pdf) — The policy describes $33 per hour for research time beyond the first hour.
+
+### St. Vrain Valley · first hour of research
+
+Published policy compared with 2026 state law
+
+The first hour carries no research fee under either rule. An estimate, a deposit or other service requires a separate analysis. This test makes no finding on current indexed rates.
+
+- [C.R.S. § 24-72-205(6)](https://olls.info/crs/crs2026-title-24.pdf) — The first hour of research and retrieval is free. Afterward the published policy and the periodically adjusted state maximum constrain the rate.
+- [KDB-R, Fees 3 and 5](https://www.svvsd.org/wp-content/uploads/2020/11/KDB_R.pdf) — The first hour is free. The schedule lists $41.37 per hour afterward.
+
+### St. Vrain Valley · email transmission
+
+Published policy compared with 2026 state law
+
+Both rules exclude an email transmission fee. Fees for eligible research are a separate component.
+
+- [C.R.S. § 24-72-205(1)(b)](https://olls.info/crs/crs2026-title-24.pdf) — A custodian may not charge a fee for transmitting public records by email.
+- [KDB-R, Fees 2](https://www.svvsd.org/wp-content/uploads/2020/11/KDB_R.pdf) — The district charges for mailing but specifies no transmission fee for email.
+
+### Green Valley Ranch · estimated copying costs
+
+Published policy compared with 2026 state law
+
+Both provisions cap the copying charge at estimated costs. Neither requires an association to charge that maximum.
+
+- [C.R.S. § 38-33.3-317(4), (8)](https://olls.info/crs/crs2026-title-38.pdf) — Charges must be reasonable and cannot exceed the estimated production and reproduction costs, including copying, mailing and necessary special processing.
+- [Inspection policy § 5, January 2026](https://www.gvrhoa.com/_files/ugd/35c3df_311a211277c44675b7a1ca73ee66640e.pdf) — The association may charge reasonable costs up to the estimated costs of production and reproduction.
+- [C.R.S. §§ 38-33.3-115 to -119 and -317(8)](https://olls.info/crs/crs2026-title-38.pdf) — Confirm the community, date, applicable exceptions and any election. The 2021 copy-charge amendment does not apply to associations with time-share units.
+
+### Central Park · recent election ballots
+
+Published policy compared with 2026 state law
+
+The published retention period covers this record. Other disclosure, confidentiality and preservation rules may apply.
+
+- [C.R.S. § 38-33.3-317(1)(n)](https://olls.info/crs/crs2026-title-38.pdf) — Keep ballots, proxies and voting records for one year after the election, action or vote.
+- [Records policy § 2 and retention schedule](https://www.mca80238.com/s/2024-Policy-on-Procedures-for-the-Retention-and-Inspection-of-Records.pdf) — Voting records are kept for one year after the election, vote or action.
+
+### Highlands Ranch · tax returns
+
+Published policy compared with 2026 state law
+
+The published retention period covers this record. Other disclosure, confidentiality and preservation rules may apply.
+
+- [C.R.S. § 38-33.3-317(1)(g)](https://olls.info/crs/crs2026-title-38.pdf) — Maintain the past three years of financial statements and seven years of tax returns to the extent available.
+- [Resolution 17-01-02, § 1](https://hrcaonline.org/Portals/0/Documents/governing/inspection-of-records-policy.pdf) — The list includes available tax returns for the last seven years.
+
+### Green Valley Ranch · financial statements
+
+Published policy compared with 2026 state law
+
+The published retention period covers this record. Other disclosure, confidentiality and preservation rules may apply.
+
+- [C.R.S. § 38-33.3-317(1)(g)](https://olls.info/crs/crs2026-title-38.pdf) — Maintain the past three years of financial statements and seven years of tax returns to the extent available.
+- [Inspection policy § 1(j)](https://www.gvrhoa.com/_files/ugd/35c3df_311a211277c44675b7a1ca73ee66640e.pdf) — The list includes financial statements for the past three years.
+
+### Green Valley Ranch · completed contracts
+
+Published policy compared with 2026 state law
+
+The published retention period covers this record. Other disclosure, confidentiality and preservation rules may apply.
+
+- [C.R.S. § 38-33.3-317(1)(l)](https://olls.info/crs/crs2026-title-38.pdf) — Maintain current written contracts and contracts for work performed within the immediately preceding two years.
+- [Inspection policy § 1](https://www.gvrhoa.com/_files/ugd/35c3df_311a211277c44675b7a1ca73ee66640e.pdf) — The list includes contracts for work performed within the prior two years.
+
 ## Automated wording review
 
-The scan visited 70,023 text records. The grammar recognized 132,135 fragments in 28,640 records. Lean and a separate Python implementation agreed on 14 opposite-phrase pairs in 3 groups. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
+The scan visited 70,023 text records. The grammar recognized 132,135 fragments in 28,640 records. Lean and a separate Python implementation agreed on 16 opposite-phrase pairs in 5 groups. The two within-record matches concern the direction of capital fund transactions and the 50% transit district threshold. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
 
 ## Priority and exception wording
 

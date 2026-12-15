@@ -4,12 +4,14 @@ from screen import read, ROOT
 
 def group(x):
     if x['holding']:return 'holding'
+    if x['id'].startswith('school-') and x['finding']=='direct':return 'school'
     if x['id'].startswith('collections-') and x['finding']=='direct':return 'collection'
     if x['id'].startswith('gvr-old-'):return 'older'
     return x['finding']
 
 SECTIONS={
  'direct':'Conditional municipal conflicts',
+ 'school':'Conditional school district conflicts',
  'collection':'Conditional HOA conflicts over collection and fines',
  'gap':'Local smoking provisions below the modeled state floor',
  'holding':'Conflicts addressed by courts under the law then before them',
@@ -52,7 +54,7 @@ def main():
     result.extend(['## Automated wording review','',
       f"The scan visited {total('records'):,} text records. The grammar recognized {screen['fragments']:,} fragments in {total('matched'):,} records. "
       f"Lean and a separate Python implementation agreed on {screen['pairs']} opposite-phrase pairs in {len(screen['groups'])} groups. "
-      "Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.",''])
+      "The two within-record matches concern the direction of capital fund transactions and the 50% transit district threshold. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.",''])
     result.extend(['## Priority and exception wording','',
         f"Lean resolved the target numbers of {refs['references']:,} explicit references against the C.R.S. index. {refs['counts']['unique']:,} matched one record, {refs['counts']['multiple']:,} matched multiple records and {refs['counts']['unmatched']:,} had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified {len(refs['marked']):,} immediate markers.",'',
         'Three pairs had markers pointing both ways. Only the first involves competing time rules. The distinct legal questions in the other two pairs are readings supplied to Lean.','',
@@ -66,6 +68,7 @@ def main():
         f"- {sum(g['records'] for g in coverage['prior']):,} earlier chapter links. These are metadata entries outside the text count.",
         f"- {len(findings)} scenario comparisons, {len(read('hoa-checks'))} statewide HOA protection tests and {sum(len(x['answers']) for x in read('hoa-checks'))} complete HOA fact assignments.",
         f"- {total('requires'):,} positive and {total('prohibits'):,} negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.",
+        f"- {screen['keys']:,} actor and action keys, {screen['demanded']:,} with at least one grammatical requirement. Assuming all fragments apply at once would leave {screen['unmet']} prohibition occurrences unsatisfied. The source scopes differ.",
         f"- {total('records')-total('matched'):,} records without a grammar match. These could contain duties that this extraction misses.",'',
         f"- {refs['references']:,} explicit C.R.S. references with {len(refs['marked']):,} priority or exception markers.",
         f"- {len(terms):,} positive day periods across {len(set(t['citation'] for t in terms)):,} statutory citations. All {7*len(terms):,} weekday calculations were checked.",'',
