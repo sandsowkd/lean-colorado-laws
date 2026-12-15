@@ -6,13 +6,13 @@ This snapshot compares published texts under specified assumptions. The legal re
 | --- | ---: |
 | Conditional municipal conflicts | 6 |
 | Conditional school district conflicts | 1 |
-| Conditional HOA conflicts over collection and fines | 5 |
+| Conditional HOA conflicts | 6 |
 | Local smoking provisions below the modeled state floor | 10 |
 | Conflicts addressed by courts under the law then before them | 7 |
 | Older HOA wording and subsequent resolutions | 2 |
-| Unresolved applicability or implementation | 10 |
-| Different factual or legal scopes | 9 |
-| Compatible applications | 45 |
+| Unresolved applicability or implementation | 14 |
+| Different factual or legal scopes | 10 |
+| Compatible applications | 53 |
 
 The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
 
@@ -89,7 +89,7 @@ Even with 100 free pages, 200 billed at 40 cents cost $80. The state ceiling for
 - [Policy KDB, p. 4 (revised July 2022)](https://resources.finalsite.net/images/v1782928233/psdschoolsorg9/ooupqfu1v41axqoelatl/KDB1.pdf) — For hard copies in excess of 100 pages, the district sets a 25-cent limit unless actual copying cost is higher. In that case the policy directs the district to charge actual cost.
 - [C.R.S. § 24-72-202(5), (6)](https://olls.info/crs/crs2026-title-24.pdf) — A school district is a political subdivision. Check whether the particular writing is a public record subject to inspection.
 
-## Conditional HOA conflicts over collection and fines
+## Conditional HOA conflicts
 
 ### Castle Pines · interest on assessments
 
@@ -143,6 +143,16 @@ Under the broad reading, carrying out the foreclosure would clash with the statu
 - [WIA Rules and Regulations, D. Fines and Sanctions (May 27, 2026)](https://woodmoor.org/download/60/governing-documents/20125/wia-rules-and-regulations-final-adopted.pdf) — The rules say that each day of a continuing violation may be considered a separate violation. They describe a fine as a personal obligation that may create a lien which may be foreclosed. The document also states that WIA complies with state law.
 - [C.R.S. § 38-33.3-316(1)(a)](https://olls.info/crs/crs2026-title-38.pdf) — A fine may be subject to a statutory lien without being subject to foreclosure under the act.
 - [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Check creation date, community type, unit count, development rights, expense limits and elections. Section 117 extends the cited collections and governance provisions to many older communities, subject to exceptions.
+
+### Woodmoor · owner-called special meeting
+
+Published bylaws read as exclusive · 2026 C.R.S.
+
+The same group has 20% of votes and 20% of members. State law gives this group the right to call the meeting. If the association applies the bylaw as a 25% minimum, it would deny that right. Check any newer amendment or supplementary procedure.
+
+- [C.R.S. § 38-33.3-308(1)](https://olls.info/crs/crs2026-title-38.pdf) — Unit owners with 20% of the votes or a lower bylaw percentage may call a special meeting.
+- [Bylaws art. III, § 2](https://woodmoor.org/download/60/governing-documents/15081/wia-bylaws.pdf) — The bylaws identify a written request from one fourth of voting members as the owner route to a special meeting.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
 
 ## Local smoking provisions below the modeled state floor
 
@@ -453,6 +463,46 @@ If the original estimate still controls, collecting the additional $4 exceeds it
 - [Records policy, Fees/Costs](https://www.mca80238.com/s/2024-Policy-on-Procedures-for-the-Retention-and-Inspection-of-Records.pdf) — Owners owe actual copying costs. The policy permits an estimated deposit, requests the difference before delivery if costs rise and refunds any excess.
 - [C.R.S. §§ 38-33.3-115 to -119 and -317(8)](https://olls.info/crs/crs2026-title-38.pdf) — Confirm the community, date, applicable exceptions and any election. The 2021 copy-charge amendment does not apply to associations with time-share units.
 
+### Green Valley Ranch · email for owners who requested it
+
+Published policy · applicability of its discretionary wording unresolved
+
+The word “may” leaves the implementation open. Withholding email on these facts would breach the modeled duty even if a timely printed notice was sent.
+
+- [C.R.S. § 38-33.3-308(2)(b)](https://olls.info/crs/crs2026-title-38.pdf) — When electronic means are available, email notice is required for owners who request it and provide an address. This paragraph excludes associations with time-share units.
+- [Business Meeting Conduct Policy, Owners’ Meetings ¶ 7](https://www.gvrhoa.com/_files/ugd/35c3df_f2cd527b564a4bc6857ce3826257ee52.pdf) — The policy states that email notice may be provided to owners who request it and give an address.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### Green Valley Ranch · proxy with a twelve-month term
+
+Published policy · longer term hypothetical
+
+A shorter term fits the statute. Accepting a longer term would cross the eleven-month cap. This does not establish that the association enforces the longer reading.
+
+- [C.R.S. § 38-33.3-310(2)(b)](https://olls.info/crs/crs2026-title-38.pdf) — A proxy terminates after eleven months unless it specifies an earlier termination date.
+- [Business Meeting Conduct Policy, Owners’ Meetings ¶ 13](https://www.gvrhoa.com/_files/ugd/35c3df_f2cd527b564a4bc6857ce3826257ee52.pdf) — The policy says the proxy terminates at eleven months unless a different time frame appears on it.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### State trial courts · December livestreaming pause
+
+CJD effective December 15, 2026 · statute effective April 27, 2026
+
+If the statewide pause supplies independent authority to withhold public remote observation in an ordinary covered case, it clashes with the statutory requirement. A court remains free under the directive to stream, and the statute recognizes case-specific exceptions. The directive invokes constitutional authority. The formal comparison leaves the effect of that claim open.
+
+- [C.R.S. § 13-1-132(3.5)(a), (g), (h)](https://olls.info/crs/crs2026-title-13.pdf) — Open criminal proceedings in all Colorado courts must be remotely accessible unless a listed exception applies. The individualized exception requires case-specific findings of risk and the absence of less restrictive alternatives.
+- [CJD 26-02, pp. 4–5](https://www.coloradojudicial.gov/sites/default/files/2026-12/CJD%2026-02%20Effective%20Dec%2015%202026%20WEB%20A11Y.pdf) — The directive pauses the statewide presumption in state trial courts. Judicial officers may continue streaming. It preserves public access in the physical courtroom and recognizes discretionary remote access.
+- [C.R.S. § 13-1-132(4)](https://olls.info/crs/crs2026-title-13.pdf) — The statute states that it supersedes directives limiting remote access and that implementing court rules must not narrow or conflict with its requirements.
+- [Colo. Const. arts. III and VI, §§ 1, 2, 5(2), 21](https://olls.info/crs/crs2026-title-00.pdf) — The directive cites separation of powers and the judiciary’s constitutional authority over administration and procedure.
+
+### RTD · board action after the 2029 transition
+
+Future statutory change · bylaw implementation unresolved
+
+Five meets the new statutory quorum and voting thresholds. Preserving eight would change what the board can do. The old bylaws refer to requirements of law. The remaining question is which bylaws govern and whether a higher threshold can apply.
+
+- [C.R.S. §§ 32-9-111, 32-9-111.5 and 32-9-116](https://olls.info/crs/crs2026-title-32.pdf) — The nine-seat structure starts January 1, 2029. A majority constitutes a quorum. An action needs eight affirmative votes before 2029 and five thereafter.
+- [Bylaws art. V, §§ 1–2](https://cdn.rtd-denver.com/image/upload/v1746802355/Amended_Bylaws_as_of_04-2025_yijo5k.pdf) — The old text specifies eight for quorum and generally eight affirmative votes, including an exception where law requires otherwise.
+
 ## Different factual or legal scopes
 
 ### Beaver Creek Point · an addition with rooftop solar
@@ -537,6 +587,17 @@ The same dollars can arrive and later leave. The statutory instructions apply to
 
 - [C.R.S. § 24-75-302(1)(b)(I)](https://olls.info/crs/crs2026-title-24.pdf) — For purposes of section 24-77-103, count money credited to this fund in a subsequent fiscal year.
 - [C.R.S. § 24-75-302(1)(b)(II)](https://olls.info/crs/crs2026-title-24.pdf) — Do not count money transferred or spent from the fund in those years.
+
+### Municipal court · livestreaming scope
+
+CJD effective December 15, 2026 · statute effective April 27, 2026
+
+This directive covers state trial courts. A municipal court remains within the statutory comparison unless another exception applies. The statutory custody rule also limits use of the capability and staffing exceptions.
+
+- [C.R.S. § 13-1-132(3.5)(a), (g), (h)](https://olls.info/crs/crs2026-title-13.pdf) — Open criminal proceedings in all Colorado courts must be remotely accessible unless a listed exception applies. The individualized exception requires case-specific findings of risk and the absence of less restrictive alternatives.
+- [CJD 26-02, pp. 4–5](https://www.coloradojudicial.gov/sites/default/files/2026-12/CJD%2026-02%20Effective%20Dec%2015%202026%20WEB%20A11Y.pdf) — The directive pauses the statewide presumption in state trial courts. Judicial officers may continue streaming. It preserves public access in the physical courtroom and recognizes discretionary remote access.
+- [C.R.S. § 13-1-132(4)](https://olls.info/crs/crs2026-title-13.pdf) — The statute states that it supersedes directives limiting remote access and that implementing court rules must not narrow or conflict with its requirements.
+- [Colo. Const. arts. III and VI, §§ 1, 2, 5(2), 21](https://olls.info/crs/crs2026-title-00.pdf) — The directive cites separation of powers and the judiciary’s constitutional authority over administration and procedure.
 
 ## Compatible applications
 
@@ -962,13 +1023,89 @@ The published retention period covers this record. Other disclosure, confidentia
 - [C.R.S. § 38-33.3-317(1)(l)](https://olls.info/crs/crs2026-title-38.pdf) — Maintain current written contracts and contracts for work performed within the immediately preceding two years.
 - [Inspection policy § 1](https://www.gvrhoa.com/_files/ugd/35c3df_311a211277c44675b7a1ca73ee66640e.pdf) — The list includes contracts for work performed within the prior two years.
 
+### Woodmoor · notice mailed 20 days before a meeting
+
+Published bylaws and 2026 C.R.S.
+
+Twenty days falls in both timing windows. Under the cited state provision the maximum is still 50 days. This checks timing only.
+
+- [C.R.S. § 38-33.3-308(1)](https://olls.info/crs/crs2026-title-38.pdf) — Notice must be hand-delivered or mailed 10 to 50 days before the owners’ meeting, include specified agenda information and be physically posted when feasible.
+- [Bylaws art. III, § 3](https://woodmoor.org/download/60/governing-documents/15081/wia-bylaws.pdf) — The bylaws call for mailing written notice at least 20 days before the meeting.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### Woodmoor · quorum set by the bylaws
+
+Published bylaws and 2026 C.R.S.
+
+When this statute governs and the bylaw validly sets the quorum, the default is displaced. This example supplies a valid bylaw and tests the arithmetic.
+
+- [C.R.S. § 38-33.3-309(1)](https://olls.info/crs/crs2026-title-38.pdf) — The 20% default, or 10% for more than 1,000 unit owners, applies unless the bylaws provide otherwise.
+- [Bylaws art. III, § 4](https://woodmoor.org/download/60/governing-documents/15081/wia-bylaws.pdf) — One tenth of the votes constitute a quorum except as specified in the governing instruments.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### Central Park · secret ballot in a contested election
+
+Published meeting policy and 2026 C.R.S.
+
+Both texts require secrecy on this set of facts. The comparison does not assume that owners directly elect every director.
+
+- [C.R.S. § 38-33.3-310(1)(b)(I)(A), (II)](https://olls.info/crs/crs2026-title-38.pdf) — Contested executive board elections use secret ballots. There is an exception for election by delegates under governing documents and for time-share associations.
+- [Conduct of Meetings Policy, Owner meetings, Voting ¶ 1](https://www.mca80238.com/s/2024-Policy-Adopting-Procedures-for-The-Conduct-of-Meetings.pdf) — A contested board election with more candidates than positions shall use secret ballots.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### Castle Pines · owner comments before a vote
+
+Posted meeting policy and 2026 C.R.S.
+
+The statutory and posted requirements agree here. Limits on a general open forum do not resolve whether speakers had their opportunity on a particular agenda item.
+
+- [C.R.S. § 38-33.3-308(2.5)(b)](https://olls.info/crs/crs2026-title-38.pdf) — Permit owner comments on an issue before the board votes. The board may make reasonable time restrictions and must allow reasonable representation of opposing views.
+- [Conduct of Meeting Policy, §§ 3–4](https://thevillagecastlepines.com/wp-content/uploads/2024/05/ConductofMeeting.pdf) — The board permits comments on the discussion item before formal action and provides for a reasonable number from each side.
+- [C.R.S. §§ 38-33.3-115 to -119](https://olls.info/crs/crs2026-title-38.pdf) — Applicability turns on creation date, community type, exemptions and elections. Section 117(1.5) extends specified meeting and proxy provisions to earlier communities for later events.
+
+### Livestreams · authorization to record
+
+CJD 26-02 and 2026 C.R.S.
+
+The texts agree that express permission is needed to record. The notice duty and whether to offer a livestream are separate questions.
+
+- [C.R.S. § 13-1-132(3.5)(c)](https://olls.info/crs/crs2026-title-13.pdf) — Courts must take reasonable steps to prevent recording without permission, including an on-screen warning.
+- [CJD 26-02, p. 5](https://www.coloradojudicial.gov/sites/default/files/2026-12/CJD%2026-02%20Effective%20Dec%2015%202026%20WEB%20A11Y.pdf) — Recording of a streamed proceeding is prohibited unless expressly authorized by the court.
+
+### RTD · ten votes to close a meeting
+
+2025 bylaws and 2026 law
+
+Ten out of fifteen meets both numerical thresholds. The statutes still constrain the topic, announcement and actions in the closed session.
+
+- [C.R.S. § 24-6-402(4)](https://olls.info/crs/crs2026-title-24.pdf) — A local body may go into executive session on a listed topic only with the required announcement and a two-thirds affirmative vote of the quorum present at a regular or special meeting.
+- [Bylaws art. IV, § 6(b)](https://cdn.rtd-denver.com/image/upload/v1746802355/Amended_Bylaws_as_of_04-2025_yijo5k.pdf) — The board requires ten affirmative votes to enter executive session and incorporates the Open Meetings Law.
+
+### RTD · eight votes for board action
+
+Before January 1, 2029
+
+The quorum and voting thresholds agree for this meeting under the law in force before 2029. Other procedural conditions may apply.
+
+- [C.R.S. §§ 32-9-111, 32-9-111.5 and 32-9-116](https://olls.info/crs/crs2026-title-32.pdf) — The nine-seat structure starts January 1, 2029. A majority constitutes a quorum. An action needs eight affirmative votes before 2029 and five thereafter.
+- [Bylaws art. V, §§ 1–2](https://cdn.rtd-denver.com/image/upload/v1746802355/Amended_Bylaws_as_of_04-2025_yijo5k.pdf) — Eight directors make a quorum for regular and special board meetings. Generally eight affirmative votes are needed for action, subject to law and bylaw exceptions.
+
+### RTD · public notice and director notice
+
+2025 bylaws and 2026 law
+
+The waiver concerns notice to directors. It leaves the separate public notice condition in place.
+
+- [C.R.S. § 24-6-402(2)(c)(I)–(III)](https://olls.info/crs/crs2026-title-24.pdf) — Certain meetings need full, timely public notice. There are safe harbors under specified conditions for a designated public place or a qualifying website.
+- [Bylaws art. IV, §§ 7(c), 9](https://cdn.rtd-denver.com/image/upload/v1746802355/Amended_Bylaws_as_of_04-2025_yijo5k.pdf) — The bylaws require public posting at least 24 hours before meetings and separately allow directors to waive their own notice.
+
 ## Automated wording review
 
-The scan visited 70,023 text records. The grammar recognized 132,135 fragments in 28,640 records. Lean and a separate Python implementation agreed on 16 opposite-phrase pairs in 5 groups. The two within-record matches concern the direction of capital fund transactions and the 50% transit district threshold. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
+The scan visited 70,347 text records. The grammar recognized 132,985 fragments in 28,785 records. Lean and a separate Python implementation agreed on 16 opposite-phrase pairs in 5 groups. The two within-record matches concern the direction of capital fund transactions and the 50% transit district threshold. Counting provisions use different ballot types or eligibility conditions. Licensing provisions concern distinct permits or conditions for issuance and denial. Judicial recusal passages assume opposite facts about bias. These matches do not establish further legal contradictions. The UI provides the excerpts.
 
 ## Priority and exception wording
 
-Lean resolved the target numbers of 108,829 explicit references against the C.R.S. index. 107,144 matched one record, 43 matched multiple records and 1,642 had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified 1,972 immediate markers.
+Lean resolved the target numbers of 109,129 explicit references against the C.R.S. index. 107,440 matched one record, 43 matched multiple records and 1,646 had no exact match. A missing exact match can reflect a historical section, a grouped repeal or an extraction error. The scan identified 1,973 immediate markers.
 
 Three pairs had markers pointing both ways. Only the first involves competing time rules. The distinct legal questions in the other two pairs are readings supplied to Lean.
 

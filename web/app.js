@@ -58,11 +58,11 @@ const collections = {
   session: '2026 session laws',
   agencies: 'Code of Colorado Regulations',
   municipal: 'Municipal and county codes',
-  community: 'County and district documents',
+  community: 'County, district and court documents',
   hoa: 'Private HOA documents',
   ccioa: 'Common Interest Ownership Act',
   decisions: 'Court opinions and orders',
-  prior: '2016–2025 chapter index',
+  prior: '2016–2025 session laws',
   tribal: 'Southern Ute tribal code',
   district: 'District and utility rules',
   court: 'Adopted court orders',
@@ -221,6 +221,8 @@ function renderDetail() {
         ${itemLink('#laws/agencies', 'Code of Colorado Regulations', `${nf.format(state.coverage.ccr.imported ?? 0)} rule documents in Lean`)}
         ${itemLink('#hoa', 'HOA rules and protections', 'Check a restriction or browse associations')}
         ${itemLink('#laws/session', '2026 session laws', `${state.session.chapters} chapter texts in Lean`)}
+        ${itemLink('#laws/prior', 'Earlier session laws', '2016–2025 chapter index and selected archive texts')}
+        ${itemLink('#laws/community/directives', 'Chief Justice Directives', 'Statewide court administration')}
         ${itemLink('#laws/municipal', 'Municipal and county codes', `${nf.format(state.coverage.localTotal)} published provisions in Lean`)}
         ${itemLink('#findings', 'State and local comparisons', `${state.findings.length} Lean-checked scenarios`, '↔')}
       </div>`;
@@ -304,10 +306,11 @@ function sourceTile(source, label) {
     ${external(source.url, source.citation)}<p>${text(source.reading)}</p></div>`;
 }
 
-const hoaCase = (finding) => finding.id.startsWith('hoa-records-') || finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign','adu-woodmoor'].includes(finding.id);
+const hoaCase = (finding) => (finding.id.startsWith('hoa-records-') || finding.id.startsWith('hoa-meetings-')) || finding.id.startsWith('collections-') || finding.id.startsWith('gvr-') || finding.id.startsWith('highlands-') || ['beaver-solar','pinery-sign','adu-woodmoor'].includes(finding.id);
 function groupOf(finding) {
   if (finding.id.startsWith('school-') && finding.finding === 'direct') return 'district';
-  if (finding.id.startsWith('collections-') && finding.finding === 'direct') return 'collection';
+  if (finding.finding === 'direct' &&
+      (finding.id.startsWith('collections-') || finding.id.startsWith('hoa-meetings-'))) return 'collection';
   if (finding.id.startsWith('gvr-old-')) return 'earlier';
   if (finding.holding) return 'historical';
   return finding.finding;
@@ -389,9 +392,12 @@ function reviewSummary(report) {
 
 function renderFindings(openId) {
   const filters = [['all', 'All'], ['direct', 'Municipal conflicts'], ['district', 'District conflicts'], ['collection', 'HOA conflicts'], ['gap', 'State floor gaps'],
-    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts'], ['adu','Accessory units'], ['records','Records access']];
+    ['historical', 'Court holdings'], ['earlier', 'Earlier wording'], ['compatible', 'Compatible'], ['disjoint','Outside scope'], ['review', 'Needs review'], ['hoa','HOA'], ['school','School districts'], ['adu','Accessory units'], ['records','Records access'], ['meetings','HOA meetings'], ['rtd','RTD'], ['directives','Court directives']];
   const matches = (filter) => state.findings.filter((f) => filter === 'all' ||
-    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')) || (filter === 'adu' && f.id.startsWith('adu-')) || (filter === 'records' && f.id.includes('-records-')));
+    groupOf(f) === filter || (filter === 'hoa' && hoaCase(f)) || (filter === 'school' && f.id.startsWith('school-')) || (filter === 'adu' && f.id.startsWith('adu-')) || (filter === 'records' && f.id.includes('-records-')) ||
+    (filter === 'meetings' && f.id.startsWith('hoa-meetings-')) ||
+    (filter === 'rtd' && f.id.startsWith('rtd-')) ||
+    (filter === 'directives' && f.id.startsWith('court-pause')));
   el('#finding-filters').innerHTML = filters.map(([id, label]) =>
     `<button type="button" data-finding-filter="${id}" aria-pressed="${state.findingFilter === id}">${label} · ${matches(id).length}</button>`).join('');
   const shown = matches(state.findingFilter).sort((a,b) => {
@@ -413,7 +419,7 @@ function setupHOA(checks) {
   const topicGroups = new Map();
   checks.forEach((check, index) => {
     const section = check.citation.split('38-33.3-')[1]?.split('(')[0];
-    const label = section === '317' ? 'Records and privacy' : /^38-33.3-106.5\([456]\)/.test(check.citation) ? 'Housing and development' : section?.startsWith('106') ? 'Home, yard and parking' :
+    const label = ['308','310'].includes(section) ? 'Meetings and voting' : section === '317' ? 'Records and privacy' : /^38-33.3-106.5\([456]\)/.test(check.citation) ? 'Housing and development' : section?.startsWith('106') ? 'Home, yard and parking' :
       /[Ff]oreclos|[Pp]lan|[Pp]ayoff|installments/.test(check.title) ? 'Payment plans and foreclosure' : 'Fines, fees and collection';
     if (!topicGroups.has(label)) {
       const group = document.createElement('optgroup');
@@ -561,8 +567,8 @@ async function openLibrary(collection, selectedTitle = '') {
   } else if (community || decisions || prior) {
     const note = assoc ? 'Private HOA instruments. Check effective dates and later amendments.' :
       decisions ? 'Court texts via Justia. Includes procedural orders and grants of review. Check disposition and subsequent history.' :
-      prior ? 'Index only. Open each signed chapter at the legislature for its text.' :
-      'Published county, library and district documents. Verify OCR against the original.';
+      prior ? `${nf.format(selected.textRecords ?? 0)} chapter texts imported from the University of Colorado archive. Remaining entries link to the legislature.` :
+      'Published county, district, library and court documents. Verify OCR against the original.';
     main.innerHTML = heading(selected.name,
       `${nf.format(selected.records)} ${prior ? 'links' : 'texts'}${selected.pending ? ' · '+selected.pending+' pending' : ''}. ${note}`,
       selected.urls?.[0] ?? selected.url, 'Publisher');
@@ -677,7 +683,8 @@ function renderLibraryRows() {
         record.expires ? `Expires ${record.expires}` : '', record.method].filter(Boolean).join(' · '))}</p>` : ''}
       ${record.description ? `<p class="library-note">${text(record.description)}</p>` : ''}
       ${record.url ? external(record.pdf ?? record.url, 'Original published document') : ''}
-      ${record.pdf ? external(record.url, 'Publisher version history') : ''}
+      ${record.archive ? external(record.archive, 'University of Colorado archive record') : ''}
+      ${record.pdf ? external(record.url, record.archive ? 'Legislature’s chapter PDF' : 'Publisher version history') : ''}
       ${record.targetURL ? external(record.targetURL, 'Referenced statute · § '+record.target) : ''}
       <pre>${text(record.text || (record.target ? 'Open the original to review the scope of the cross-reference.' : record.offsets ? 'Open the linked title for the text of this time phrase.' : record.status === 'imported' ? 'Loading rule text…' :
         record.status === 'repealed' ? 'The publisher lists this rule as repealed.' :

@@ -62,7 +62,7 @@ def header():
     pdf.setFillColor(HexColor(green))
     pdf.rect(0,785,612,7,stroke=0,fill=1)
     text(x,751,'COLORADO LAW ATLAS',10,'AtlasSansBold',green)
-    text(463,751,'14 DECEMBER 2026',9,'AtlasSansBold',gray)
+    text(463,751,'15 DECEMBER 2026',9,'AtlasSansBold',gray)
     line(739)
     line(46)
     text(x,29,'Lean 4.19.0   /   Scenario review   /   Source links open the publisher',8.5,'AtlasSans',gray)
@@ -77,7 +77,7 @@ def title(value):
 header()
 title('Colorado conflict register')
 y=para(672,'Which local rules differ from state law?',18,ink,'AtlasSansBold')
-y=para(y-8,'Three occupancy limits, two accessory dwelling rules, Vail’s bag fee split, a school district copying charge and five HOA scenarios conflict if the cited terms apply and state law governs.',11,gray)
+y=para(y-8,'Three occupancy limits, two accessory dwelling rules, Vail’s bag fee split, a school district copying charge, five HOA collection or fine scenarios and one HOA meeting threshold conflict if the cited terms apply and state law governs.',11,gray)
 y-=20
 for key,label,_ in cats:
     count=sum(group(r)==key for r in findings)
@@ -89,7 +89,7 @@ for key,label,_ in cats:
     y-=29
 line(y)
 y=para(y-24,'How to read the findings',16,green,'AtlasSerifBold')
-y=para(y-6,f'Lean checked {len(findings)} scenarios under the stated readings and assumptions. A conflict does not, by itself, establish preemption or an enforceable claim. The court results use the cited holdings as inputs. Prior wording can remain online after a replacement takes effect.',10.5,gray)
+y=para(y-6,f'Lean checked {len(findings)} scenarios under the stated readings and assumptions. A conflict does not, by itself, establish preemption or an enforceable claim. Historical court findings use the cited holdings as inputs. Prior wording can remain online after a replacement takes effect.',10.5,gray)
 y=para(y-14,'HOA coverage',16,green,'AtlasSerifBold')
 y=para(y-5,f'The atlas includes 115 documents from six associations, 84 Common Interest Ownership Act records and {len(read("hoa-checks"))} interactive state protection tests. A county location cannot establish HOA membership or which covenant applies to a property.',10.5,gray)
 y=para(y-15,'How much was screened',16,green,'AtlasSerifBold')

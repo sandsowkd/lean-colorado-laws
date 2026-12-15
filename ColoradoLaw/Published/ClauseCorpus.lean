@@ -1,4 +1,4 @@
--- SHA-256: 9688e82abadc16f6cb7675d91697bb249c412a0fdd7d8fa6e0706ac02ef08293
+-- SHA-256: 09e1cd1a8f28a5fa1dcc9613e9cca0495e23cba58872ff9a296a82ce2b8ed834
 import ColoradoLaw.Fragments
 
 namespace ColoradoLaw.Published.ClauseCorpus

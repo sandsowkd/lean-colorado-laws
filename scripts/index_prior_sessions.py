@@ -1,5 +1,6 @@
 """Index the legislature's older session-law tables. No chapter PDF is fetched."""
 import argparse
+import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import re
@@ -52,8 +53,18 @@ def main():
                 print(sess,'no entries',flush=True)
                 continue
             assert len(set(x['url'] for x in rows))==len(rows),sess
-            summaries.append(dict(id=sess,name=content(opt),records=len(rows),url=SOURCE+'?sess='+sess))
-            write_json(OUT/(sess+'.json'),rows)
+            target = OUT / (sess + '.json')
+            saved = json.loads(target.read_text()) if target.is_file() else []
+            archived = {(r['url'],r['citation']): r for r in saved if r.get('text')}
+            for row in rows:
+                old = archived.get((row['url'],row['citation']))
+                if old:
+                    row.update({key: old[key] for key in ('archive','pdf','sha256','method','text','description') if key in old})
+            summary = dict(id=sess,name=content(opt),records=len(rows),url=SOURCE+'?sess='+sess)
+            if (count := sum(bool(row.get('text')) for row in rows)):
+                summary['textRecords'] = count
+            summaries.append(summary)
+            write_json(target,rows)
             for first in range(0,len(rows),24):
                 lines.append(f'def links{sess}_{first} : Array ChapterLink := #[')
                 lines.append(',\n'.join('  ⟨'+', '.join(lean_string(s) for s in [sess,row['citation'],row['heading'],row['date'],row['url']])+'⟩' for row in rows[first:first+24]))

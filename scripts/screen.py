@@ -37,6 +37,11 @@ def sources():
         for entry in inventory[group]:
             for row in read(group+'/'+entry['id'])['records']:
                 yield entry['name'],row
+    for session in inventory['prior']:
+        if session.get('textRecords'):
+            for row in read('prior/'+session['id']):
+                if row.get('text'):
+                    yield session['name'] + ' session laws', {**row, 'url': row['pdf']}
 
 # A fragment is keyed only on the named actor and full following verb phrase.
 # Modal 'may' alone never implies a permission overriding another prohibition.

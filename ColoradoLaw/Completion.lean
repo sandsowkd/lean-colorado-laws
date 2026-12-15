@@ -1,3 +1,5 @@
+import ColoradoLaw.Meetings
+import ColoradoLaw.PublicProceedings
 import ColoradoLaw.DistrictArea
 import ColoradoLaw.Records
 import ColoradoLaw.Housing
@@ -41,5 +43,6 @@ theorem every_row_counted (c : Comparison) : c.reviews.length = 2 ^ c.openFacts.
 example : Housing.parkingUnknown.reviews = [.directContradiction,.disjoint] := by decide
 
 def publishedComparisons := fullRegister ++ Collections.conflicts ++ Collections.compatible ++ Education.checks ++
-    Review.checks ++ Housing.checks ++ Records.checks ++ DistrictArea.checks
+    Review.checks ++ Housing.checks ++ Records.checks ++ DistrictArea.checks ++
+    Meetings.checks ++ PublicProceedings.checks
 end ColoradoLaw

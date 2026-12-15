@@ -5,14 +5,14 @@ from screen import read, ROOT
 def group(x):
     if x['holding']:return 'holding'
     if x['id'].startswith('school-') and x['finding']=='direct':return 'school'
-    if x['id'].startswith('collections-') and x['finding']=='direct':return 'collection'
+    if x['id'].startswith(('collections-','hoa-meetings-')) and x['finding']=='direct':return 'collection'
     if x['id'].startswith('gvr-old-'):return 'older'
     return x['finding']
 
 SECTIONS={
  'direct':'Conditional municipal conflicts',
  'school':'Conditional school district conflicts',
- 'collection':'Conditional HOA conflicts over collection and fines',
+ 'collection':'Conditional HOA conflicts',
  'gap':'Local smoking provisions below the modeled state floor',
  'holding':'Conflicts addressed by courts under the law then before them',
  'older':'Older HOA wording and subsequent resolutions',
@@ -63,9 +63,9 @@ def main():
         '- [§§ 44-3-301 and 44-3-402](https://olls.info/crs/crs2026-title-44.pdf) address exercising another licensee’s privileges and issuance of a location permit. The references point to different subsections.',''])
     (ROOT/'CONFLICTS.md').write_text('\n'.join(result))
     inventory=['# Colorado atlas inventory','',
-        'The December 14, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.','',
+        'The December 14–15, 2026 retrieval includes documents of different dates. A source record can be a numbered provision, a complete instrument, a court text or a structural entry. Counts include duplicate publications, older versions and repeals.','',
         f"- {total('records'):,} text records. The numbered record list is in `sources/records.tsv`.",
-        f"- {sum(g['records'] for g in coverage['prior']):,} earlier chapter links. These are metadata entries outside the text count.",
+        f"- {sum(g['records'] for g in coverage['prior']):,} earlier chapter links. {sum(g.get('textRecords',0) for g in coverage['prior']):,} have archived chapter text included in the text count.",
         f"- {len(findings)} scenario comparisons, {len(read('hoa-checks'))} statewide HOA protection tests and {sum(len(x['answers']) for x in read('hoa-checks'))} complete HOA fact assignments.",
         f"- {total('requires'):,} positive and {total('prohibits'):,} negative lexical fragments. A fragment is interpreted conditionally on the same action, actor and circumstances.",
         f"- {screen['keys']:,} actor and action keys, {screen['demanded']:,} with at least one grammatical requirement. Assuming all fragments apply at once would leave {screen['unmet']} prohibition occurrences unsatisfied. The source scopes differ.",
@@ -78,7 +78,7 @@ def main():
     for item in sorted(coverage['local'],key=lambda x:x['name']):
         inventory.append(f"| [{item['name']}]({item['url']}) | {item['records']:,} | {item['pending']:,} |")
     inventory.extend([f"| **Total** | **{coverage['localTotal']:,}** | **{sum(x['pending'] for x in coverage['local']):,}** |",'',
-        '## Additional association, district and county sources','',
+        '## Association, district, county and court collections','',
         '| Collection | Kind | Texts | Pending |','| --- | --- | ---: | ---: |'])
     for item in coverage['community']:
         inventory.append(f"| [{item['name']}]({item['urls'][0]}) | {item['kind'].upper()} | {item['records']} | {item['pending']} |")
