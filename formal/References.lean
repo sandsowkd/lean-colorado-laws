@@ -1,14 +1,14 @@
+import ColoradoLaw.Catalog
 import ColoradoLaw.References
 open ColoradoLaw.References
 
 def main : IO Unit := do
-  let records ← IO.FS.lines "sources/records.tsv"
+  let records ← ColoradoLaw.Catalog.load
   let mut statutes : Std.HashMap String (List Nat) := {}
   for n in [:records.size] do
-    let [id, authority, cite, _] := records[n]!.splitOn "\t" | throw (IO.userError "Invalid source record")
-    if id.toNat? != some n then throw (IO.userError "Nonconsecutive id")
-    if authority == "C.R.S." then
-      statutes := statutes.insert cite (n :: statutes.getD cite [])
+    let some entry := records[n]? | throw (IO.userError "Missing source")
+    if entry.authority == "C.R.S." then
+      statutes := statutes.insert entry.citation (n :: statutes.getD entry.citation [])
   let links ← IO.FS.lines "sources/references.tsv"
   for n in [:links.size] do
     let [source, dest, rel, pos] := links[n]!.splitOn "\t" | throw (IO.userError "Invalid reference")

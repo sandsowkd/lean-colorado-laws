@@ -1,18 +1,18 @@
 # Colorado conflict register
 
-This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. Lean verifies their logical consequences. No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.
+This snapshot compares published texts under specified assumptions. The legal readings, scope facts and court holdings are inputs. [Lean verifies the conditional results](ColoradoLaw/Findings.lean). No conclusion about a particular property or legal dispute follows without checking the governing instruments and dates.
 
 | Category | Comparisons |
 | --- | ---: |
-| Conditional municipal conflicts | 6 |
-| Conditional school district conflicts | 1 |
-| Conditional HOA conflicts | 6 |
-| Local smoking provisions below the modeled state floor | 10 |
-| Conflicts addressed by courts under the law then before them | 7 |
-| Older HOA wording and subsequent resolutions | 2 |
-| Unresolved applicability or implementation | 14 |
-| Different factual or legal scopes | 10 |
-| Compatible applications | 53 |
+| [Conditional municipal conflicts](#conditional-municipal-conflicts) | 6 |
+| [Conditional school district conflicts](#conditional-school-district-conflicts) | 1 |
+| [Conditional HOA conflicts](#conditional-hoa-conflicts) | 6 |
+| [Local smoking provisions below the modeled state floor](#local-smoking-provisions-below-the-modeled-state-floor) | 10 |
+| [Conflicts addressed by courts under the law then before them](#conflicts-addressed-by-courts-under-the-law-then-before-them) | 7 |
+| [Older HOA wording and subsequent resolutions](#older-hoa-wording-and-subsequent-resolutions) | 2 |
+| [Unresolved applicability or implementation](#unresolved-applicability-or-implementation) | 14 |
+| [Different factual or legal scopes](#different-factual-or-legal-scopes) | 10 |
+| [Compatible applications](#compatible-applications) | 53 |
 
 The smoking comparisons identify narrower local coverage. The statewide prohibition continues to apply in the examples. The three sentencing comparisons arise from a single Colorado Supreme Court decision. The appellate ruling about Aurora commissioners was unpublished.
 

@@ -1,0 +1,4 @@
+# These transcriptions are generated data. Keep them out of GitHub's language count.
+ColoradoLaw/Published/*.lean linguist-generated=true
+ColoradoLaw/Published/ClauseCorpus.lean linguist-generated=false
+sources/*.tsv linguist-generated=true
